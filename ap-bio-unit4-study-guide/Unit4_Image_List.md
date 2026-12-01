@@ -255,3 +255,53 @@ I have downloaded freely licensed (CC BY-SA) light micrographs of a squashed, st
 | X01 | Cover | Optional |
 
 **Made by me, not AI:** all flowcharts (e.g. the reception → transduction → response flowchart, the feedback-loop flowcharts), graphs (cyclin/MPF concentration, DNA per cell vs time, FRQ data graphs), comparison tables, and mnemonic panels.
+
+---
+
+# PART 2: Researchers and Sources Whose Diagrams You May Legally Use (with References)
+
+**Correction to my earlier note:** OpenStax *Biology 2e* figures **can** be reused. The whole book is licensed CC BY 4.0, so you may copy, crop and relabel its figures as long as you include the attribution line shown below. Campbell / Pearson, Miller & Levine, Raven and most commercial textbooks remain copyrighted. Do **not** copy those.
+
+## A. Freely licensed sources (attribution required)
+
+| # | Creator / source | Licence | Best figures for Unit 4 | Required credit line (copy exactly, then add the figure title) |
+|---|---|---|---|---|
+| 1 | **Doc. RNDr. Josef Reischig, CSc.** (Czech microscopist), Wikimedia Commons | CC BY-SA 3.0 | Real light micrographs of the onion (*Allium cepa*) root-tip meristem: interphase, prophase, prometaphase, metaphase, anaphase, telophase. **Already downloaded and used in Fig. C12.** | "Photo: Josef Reischig, *Mitosis (261 13) Pressed; root meristem of onion*, Wikimedia Commons, CC BY-SA 3.0." |
+| 2 | **OpenStax** (Clark, M.A., Douglas, M., & Choi, J.), *Biology 2e*, Rice University, 2018 | CC BY 4.0 | Ch. 9 *Cell Communication*: Fig. 9.2 (signalling types), 9.5 (GPCR/ion channel/RTK), 9.8 (phosphorylation cascade), 9.10 (cAMP), 9.11 (IP₃/Ca²⁺), 9.13 (MAPK pathway). Ch. 10 *Cell Reproduction*: Fig. 10.5 (cell cycle), 10.6 (animal mitosis with micrographs), 10.7 (cytokinesis), 10.8 (checkpoints), 10.10 (cyclin/CDK graph). | "Image credit: OpenStax, *Biology 2e*, Fig. 10.5, Clark, Douglas & Choi (2018), https://openstax.org/books/biology-2e, CC BY 4.0." |
+| 3 | **OpenStax**, *Biology for AP® Courses*, Zedalis, J. & Eggebrecht, J. (2018) | CC BY 4.0 | Same figures, written to the AP framework. Ch. 9 and Ch. 10. Best match to AP vocabulary. | "Image credit: OpenStax, *Biology for AP® Courses*, Zedalis & Eggebrecht (2018), https://openstax.org/details/books/biology-ap-courses, CC BY 4.0." |
+| 4 | **Mariana Ruiz Villarreal ("LadyofHats")**, Wikimedia Commons | Public domain | Clean cell-cycle and mitosis diagrams (*Major events in mitosis.svg*, *Animal cell structure*, *Mitosis schematic*). | Not legally required (public domain). A courtesy credit is good practice: "Diagram: Mariana Ruiz Villarreal (LadyofHats), public domain." |
+| 5 | **Servier Medical Art** (Les Laboratoires Servier) | CC BY 4.0 | Realistic 3D-style cell, receptor, neuron, synapse, pancreas, uterus and blood-vessel clip art for building signalling figures. https://smart.servier.com | "Images adapted from Servier Medical Art (smart.servier.com), CC BY 4.0." |
+| 6 | **NIH / NIGMS Image and Video Gallery**; **NCI Visuals Online** | Mostly public domain (U.S. government works). Check each image. | Fluorescence micrographs of dividing cells, apoptosis, and cancer-cell images. | "Image: National Institute of General Medical Sciences, NIH." Use the exact credit printed on each image page. |
+| 7 | **Thomas Splettstoesser (scistyle.com)**, Wikimedia Commons | CC BY-SA 4.0 | Realistic 3D renderings of receptors, G proteins and membrane proteins. | "Thomas Splettstoesser (www.scistyle.com), Wikimedia Commons, CC BY-SA 4.0." |
+| 8 | **Kelvinsong**, Wikimedia Commons | CC BY 3.0 / CC0 (varies) | Detailed shaded cell and spindle diagrams. | "Diagram: Kelvinsong, Wikimedia Commons, CC BY 3.0." |
+
+**Rules for CC BY-SA images:** if you modify one (crop, relabel), your modified figure must also be shared under CC BY-SA. Writing "CC BY-SA" in the credit line satisfies this. The study guide as a whole can still be sold. Only the figure itself carries the licence.
+
+## B. Historical scientists whose original drawings are in the public domain
+
+| Scientist | Work | Use in guide | Reference |
+|---|---|---|---|
+| **Walther Flemming** (1843–1905), German anatomist | First accurate drawings of chromosome behaviour in dividing cells (salamander cells). He coined the term "mitosis" in 1882. | "Do You Know?" box beside Fig. C09: the original hand drawings next to modern micrographs. | Flemming, W. (1882). *Zellsubstanz, Kern und Zelltheilung*. Leipzig: F.C.W. Vogel. Public domain (author died over 100 years ago). |
+| **Theodor Boveri** (1862–1915) | Centrosome drawings. Proposed that abnormal chromosome numbers cause cancer (1914). | Centrosome and cancer history boxes. | Boveri, T. (1914). *Zur Frage der Entstehung maligner Tumoren*. Jena: Gustav Fischer. Public domain. |
+| **Walter Cannon** (1871–1945) | Coined "homeostasis". | Topic 4.5 history box. No figure needed. | Cannon, W.B. (1932). *The Wisdom of the Body*. New York: Norton. |
+
+## C. Modern researchers whose experiments the notes cite
+Their published figures are **copyrighted**. I will **redraw** their data and experiments as original diagrams with a reference line ("Based on data from…"). Redrawing data with citation is standard fair practice in textbooks and on the AP exam.
+
+| Researcher(s) | Discovery | Topic | Reference |
+|---|---|---|---|
+| **Earl W. Sutherland Jr.** (Nobel 1971) | Epinephrine acts through a second messenger, cAMP. Established the reception → transduction → response model. | 4.2–4.3 | Sutherland, E.W. & Rall, T.W. (1958). *J. Biol. Chem.* 232: 1077–1091. |
+| **Alfred G. Gilman & Martin Rodbell** (Nobel 1994) | G proteins | 4.3 | Rodbell, M. et al. (1971) *J. Biol. Chem.* 246: 1877; Gilman, A.G. (1987) *Annu. Rev. Biochem.* 56: 615–649. |
+| **Robert Lefkowitz & Brian Kobilka** (Nobel 2012) | Structure and function of GPCRs (β₂-adrenergic receptor) | 4.3 | Rasmussen, S.G.F. et al. (2011). *Nature* 477: 549–555. |
+| **Stanley Cohen & Rita Levi-Montalcini** (Nobel 1986) | Growth factors (NGF, EGF) | 4.3, 4.7 | Cohen, S. (1962) *J. Biol. Chem.* 237: 1555; Levi-Montalcini, R. (1987) *Science* 237: 1154. |
+| **Bonnie Bassler** | Quorum sensing in *Vibrio* bacteria | 4.1 | Bassler, B.L. & Losick, R. (2006). *Cell* 125: 237–246. |
+| **E. Fischer & E. Krebs** (Nobel 1992) | Reversible protein phosphorylation (kinases and phosphatases) | 4.3 | Krebs, E.G. & Fischer, E.H. (1956). *Biochim. Biophys. Acta* 20: 150. |
+| **Potu Rao & Robert Johnson** | Cell-fusion experiments: cytoplasmic signals control the cell cycle | 4.7 | Rao, P.N. & Johnson, R.T. (1970). *Nature* 225: 159–164. |
+| **Yoshio Masui & Clement Markert** | Discovery of MPF in frog oocytes | 4.7 | Masui, Y. & Markert, C.L. (1971). *J. Exp. Zool.* 177: 129–145. |
+| **Leland Hartwell, Tim Hunt & Paul Nurse** (Nobel 2001) | Checkpoints; cyclins; CDKs | 4.7 | Evans, T., Rosenthal, E.T., Youngblom, J., Distel, D. & Hunt, T. (1983). *Cell* 33: 389–396. Hartwell, L.H. & Weinert, T.A. (1989). *Science* 246: 629–634. |
+| **Sydney Brenner, H. Robert Horvitz & John Sulston** (Nobel 2002) | Apoptosis genes in *C. elegans* | 4.7 | Ellis, H.M. & Horvitz, H.R. (1986). *Cell* 44: 817–829. |
+| **Russell Ross & colleagues** | PDGF stimulates fibroblast division | 4.7 | Ross, R. et al. (1974). *PNAS* 71: 1207–1210. |
+| **Robert Weinberg** | Ras oncogene in human cancer | 4.4, 4.7 | Shih, C. & Weinberg, R.A. (1982). *Cell* 29: 161–169. |
+
+## D. Sources that are NOT allowed without written permission
+- Campbell *Biology* / Pearson art, BioRender (unless you have a licence that allows publication), the College Board's own CED or exam figures, Nobel Foundation illustrations (© Nobel Prize Outreach; permission required), Getty/Shutterstock, and Google Images results. Generating an AI image "in the style of Campbell" is also risky. Use the neutral style block at the top instead.
