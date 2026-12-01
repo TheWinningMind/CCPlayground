@@ -187,3 +187,16 @@ table.mito td:first-child { width: 0.95in; font: 800 9.6pt Inter; color: var(--t
 .rubric .pt { font: 800 8.4pt Inter; color: var(--green); }
 .keybar { display: flex; flex-wrap: wrap; gap: 3pt; margin: 4pt 0 10pt; }
 .keybar span { font: 700 9pt Inter; border: 1pt solid var(--teal); border-radius: 3pt; padding: 1pt 5pt; }
+
+/* ---------- Mitosis stage blocks ---------- */
+.stage { break-inside: avoid; border: 1pt solid #c9d3d6; border-radius: 6pt; margin: 0 0 0.12in; overflow: hidden; }
+.stage .sname { background: var(--teal); color: #fff; font: 800 10.5pt Inter; padding: 3pt 9pt; }
+.stage .sbody { display: grid; grid-template-columns: 1.4in 3.25in 1fr; gap: 0.08in; align-items: center; padding: 0.06in 0.08in; }
+.stage .smic img { width: 1.4in; border-radius: 4pt; display: block; margin-bottom: 3pt; }
+.stage .smic .cap { font: 600 7.5pt Inter; color: #777; text-align: center; }
+.stage .ssch img { width: 3.25in; display: block; }
+.stage .stxt { font-size: 9.6pt; line-height: 1.33; text-align: left; }
+
+/* Figures inside question sections are numbered per question */
+.qsec figure { counter-increment: none; }
+.qsec figcaption::before { content: "Figure 1.  "; }
