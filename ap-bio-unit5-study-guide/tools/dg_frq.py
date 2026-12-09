@@ -1,0 +1,57 @@
+import sys; sys.path.insert(0, ".")
+from svglib import *
+OUT = "../img/dg/"
+# blank graph grid for students
+s = SVG(520, 360, "#fff")
+for i in range(0, 21):
+    x = 40 + i * 23; s.add(line(x, 20, x, 320, "#c8d3d8" if i % 5 else "#9fb0b8", 0.7))
+for j in range(0, 14):
+    y = 20 + j * 23; s.add(line(40, y, 500, y, "#c8d3d8" if j % 5 else "#9fb0b8", 0.7))
+s.save(OUT + "grid.svg")
+
+# FRQ cell: metaphase I, 2n = 6 with alleles
+s = SVG(420, 300, "#fff")
+s.add(cell(210, 150, 150, 120))
+s.add(line(210, 40, 210, 260, "#0b5d6b", 1, dash="4 3"))
+data = [(-80, 70, MOM, DAD, "A", "a"), (0, 56, DAD2, MOM2, "b", "B"), (78, 46, "#e6a23c", "#7cb342", "D", "d")]
+for dy, L, c1, c2, a1, a2 in data:
+    y = 150 + dy * 0.9
+    s.add(chromosome(210 - 12, y + (0 if dy else 0), L, c1, ang=90, w=9, alleles=[(0.75, a1)], lab_side=-1, lab_size=13))
+for dy, L, c1, c2, a1, a2 in data:
+    pass
+s.items = s.items[:-0] if False else s.items
+# lay out pairs side by side across a vertical plate: homologs face opposite poles
+s = SVG(420, 300, "#fff")
+s.add(cell(210, 150, 150, 125))
+s.add(line(210, 30, 210, 270, "#0b5d6b", 1, dash="4 3"))
+s.add(centrosome(70, 150)); s.add(centrosome(350, 150))
+rows = [(80, 70, MOM, DAD, "A", "a"), (150, 54, DAD2, MOM2, "b", "B"), (215, 40, "#e6a23c", "#7cb342", "D", "d")]
+for y, L, c1, c2, a1, a2 in rows:
+    s.add(spindle(70, 150, [(196, y)])); s.add(spindle(350, 150, [(224, y)]))
+    s.add(chromosome(200, y, L, c1, w=9, alleles=[(0.78, a1)], lab_side=-1, lab_size=13))
+    s.add(chromosome(220, y, L, c2, w=9, alleles=[(0.78, a2)], lab_side=1, lab_size=13))
+s.add(text(210, 292, "Figure 1. A dividing cell from an organism with 2n = 6", 11, 700, "#333"))
+s.save(OUT + "frq_l1_cell.svg")
+print("ok")
+
+# FRQ L2 pedigree (autosomal dominant with unaffected child of two affected parents)
+A = "#2d3a42"
+def sq(x, y, f="#fff", r=12): return f'<rect x="{x-r}" y="{y-r}" width="{2*r}" height="{2*r}" fill="{f}" stroke="{INK}" stroke-width="1.6"/>'
+def ci(x, y, f="#fff", r=12): return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{f}" stroke="{INK}" stroke-width="1.6"/>'
+def ped(s, people, lines, gens, ys):
+    for (x, y, sx, aff, lab) in people:
+        s.add(sq(x, y, A if aff else "#fff") if sx == "m" else ci(x, y, A if aff else "#fff"))
+        s.add(text(x, y + 28, lab, 10, 700, "#555"))
+    for l in lines: s.add(line(*l, INK, 1.6))
+    for g, y in zip(gens, ys): s.add(text(14, y + 5, g, 13, 900, "#888", "start"))
+s = SVG(560, 300, "#fff")
+P = [(180, 50, "m", True, "I-1"), (260, 50, "f", True, "I-2"),
+     (90, 140, "f", False, "II-1"), (170, 140, "m", True, "II-2"), (250, 140, "f", False, "II-3"), (330, 140, "m", True, "II-4"), (410, 140, "f", False, "II-5"),
+     (130, 230, "m", True, "III-1"), (210, 230, "f", False, "III-2"), (370, 230, "m", False, "III-3"), (450, 230, "f", True, "III-4")]
+Lx = [(192, 50, 248, 50), (220, 50, 220, 95), (170, 95, 330, 95), (170, 95, 170, 128), (250, 95, 250, 128), (330, 95, 330, 128),
+      (102, 140, 158, 140), (130, 140, 130, 185), (130, 185, 210, 185), (130, 185, 130, 218), (210, 185, 210, 218),
+      (342, 140, 398, 140), (370, 140, 370, 185), (370, 185, 450, 185), (370, 185, 370, 218), (450, 185, 450, 218)]
+ped(s, P, Lx, ["I", "II", "III"], [50, 140, 230])
+s.add(text(280, 290, "Figure 1. Inheritance of a rare trait in a family (shaded = affected)", 11, 700, "#333"))
+s.save(OUT + "frq_l2_pedigree.svg")
+print("ok2")

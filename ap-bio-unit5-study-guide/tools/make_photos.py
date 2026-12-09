@@ -1,0 +1,56 @@
+"""Compose labelled photo plates from downloaded Commons images (img/raw -> img/ph)."""
+from PIL import Image, ImageDraw, ImageFont
+from pathlib import Path
+R = Path(__file__).resolve().parent.parent / "img"
+RAW, PH = R / "raw", R / "ph"
+FB = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
+FX = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
+
+def cover(im, w, h, fx=0.5, fy=0.5, zoom=1.0):
+    im = im.convert("RGB")
+    s = max(w / im.width, h / im.height) * zoom
+    im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+    x = int((im.width - w) * fx); y = int((im.height - h) * fy)
+    return im.crop((x, y, x + w, y + h))
+
+def tag(d, x, y, txt, size=26, bg=(11, 61, 72, 225), fg="white", anchor="mm"):
+    f = ImageFont.truetype(FB, size)
+    l, t, r, b = d.textbbox((x, y), txt, font=f, anchor=anchor)
+    d.rounded_rectangle((l - 8, t - 5, r + 8, b + 5), 6, fill=bg)
+    d.text((x, y), txt, font=f, fill=fg, anchor=anchor)
+
+def arrow(d, x1, y1, x2, y2, col="white", w=4):
+    import math
+    d.line((x1, y1, x2, y2), fill=col, width=w)
+    a = math.atan2(y2 - y1, x2 - x1)
+    for s in (2.6, -2.6):
+        d.line((x2, y2, x2 - 18 * math.cos(a + s / 6), y2 - 18 * math.sin(a + s / 6)), fill=col, width=w)
+
+def plate(panels, cols, pw, ph, out, gap=10):
+    rows = (len(panels) + cols - 1) // cols
+    W = Image.new("RGB", (cols * pw + (cols - 1) * gap, rows * ph + (rows - 1) * gap), "white")
+    for i, p in enumerate(panels):
+        im = cover(Image.open(RAW / p["src"]), pw, ph, p.get("fx", .5), p.get("fy", .5), p.get("zoom", 1))
+        d = ImageDraw.Draw(im, "RGBA")
+        fL = ImageFont.truetype(FX, 34)
+        d.rounded_rectangle((10, 10, 56, 56), 8, fill=(255, 255, 255, 235))
+        d.text((33, 33), p["letter"], font=fL, fill=(11, 93, 107), anchor="mm")
+        tag(d, pw // 2, ph - 26, p["title"], 25)
+        for (t, x, y) in p.get("labels", []):
+            tag(d, x * pw, y * ph, t, 21, bg=(255, 255, 255, 230), fg=(11, 61, 72))
+        for a in p.get("arrows", []):
+            arrow(d, *[v * (pw if k % 2 == 0 else ph) for k, v in enumerate(a)])
+        W.paste(im, ((i % cols) * (pw + gap), (i // cols) * (ph + gap)))
+    W.save(PH / out, quality=90)
+
+plate([
+    dict(src="m_23.jpg", letter="A", title="Early prophase I: chromosomes condensing"),
+    dict(src="m_27.jpg", letter="B", title="Late prophase I: condensed bivalents", zoom=1.25),
+    dict(src="meiosis_261_26.jpg", letter="C", title="Metaphase I: pairs at the equator"),
+    dict(src="m_36.jpg", letter="D", title="Meiosis I in four neighbouring cells",
+         labels=[("Metaphase I", .27, .07), ("Anaphase I", .78, .07), ("Telophase I", .25, .58), ("Metaphase I", .73, .58)]),
+    dict(src="m_34.jpg", letter="E", title="Meiosis II",
+         labels=[("Metaphase II (2 cells)", .3, .1), ("Telophase II (4 nuclei)", .73, .1)]),
+    dict(src="m_29.jpg", letter="F", title="Dyads: pairs of cells after meiosis I"),
+], 2, 700, 470, "meiosis_plate.jpg")
+print("ok")
