@@ -2,7 +2,7 @@
 const fs = require('fs');
 const path = require('path');
 const {
-  Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, ShadingType, AlignmentType,
+  ImageRun, Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, ShadingType, AlignmentType,
   BorderStyle, HeadingLevel, Header, Footer, PageNumber, PageBreak, TabStopType, TableLayoutType, VerticalAlign,
   PositionalTab, PositionalTabAlignment, PositionalTabRelativeTo, PositionalTabLeader,
 } = require('docx');
@@ -82,26 +82,26 @@ function overviewTable() {
   const rows = T.map((t, i) => new TableRow({ children: [
     cell(P(t.num, { spacing: { after: 0 } }, { bold: true, size: 19, color: COLORS[i] }), widths[0], 'F6FAFA'),
     cell(P(t.title, { spacing: { after: 0 } }, { size: 19 }), widths[1], 'FFFFFF'),
-    cell(P('01–25', { spacing: { after: 0 } }, { size: 19 }), widths[2], 'FFFFFF'),
-    cell(P('____ / 25', { spacing: { after: 0 } }, { size: 19 }), widths[3], 'FFFFFF'),
+    cell(P('01–30', { spacing: { after: 0 } }, { size: 19 }), widths[2], 'FFFFFF'),
+    cell(P('____ / 30', { spacing: { after: 0 } }, { size: 19 }), widths[3], 'FFFFFF'),
     cell(P('', { spacing: { after: 0 } }), widths[4], 'FFFFFF')] }));
   rows.push(new TableRow({ children: [
     cell(P('Total', { spacing: { after: 0 } }, { bold: true, size: 19 }), widths[0], 'EEF4F5'),
     cell(P('Unit 5: Heredity', { spacing: { after: 0 } }, { bold: true, size: 19 }), widths[1], 'EEF4F5'),
-    cell(P('150', { spacing: { after: 0 } }, { bold: true, size: 19 }), widths[2], 'EEF4F5'),
-    cell(P('____ / 150', { spacing: { after: 0 } }, { bold: true, size: 19 }), widths[3], 'EEF4F5'),
+    cell(P('180', { spacing: { after: 0 } }, { bold: true, size: 19 }), widths[2], 'EEF4F5'),
+    cell(P('____ / 180', { spacing: { after: 0 } }, { bold: true, size: 19 }), widths[3], 'EEF4F5'),
     cell(P('', { spacing: { after: 0 } }), widths[4], 'EEF4F5')] }));
   return new Table({ width: { size: W, type: WidthType.DXA }, columnWidths: widths, layout: TableLayoutType.FIXED, borders: borders('B7C7CC'), rows: [head, ...rows] });
 }
 
 const children = [];
 // ---- cover / directions ----
-children.push(...bar('Who Am I?  Unit 5 Heredity Identity Challenge', 'AP Biology  •  Topics 5.1–5.6  •  150 first-person identity clues with a full answer key', TEAL));
+children.push(...bar('Who Am I?  Unit 5 Heredity Identity Challenge', 'AP Biology  •  Topics 5.1–5.6  •  180 first-person identity clues, including figure-based clues, with a full answer key', TEAL));
 children.push(P('**SCIENTIFIC VOCABULARY & CONCEPT REINFORCEMENT**', { spacing: { before: 120 } }, { size: 22, color: TEAL }));
 children.push(P('Student: _________________________________    Class: ____________    Date: __________________', { spacing: { before: 160, after: 160 } }, { size: 21 }));
 children.push(h1('Directions'));
 children.push(P('Each clue is written in the first person by a biological term, structure, process, person or number. Read the clue and write the **precise scientific term** on the answer line. Use correct notation (for example, superscripts in genotypes such as X^a^Y, and ratios such as 3 : 1).', {}, { size: 21 }));
-children.push(P('Each topic has **25 clues** in three parts. **Part A**: foundational vocabulary. **Part B**: structure–function and process clues. **Part C**: application and scenario clues, some needing a short calculation.', {}, { size: 21 }));
+children.push(P('Each topic has **30 clues** in four parts. **Part A**: foundational vocabulary. **Part B**: structure–function and process clues. **Part C**: application and scenario clues, some needing a short calculation. **Part D**: visual identification. Examine the figure; the letters A–E mark locations, not answers.', {}, { size: 21 }));
 children.push(P('Score 1 point for each accurate term. Equivalent scientific terms are acceptable; related but different terms are not (for example, “sister chromatid” is not accepted for “homologous chromosome”). The **answer key**, with a short explanation for every answer, follows all six question sets.', {}, { size: 21 }));
 children.push(h1('Score Tracker'));
 children.push(overviewTable());
@@ -112,11 +112,21 @@ children.push(P('Original supplementary retrieval practice aligned to the AP Bio
 T.forEach((t, ti) => {
   const col = COLORS[ti];
   children.push(new Paragraph({ children: [new PageBreak()] }));
-  children.push(...bar(`TOPIC ${t.num}  |  ${t.title}`, `Who Am I?  •  25 identity clues  •  ${t.focus}`, col));
-  children.push(P('Name: ______________________________        Score: ____ / 25        Terms to review: ________', { spacing: { after: 80 } }, { size: 19, color: '33454D' }));
+  children.push(...bar(`TOPIC ${t.num}  |  ${t.title}`, `Who Am I?  •  30 identity clues  •  ${t.focus}`, col));
+  children.push(P('Name: ______________________________        Score: ____ / 30        Terms to review: ________', { spacing: { after: 80 } }, { size: 19, color: '33454D' }));
   let n = 1;
   for (const [title, items] of t.parts) {
     children.push(partHead(title, col));
+    if (title.startsWith('PART D')) {
+      const png = path.join(__dirname, 'img', t.fig.img + '.png');
+      const buf = fs.readFileSync(png);
+      const w = buf.readUInt32BE(16), h = buf.readUInt32BE(20);
+      const tw = 640, th = Math.round(h * tw / w);
+      children.push(new Paragraph({ alignment: AlignmentType.CENTER, keepNext: true, spacing: { before: 80, after: 40, line: 240, lineRule: 'auto' },
+        children: [new ImageRun({ type: 'png', data: buf, transformation: { width: tw, height: th },
+          altText: { title: t.fig.img, description: t.fig.caption, name: t.fig.img } })] }));
+      children.push(P(t.fig.caption, { alignment: AlignmentType.CENTER, spacing: { after: 120 } }, { italics: true, size: 17, color: '4A5A62' }));
+    }
     for (const [q] of items) { children.push(clue(n++, q)); children.push(answerLine()); }
   }
 });
@@ -128,7 +138,7 @@ T.forEach((t, ti) => {
   const col = COLORS[ti];
   children.push(new Paragraph({ keepNext: true, spacing: { before: ti ? 260 : 80, after: 100 },
     shading: { type: ShadingType.CLEAR, fill: col, color: 'auto' },
-    children: [new TextRun({ text: `  TOPIC ${t.num}  |  ${t.title}  •  25 answers`, font: FONT, size: 22, bold: true, color: 'FFFFFF' })] }));
+    children: [new TextRun({ text: `  TOPIC ${t.num}  |  ${t.title}  •  30 answers`, font: FONT, size: 22, bold: true, color: 'FFFFFF' })] }));
   let n = 1;
   for (const [title, items] of t.parts) {
     children.push(new Paragraph({ keepNext: true, spacing: { before: 100, after: 40 }, children: runs(title, { bold: true, size: 18, color: col }) }));

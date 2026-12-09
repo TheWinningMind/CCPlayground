@@ -143,8 +143,42 @@
       "Somatic cells divide by mitosis; only germ-line cells in the gonads undergo meiosis."
      ]
     ]
+   ],
+   [
+    "PART D • Visual identification: A–E",
+    [
+     [
+      "I am the single, identical copy marked A. My twin lies right beside me, and we are joined at the centromere. What am I?",
+      "Sister chromatid",
+      "Each duplicated chromosome consists of two identical sister chromatids produced in S phase."
+     ],
+     [
+      "I am the dark point marked B where sister chromatids are held together and where spindle fibres attach through a kinetochore. What am I?",
+      "Centromere (with its kinetochore)",
+      "Kinetochore microtubules attach at the centromere to move chromosomes."
+     ],
+     [
+      "I am the boxed unit marked C: two paired homologs, one dark and one light, making four chromatids in all. What am I?",
+      "Tetrad (bivalent)",
+      "Tetrads form by synapsis in prophase I and line up as pairs in metaphase I."
+     ],
+     [
+      "I am the fibre marked D, stretching from a pole to a chromosome. What am I?",
+      "Spindle microtubule (kinetochore microtubule)",
+      "Spindle microtubules grow from the centrosomes and pull chromosomes toward the poles."
+     ],
+     [
+      "I am the dashed plane marked E. Homologous PAIRS sit on either side of me, which tells you that the cell is in metaphase I. What am I?",
+      "Metaphase plate",
+      "In metaphase I pairs line up at the plate; in metaphase II and mitosis, single chromosomes do."
+     ]
+    ]
    ]
-  ]
+  ],
+  "fig": {
+   "img": "wq_5_1",
+   "caption": "Figure 5.1  A dividing animal cell. Callouts A–E correspond to questions 26–30. The dark and light chromosomes are homologs inherited from different parents."
+  }
  },
  {
   "num": "5.2",
@@ -290,8 +324,42 @@
       "Recombination reshuffles parental alleles, producing genetically unique gametes."
      ]
     ]
+   ],
+   [
+    "PART D • Visual identification: A–E",
+    [
+     [
+      "I am the X-shaped crossing point marked A, where two non-sister chromatids have exchanged segments. What am I?",
+      "Chiasma (site of crossing over)",
+      "Chiasmata are the visible evidence of crossing over between non-sister chromatids."
+     ],
+     [
+      "I am the chromatid marked B, part dark and part light, carrying a new combination of alleles. What am I?",
+      "Recombinant chromatid",
+      "Recombinant chromatids result from crossing over and increase genetic variation."
+     ],
+     [
+      "I am the chromatid marked C, still all dark, carrying the same allele combination as one of the original parental chromosomes. What am I?",
+      "Parental (non-recombinant) chromatid",
+      "Chromatids not involved in a crossover keep the parental combination of alleles."
+     ],
+     [
+      "I am the small white band marked D, found at the same position on every chromatid. What am I?",
+      "Gene locus",
+      "Homologous chromosomes carry the same genes at the same loci, though the alleles may differ."
+     ],
+     [
+      "I am the light-shaded duplicated chromosome marked E. I carry the same genes as the dark chromosome, but I came from the other parent. What am I?",
+      "Homologous chromosome (homolog)",
+      "One homolog of each pair is maternal and one is paternal."
+     ]
+    ]
    ]
-  ]
+  ],
+  "fig": {
+   "img": "wq_5_2",
+   "caption": "Figure 5.2  One homologous pair during prophase I (top) and the four chromatids that end up in four gametes (bottom). Callouts A–E correspond to questions 26–30."
+  }
  },
  {
   "num": "5.3",
@@ -437,8 +505,42 @@
       "Shared, conserved features such as DNA, RNA and the genetic code support common ancestry."
      ]
     ]
+   ],
+   [
+    "PART D • Visual identification: A–E",
+    [
+     [
+      "I am the haploid cell represented by the single allele marked A on the edge of the square; I carry only one allele of this gene. What am I?",
+      "Gamete (an egg or sperm carrying allele P)",
+      "By the law of segregation, each gamete receives one allele of each gene."
+     ],
+     [
+      "I am the genotype marked B, with two identical dominant alleles. What term describes me?",
+      "Homozygous dominant (PP)",
+      "PP plants have purple flowers and make only P gametes."
+     ],
+     [
+      "I am the genotype marked C, with one dominant and one recessive allele. What term describes me?",
+      "Heterozygous (Pp)",
+      "Pp plants are purple because P is dominant; they make ½ P and ½ p gametes."
+     ],
+     [
+      "I am the genotype marked D, the only box showing the white phenotype. What term describes me?",
+      "Homozygous recessive (pp)",
+      "The recessive phenotype appears only when two recessive alleles are present (¼ of offspring here)."
+     ],
+     [
+      "I am the cross marked E between two heterozygotes for one gene, expected to give a 3 : 1 phenotype ratio. What am I?",
+      "Monohybrid cross",
+      "Pp × Pp gives 1 PP : 2 Pp : 1 pp, and 3 purple : 1 white."
+     ]
+    ]
    ]
-  ]
+  ],
+  "fig": {
+   "img": "wq_5_3",
+   "caption": "Figure 5.3  A Punnett square for flower colour in peas (P = purple, dominant; p = white, recessive). Callouts A–E correspond to questions 26–30."
+  }
  },
  {
   "num": "5.4",
@@ -584,8 +686,42 @@
       "All ee dogs are yellow, whatever their B genotype, so two 9:3:3:1 classes merge (3 + 1 = 4)."
      ]
     ]
+   ],
+   [
+    "PART D • Visual identification: A–E",
+    [
+     [
+      "I am the 17-unit distance marked A between genes y and w, calculated from the percentage of recombinant offspring. What am I?",
+      "Map distance in map units (centimorgans); 17% recombination frequency",
+      "1 map unit = 1% recombination; genes 17 cM apart recombine in about 17% of offspring."
+     ],
+     [
+      "We are genes y, w, m and f, all carried on the single structure marked B and inherited together more often than chance predicts. What are we?",
+      "Linked genes",
+      "Genes on the same chromosome are linked; crossing over separates them in proportion to their distance apart."
+     ],
+     [
+      "I am the large sex chromosome marked C, of which human females carry two and males carry one. What am I?",
+      "X chromosome",
+      "The X carries many genes; X-linked recessive traits are more common in males."
+     ],
+     [
+      "I am the small sex chromosome marked D, carrying the SRY gene, and found only in males. What am I?",
+      "Y chromosome",
+      "The Y has few genes; its SRY gene triggers testis development."
+     ],
+     [
+      "I am the gene at position E on the X chromosome, with no matching locus on the Y; males have only one copy of me. What kind of gene am I?",
+      "X-linked (sex-linked) gene; males are hemizygous",
+      "Males express whichever allele they inherit on their single X from their mother."
+     ]
+    ]
    ]
-  ]
+  ],
+  "fig": {
+   "img": "wq_5_4",
+   "caption": "Figure 5.4  Left: map positions (in map units) of four genes on one fruit-fly chromosome. Right: the human X and Y chromosomes. Callouts A–E correspond to questions 26–30."
+  }
  },
  {
   "num": "5.5",
@@ -731,8 +867,42 @@
       "Early detection allows the environment (diet) to be controlled from birth."
      ]
     ]
+   ],
+   [
+    "PART D • Visual identification: A–E",
+    [
+     [
+      "I am the temperature at point A, at which the hatchlings are 50% female and 50% male. What am I?",
+      "Pivotal temperature (about 29 °C)",
+      "Above it, most hatchlings are female; below it, most are male (temperature-dependent sex determination)."
+     ],
+     [
+      "I am the variable along the axis marked B, deliberately set by the researcher. What type of variable am I?",
+      "Independent variable (incubation temperature)",
+      "The independent variable is plotted on the x-axis."
+     ],
+     [
+      "I am the variable along the axis marked C, measured in response to the treatment. What type of variable am I?",
+      "Dependent variable (percentage of female hatchlings)",
+      "The dependent variable is plotted on the y-axis."
+     ],
+     [
+      "I am the line marked D, showing how ONE genotype's phenotype changes across environments. What am I?",
+      "Norm of reaction (reaction norm)",
+      "Each genotype has its own reaction norm; the two clones respond differently."
+     ],
+     [
+      "I am the vertical range marked E: the change in height of a single genotype from low to high environment. What property of the genotype do I show?",
+      "Phenotypic plasticity",
+      "The same genotype produces different phenotypes in different environments."
+     ]
+    ]
    ]
-  ]
+  ],
+  "fig": {
+   "img": "wq_5_5",
+   "caption": "Figure 5.5  Left: percentage of female sea-turtle hatchlings at different incubation temperatures. Right: height of two plant clones grown in three environments. Callouts A–E correspond to questions 26–30."
+  }
  },
  {
   "num": "5.6",
@@ -878,7 +1048,41 @@
       "Oocytes arrested in prophase I for decades are more prone to segregation errors."
      ]
     ]
+   ],
+   [
+    "PART D • Visual identification: A–E",
+    [
+     [
+      "We are the boxed pair marked A: the largest pair of non-sex chromosomes, one from each parent. What are we?",
+      "Homologous pair of autosomes (chromosome pair 1)",
+      "Humans have 22 pairs of autosomes plus one pair of sex chromosomes."
+     ],
+     [
+      "I am the boxed group marked B, three copies of chromosome 21 instead of two. What chromosomal condition do I show?",
+      "Trisomy 21 (Down syndrome)",
+      "An n + 1 gamete from nondisjunction fused with a normal gamete; 47 chromosomes in total."
+     ],
+     [
+      "I am the larger sex chromosome marked C. What am I?",
+      "X chromosome",
+      "This karyotype has one X and one Y, so the individual is male: 47,XY,+21."
+     ],
+     [
+      "I am the dark stripe marked D, one of the stained bands that help identify each chromosome. What am I?",
+      "Chromosome band (G-banding pattern)",
+      "Each chromosome pair has a characteristic banding pattern after staining."
+     ],
+     [
+      "I am the small sex chromosome marked E, carrying the SRY gene. What am I?",
+      "Y chromosome",
+      "With a Y present (SRY), the individual develops as male."
+     ]
+    ]
    ]
-  ]
+  ],
+  "fig": {
+   "img": "wq_5_6",
+   "caption": "Figure 5.6  A human karyotype prepared from metaphase chromosomes and arranged by size, centromere position and banding. Callouts A–E correspond to questions 26–30."
+  }
  }
 ]
