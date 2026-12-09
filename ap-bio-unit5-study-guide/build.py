@@ -85,7 +85,7 @@ def al_key(a):
 
 def punnett(spec):
     """{{PUN:top=AB,Ab;left=ab;mode=dom;big=1;tl=label;ll=label;cap=caption}}"""
-    o = dict(kv.split("=", 1) for kv in spec.split(";") if kv)
+    o = dict(kv.split("=", 1) for kv in re.split(r";(?=[a-z]+=)", spec) if kv)
     top = o["top"].split(","); left = o["left"].split(",")
     mode = o.get("mode", "dom")
     tl = o.get("tl", "&#9792; gametes"); ll = o.get("ll", "&#9794; gametes")
@@ -95,8 +95,15 @@ def punnett(spec):
         for x, y in zip(a1, a2):
             out.append(sorted([x, y], key=al_key))
         return out
+    phmap = dict(kv.split(":") for kv in o["ph"].split("/")) if o.get("ph") else None
+    seen = []
     def cls(gt):
+        key = "".join(a.replace("{", "").replace("}", "") for pair in gt for a in pair)
+        if phmap is not None: return phmap.get(key, "")
         if mode == "none": return ""
+        if mode == "geno":
+            if key not in seen: seen.append(key)
+            return f"c{min(seen.index(key), 4) + 1}"
         if mode == "id":
             n = sum(1 for pair in gt for a in pair if a[0].isupper())
             return f"c{min(n, 4) + 1}"
@@ -131,7 +138,7 @@ def assemble(toc):
 
 def find_pages(pdf_path, keys):
     with pdfplumber.open(pdf_path) as pdf:
-        texts = [(pg.extract_text() or "") for pg in pdf.pages]
+        texts = [(pg.extract_text() or "").replace("\ue092", ":") for pg in pdf.pages]
     found, start = {}, 3
     for key in keys:
         pat = r"(^|\n)\s*(\d+\.\s*)?" + r"[\s\S]{0,160}?".join(map(re.escape, key.split()))

@@ -169,3 +169,9 @@ dl.vocab dd { margin:0 0 0 .12in; font-size:10.3pt; }
 
 .q ol.ch.g4 { display:grid; grid-template-columns:repeat(4,1fr); }
 .q ol.ch.g2 { display:grid; grid-template-columns:1fr 1fr; column-gap:.2in; }
+.pun-cap { max-width:2.5in; margin-left:auto; margin-right:auto; line-height:1.25; }
+.exrow > .avoid { flex:0 0 auto; max-width:2.6in; }
+.box.ex { break-inside:avoid; } .box.ex.split { break-inside:auto; }
+.box.ex .exrow, .box.ex .ans, .box.ex .given { break-inside:avoid; }
+.box > .label, .ex .given, h2, h3 { break-after:avoid; }
+.box.ex > .label + .given { break-before:avoid; }

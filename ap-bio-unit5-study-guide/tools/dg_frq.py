@@ -55,3 +55,17 @@ ped(s, P, Lx, ["I", "II", "III"], [50, 140, 230])
 s.add(text(280, 290, "Figure 1. Inheritance of a rare trait in a family (shaded = affected)", 11, 700, "#333"))
 s.save(OUT + "frq_l2_pedigree.svg")
 print("ok2")
+
+# FRQ L3 pedigree (X-linked recessive)
+s = SVG(560, 300, "#fff")
+P = [(200, 50, "m", True, "I-1"), (280, 50, "f", False, "I-2"),
+     (70, 140, "m", False, "II-1"), (150, 140, "f", False, "II-2"), (240, 140, "m", False, "II-3"), (330, 140, "f", False, "II-4"), (410, 140, "m", False, "II-5"),
+     (70, 230, "m", True, "III-1"), (130, 230, "f", False, "III-2"), (190, 230, "m", False, "III-3"),
+     (340, 230, "m", True, "III-4"), (400, 230, "f", False, "III-5"), (460, 230, "m", False, "III-6")]
+Lx = [(212, 50, 268, 50), (240, 50, 240, 95), (150, 95, 330, 95), (150, 95, 150, 128), (240, 95, 240, 128), (330, 95, 330, 128),
+      (82, 140, 138, 140), (110, 140, 110, 185), (70, 185, 190, 185), (70, 185, 70, 218), (130, 185, 130, 218), (190, 185, 190, 218),
+      (342, 140, 398, 140), (370, 140, 370, 185), (340, 185, 460, 185), (340, 185, 340, 218), (400, 185, 400, 218), (460, 185, 460, 218)]
+ped(s, P, Lx, ["I", "II", "III"], [50, 140, 230])
+s.add(text(280, 290, "Figure 1. Inheritance of a rare trait in a family (shaded = affected)", 11, 700, "#333"))
+s.save(OUT + "frq_l3_pedigree.svg")
+print("ok3")

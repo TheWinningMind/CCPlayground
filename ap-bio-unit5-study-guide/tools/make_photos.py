@@ -54,3 +54,17 @@ plate([
     dict(src="m_29.jpg", letter="F", title="Dyads: pairs of cells after meiosis I"),
 ], 2, 700, 470, "meiosis_plate.jpg")
 print("ok")
+
+def crop(src, box, out, w=None):
+    im = Image.open(RAW / src).convert("RGB").crop(box)
+    if w: im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+    im.save(PH / out, quality=90)
+crop("snapdragon.png", (219, 56, 339, 179), "snap_red.jpg", 360)
+crop("snapdragon.png", (844, 56, 967, 186), "snap_pink.jpg", 360)
+crop("snapdragon.png", (461, 56, 585, 179), "snap_white.jpg", 360)
+for f in ["roan.jpg", "calico.jpg", "variegated.jpg", "sickle.jpg", "white_fly.jpg", "hydrangea.jpg", "himalayan2.jpg", "fox_summer.jpg", "xxy_karyo.jpg", "barr.jpg", "mirabilis.jpg"]:
+    im = Image.open(RAW / f); print(f, im.size)
+crop("calico.jpg", (560, 10, 980, 470), "calico_c.jpg", 700)
+crop("roan.jpg", (60, 80, 1240, 900), "roan_c.jpg", 900)
+crop("variegated.jpg", (300, 60, 1000, 640), "variegated_c.jpg", 800)
+crop("white_fly.jpg", (0, 0, 1280, 960), "white_fly_c.jpg", 800)
