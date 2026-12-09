@@ -1,0 +1,3136 @@
+{
+ "lessons": [
+  {
+   "num": 1,
+   "file": "Lesson1_Meiosis_and_Genetic_Diversity_5.1-5.2",
+   "title": "Meiosis and Genetic Diversity",
+   "topics": "CED Topics 5.1 Meiosis and 5.2 Meiosis and Genetic Diversity",
+   "objectives": [
+    "Explain how meiosis results in the transmission of chromosomes from one generation to the next.",
+    "Describe similarities and/or differences between the phases and outcomes of mitosis and meiosis.",
+    "Explain how the process of meiosis generates genetic diversity."
+   ],
+   "focus": [
+    "Meiosis is a **reduction division**: one round of DNA replication followed by two rounds of nuclear division produces four **haploid (n)** cells from one **diploid (2n)** cell.",
+    "In sexually reproducing organisms, meiosis and fertilization together keep the chromosome number constant from generation to generation.",
+    "Be able to track **ploidy, chromosome number, chromatid number and DNA content** through every stage, and identify a stage from a diagram.",
+    "Explain the three sources of variation: **crossing over**, **independent assortment** and **random fertilization**."
+   ],
+   "vocab": [
+    "homologous chromosomes",
+    "sister chromatids",
+    "diploid (2n)",
+    "haploid (n)",
+    "synapsis",
+    "tetrad (bivalent)",
+    "chiasma",
+    "crossing over",
+    "independent assortment",
+    "random fertilization",
+    "gamete",
+    "zygote",
+    "reduction division",
+    "cohesin",
+    "recombinant chromatid"
+   ],
+   "mindmap": {
+    "id": "mm1",
+    "center": "Meiosis &amp; Genetic Diversity",
+    "sub": "Topics 5.1–5.2",
+    "branches": [
+     {
+      "title": "Purpose &amp; Outcome",
+      "items": [
+       "**Reduction division**: diploid (2n) germ cell → four haploid (n) cells",
+       "Makes **gametes** in animals and **spores** in plants and fungi",
+       "Fertilization (n + n) restores 2n, so chromosome number stays **constant** across generations",
+       "Humans: 2n = 46 → n = 23"
+      ]
+     },
+     {
+      "title": "Key Vocabulary",
+      "items": [
+       "**Homologous chromosomes**: one maternal and one paternal; same genes at the same loci, possibly different alleles",
+       "**Sister chromatids**: identical copies joined at the centromere by cohesin",
+       "**Tetrad (bivalent)**: a synapsed pair of homologs (4 chromatids)",
+       "**Chiasma**: the visible site of crossing over"
+      ]
+     },
+     {
+      "title": "Meiosis I: Reductional",
+      "items": [
+       "**Prophase I**: synapsis; crossing over between non-sister chromatids",
+       "**Metaphase I**: homologous **pairs** line up at the plate; random orientation",
+       "**Anaphase I**: homologs separate; sister chromatids stay together",
+       "**Telophase I**: two haploid cells; chromosomes still duplicated"
+      ]
+     },
+     {
+      "title": "Meiosis II: Equational",
+      "items": [
+       "**No DNA replication** before meiosis II",
+       "Resembles mitosis, but in haploid cells",
+       "**Anaphase II**: sister chromatids separate",
+       "Result: four genetically distinct haploid cells, each chromosome with one chromatid"
+      ]
+     },
+     {
+      "title": "Sources of Genetic Variation",
+      "items": [
+       "**Crossing over** (prophase I): recombinant chromatids with new allele combinations",
+       "**Independent assortment** (metaphase I): 2^n^ combinations; humans 2^23^ ≈ 8.4 million",
+       "**Random fertilization**: about 70 trillion (2^23^ × 2^23^) zygote combinations",
+       "**Mutation** is the original source of new alleles"
+      ]
+     },
+     {
+      "title": "Mitosis vs Meiosis",
+      "items": [
+       "**Mitosis**: 1 division, 2 identical diploid cells; growth, repair, asexual reproduction",
+       "**Meiosis**: 2 divisions, 4 distinct haploid cells; sexual reproduction",
+       "Synapsis and crossing over occur **only in meiosis I**",
+       "Both are preceded by **one S phase**"
+      ]
+     }
+    ],
+    "top": {
+     "title": "Why It Matters",
+     "items": [
+      "Variation is the raw material for **natural selection**",
+      "Errors in meiosis (**nondisjunction**) cause aneuploidy (see 5.6)",
+      "Behaviour of chromosomes in meiosis explains **Mendel's laws** (5.3)"
+     ]
+    },
+    "bottom": null
+   },
+   "flowcharts": [
+    {
+     "id": "fc1a",
+     "title": "Meiosis Step by Step: From One Diploid Cell to Four Haploid Gametes",
+     "items": [
+      {
+       "type": "node",
+       "t": "Interphase: G1",
+       "d": "Diploid (2n) germ cell; each chromosome has one chromatid. DNA = 2c",
+       "k": "start"
+      },
+      {
+       "type": "node",
+       "t": "S phase: DNA replication",
+       "d": "Each chromosome now has two identical sister chromatids joined by cohesin. Still 2n; DNA = 4c",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Prophase I",
+       "d": "Chromosomes condense; homologs pair (**synapsis**) to form **tetrads**; **crossing over** at chiasmata exchanges segments of non-sister chromatids",
+       "k": "key"
+      },
+      {
+       "type": "node",
+       "t": "Metaphase I",
+       "d": "Homologous **pairs** line up at the metaphase plate; each pair orients randomly (**independent assortment**)",
+       "k": "key"
+      },
+      {
+       "type": "node",
+       "t": "Anaphase I",
+       "d": "Homologs move to opposite poles; cohesin at centromeres is protected, so sister chromatids stay joined",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Telophase I and cytokinesis",
+       "d": "Two **haploid (n)** cells; each chromosome still has two chromatids. DNA = 2c per cell",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Interkinesis",
+       "d": "Brief pause. **No S phase**: DNA is NOT replicated again",
+       "k": "warn"
+      },
+      {
+       "type": "node",
+       "t": "Prophase II and Metaphase II",
+       "d": "Duplicated chromosomes line up **individually** at the plate of each cell",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Anaphase II",
+       "d": "Centromeric cohesin is cleaved; **sister chromatids separate** and move to opposite poles",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Telophase II and cytokinesis",
+       "d": "Four genetically distinct haploid (n) cells; each chromosome has one chromatid. DNA = 1c",
+       "k": "end"
+      }
+     ],
+     "caption": "Figure 1.1  The sequence of events in meiosis. Amber boxes mark the two events that generate variation; the red box marks the step students most often get wrong.",
+     "notes": [],
+     "width": 820
+    },
+    {
+     "id": "fc1b",
+     "title": "How Meiosis and Fertilization Generate Genetic Diversity",
+     "items": [
+      {
+       "type": "node",
+       "t": "Sexual reproduction",
+       "d": "Diploid parents each make haploid gametes by meiosis",
+       "k": "start"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "Crossing over",
+          "d": "Prophase I",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Non-sister chromatids exchange segments at chiasmata",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Recombinant chromatids",
+          "d": "New combinations of alleles on the same chromosome",
+          "k": "step"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Independent assortment",
+          "d": "Metaphase I",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Each homologous pair orients randomly, independent of other pairs",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "2^n^ chromosome combinations",
+          "d": "Humans: 2^23^ ≈ 8.4 million per gamete",
+          "k": "step"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Random fertilization",
+          "d": "Any sperm × any egg",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Each gamete is one of millions of possible types",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "2^23^ × 2^23^ ≈ 7 × 10^13^",
+          "d": "zygote combinations, before crossing over is counted",
+          "k": "step"
+         }
+        ]
+       ],
+       "labels": [
+        "Mechanism 1",
+        "Mechanism 2",
+        "Mechanism 3"
+       ]
+      },
+      {
+       "type": "node",
+       "t": "Genetically unique offspring",
+       "d": "Except identical twins",
+       "k": "key"
+      },
+      {
+       "type": "node",
+       "t": "Genetic variation in the population",
+       "d": "Raw material on which natural selection acts",
+       "k": "end"
+      }
+     ],
+     "caption": "Figure 1.2  The three mechanisms that shuffle existing alleles into new combinations. Mutation, which creates new alleles, is the ultimate source of variation.",
+     "notes": [],
+     "width": 900
+    },
+    {
+     "id": "fc1c",
+     "title": "Identify the Stage: Mitosis, Meiosis I or Meiosis II?",
+     "items": [
+      {
+       "type": "node",
+       "t": "Look at a dividing cell",
+       "d": "Count the chromosomes and look at how they are arranged",
+       "k": "start"
+      },
+      {
+       "type": "q",
+       "q": "Are homologous chromosomes paired as tetrads, or are pairs lined up together at the plate?",
+       "yes": "Meiosis I",
+       "ydet": "Prophase I (synapsis) or metaphase I (pairs at the plate)",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "end"
+      },
+      {
+       "type": "q",
+       "q": "Are homologs moving apart while each chromosome still has two chromatids?",
+       "yes": "Anaphase I",
+       "ydet": "Sister chromatids stay joined",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "end"
+      },
+      {
+       "type": "q",
+       "q": "Is there an odd number of chromosomes, or no homologous pairs (each chromosome unique)?",
+       "yes": "Meiosis II (haploid cell)",
+       "ydet": "Single duplicated chromosomes line up, or sister chromatids separate",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "end"
+      },
+      {
+       "type": "node",
+       "t": "Homologs present but not paired",
+       "d": "Each duplicated chromosome lines up individually and sister chromatids separate",
+       "k": "ans"
+      },
+      {
+       "type": "node",
+       "t": "Mitosis (diploid cell)",
+       "d": "The result is two identical diploid daughter cells",
+       "k": "end"
+      }
+     ],
+     "caption": "Figure 1.3  A decision path for identifying a cell's stage of division on an exam diagram.",
+     "notes": [],
+     "width": 820
+    }
+   ],
+   "tables": [
+    {
+     "title": "Tracking a Human Cell Through Meiosis",
+     "caption": "Table 1.1  c = the DNA content of one haploid set of single-chromatid chromosomes. Ploidy counts chromosome SETS, not chromatids.",
+     "head": [
+      "Stage",
+      "Ploidy",
+      "Chromosomes per cell",
+      "Chromatids per chromosome",
+      "DNA content"
+     ],
+     "widths": [
+      2700,
+      1300,
+      2000,
+      2280,
+      1800
+     ],
+     "rows": [
+      [
+       "G1 (before replication)",
+       "2n",
+       "46",
+       "1",
+       "2c"
+      ],
+      [
+       "G2 / Prophase I (after S phase)",
+       "2n",
+       "46",
+       "2",
+       "4c"
+      ],
+      [
+       "End of Telophase I (each cell)",
+       "n",
+       "23",
+       "2",
+       "2c"
+      ],
+      [
+       "End of Telophase II (each gamete)",
+       "n",
+       "23",
+       "1",
+       "1c"
+      ],
+      [
+       "Zygote after fertilization",
+       "2n",
+       "46",
+       "1",
+       "2c"
+      ]
+     ]
+    },
+    {
+     "title": "Mitosis vs Meiosis at a Glance",
+     "caption": "Table 1.2  Similarities and differences frequently tested on the AP exam.",
+     "head": [
+      "Feature",
+      "Mitosis",
+      "Meiosis"
+     ],
+     "widths": [
+      2600,
+      3740,
+      3740
+     ],
+     "rows": [
+      [
+       "DNA replications / divisions",
+       "1 / 1",
+       "1 / 2"
+      ],
+      [
+       "Synapsis and crossing over",
+       "Do not occur",
+       "Occur in prophase I"
+      ],
+      [
+       "Arrangement at metaphase",
+       "Individual chromosomes at the plate",
+       "MI: homologous pairs; MII: individual chromosomes"
+      ],
+      [
+       "What separates in anaphase",
+       "Sister chromatids",
+       "AI: homologs; AII: sister chromatids"
+      ],
+      [
+       "Products",
+       "2 cells, diploid (if parent is 2n), genetically identical",
+       "4 cells, haploid, genetically distinct"
+      ],
+      [
+       "Role",
+       "Growth, tissue repair, asexual reproduction",
+       "Gamete (animals) or spore (plants, fungi) production"
+      ],
+      [
+       "Where (animals)",
+       "Somatic cells throughout the body",
+       "Germ cells in the gonads (testes, ovaries)"
+      ]
+     ]
+    }
+   ],
+   "misconceptions": [
+    [
+     "Meiosis I separates sister chromatids.",
+     "Meiosis I separates **homologous chromosomes**. Sister chromatids stay joined until **anaphase II**.",
+     "Diagram items ask you to name the stage or to predict the chromatid count in each daughter cell."
+    ],
+    [
+     "Cells at the end of meiosis I are diploid because each chromosome still has two chromatids.",
+     "Ploidy counts **chromosome sets**, not chromatids. After meiosis I each cell has one set (n), even though each chromosome is still duplicated.",
+     "Count chromosomes by counting centromeres, not chromatids."
+    ],
+    [
+     "DNA replicates again before meiosis II.",
+     "There is **no S phase** between meiosis I and II. This is why DNA content halves twice (4c → 2c → 1c).",
+     "Graphs of DNA content per cell over time; you must explain the two drops."
+    ],
+    [
+     "Homologous chromosomes are identical copies.",
+     "Homologs carry the **same genes at the same loci** but may have **different alleles**. Sister chromatids are the identical copies.",
+     "Labelling items: distinguish homologs from sister chromatids."
+    ],
+    [
+     "Crossing over happens between sister chromatids.",
+     "Crossing over that generates variation occurs between **non-sister chromatids** of homologous chromosomes during prophase I.",
+     "Explain why crossing over makes recombinant gametes; sister chromatids are identical, so swapping parts changes nothing."
+    ],
+    [
+     "Independent assortment happens in anaphase II.",
+     "Independent assortment results from the **random orientation of homologous pairs at metaphase I**.",
+     "Link the law of independent assortment to the correct phase."
+    ],
+    [
+     "A gamete can receive both homologs of a pair, or neither.",
+     "Normal meiosis gives each gamete **exactly one chromosome from each homologous pair**. Receiving both or neither is **nondisjunction**, an error.",
+     "Predict the results of normal meiosis vs nondisjunction (5.6)."
+    ],
+    [
+     "Meiosis produces identical gametes, so variation comes only from mutation.",
+     "Meiosis **reshuffles existing alleles** (crossing over, independent assortment); fertilization combines gametes at random. Mutation creates **new** alleles.",
+     "Short-answer: “Describe TWO ways meiosis increases genetic variation.”"
+    ],
+    [
+     "Homologous chromosomes pair up in mitosis too.",
+     "**Synapsis occurs only in meiosis I.** In mitosis each duplicated chromosome lines up individually.",
+     "Compare the metaphase of mitosis with metaphase I."
+    ],
+    [
+     "Haploid cells cannot divide.",
+     "Haploid cells divide by **mitosis** in many organisms (e.g., plant gametophytes, fungi, male honeybees). Only meiosis requires homologous pairs.",
+     "Life-cycle diagrams: identify where mitosis and meiosis occur."
+    ],
+    [
+     "Meiosis occurs throughout the body.",
+     "In animals, meiosis occurs only in **germ cells** of the gonads; somatic cells divide by mitosis.",
+     "Identify which cells could undergo meiosis in an experimental scenario."
+    ]
+   ],
+   "dyk": [
+    [
+     "A single human can make about 8.4 million (2^23^) different combinations of chromosomes in gametes by independent assortment alone; random fertilization raises the number of possible zygotes to roughly 70 trillion.",
+     "Use 2^n^ to calculate the number of possible gametes, where n is the haploid number."
+    ],
+    [
+     "Human oocytes start meiosis I before birth and then **pause in prophase I** for years, sometimes more than 40. Meiosis II is completed only if the egg is fertilized.",
+     "This long arrest helps explain the rise in nondisjunction with maternal age (5.6)."
+    ],
+    [
+     "In oogenesis, cytokinesis is **unequal**: one large egg and small **polar bodies** form. Spermatogenesis produces four functional sperm.",
+     "The egg keeps most of the cytoplasm, including organelles such as mitochondria (non-nuclear inheritance, 5.4)."
+    ],
+    [
+     "Each human meiosis averages roughly 50 crossovers. Each homologous pair usually needs **at least one chiasma** to separate correctly at anaphase I.",
+     "Chiasmata hold homologs together until anaphase I, helping them segregate properly."
+    ],
+    [
+     "Homologs are held together during prophase I by a protein “zipper” called the **synaptonemal complex**.",
+     "Synapsis is unique to meiosis."
+    ],
+    [
+     "A protein named **shugoshin** (Japanese for “guardian spirit”) protects cohesin at the centromeres during meiosis I, so sister chromatids do not separate too early.",
+     "Explains why sister chromatids stay together in anaphase I but separate in anaphase II."
+    ],
+    [
+     "Mules (horse 2n = 64 × donkey 2n = 62) have 63 chromosomes. Their chromosomes cannot pair properly in meiosis I, so mules are almost always **sterile**.",
+     "Homologous pairing is required for normal meiosis."
+    ],
+    [
+     "Healthy human males produce on the order of **1,500 sperm every second**.",
+     "Spermatogenesis is continuous from puberty; oogenesis is not."
+    ],
+    [
+     "In plants, meiosis produces **spores**, not gametes; the gametes are made later by mitosis in the haploid gametophyte (alternation of generations).",
+     "Meiosis reduces chromosome number; what the haploid cells become depends on the life cycle."
+    ],
+    [
+     "The **Red Queen hypothesis** proposes that sex persists because constantly reshuffled genotypes help hosts keep pace with rapidly evolving parasites.",
+     "Connects genetic variation to natural selection (Unit 7)."
+    ],
+    [
+     "Crossovers are not random along chromosomes; they cluster at **recombination hotspots**.",
+     "Map distances (5.4) therefore do not always match physical distances."
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "file": "Lesson2_Mendelian_Genetics_5.3",
+   "title": "Mendelian Genetics",
+   "topics": "CED Topic 5.3 Mendelian Genetics",
+   "objectives": [
+    "Explain how shared, conserved, fundamental processes and features support the concept of common ancestry for all organisms.",
+    "Explain the inheritance of genes and traits as described by Mendel's laws."
+   ],
+   "focus": [
+    "Each diploid organism carries **two alleles** of each gene, one from each parent; a population may hold **many alleles** of a gene.",
+    "**Law of segregation**: the two alleles of a gene separate during gamete formation. **Law of independent assortment**: genes on different chromosomes assort independently.",
+    "Use **Punnett squares and probability** (product and sum rules) to predict outcomes; use **chi-square** to test whether data fit a hypothesis.",
+    "Recognize autosomal dominant and recessive patterns in **pedigrees**.",
+    "Conserved features (DNA and RNA as genetic material, a universal genetic code, shared metabolic pathways) are evidence of **common ancestry**."
+   ],
+   "vocab": [
+    "gene",
+    "locus",
+    "allele",
+    "genotype",
+    "phenotype",
+    "homozygous",
+    "heterozygous",
+    "dominant",
+    "recessive",
+    "true-breeding",
+    "P, F1, F2",
+    "monohybrid cross",
+    "dihybrid cross",
+    "test cross",
+    "product rule",
+    "sum rule",
+    "chi-square",
+    "null hypothesis",
+    "pedigree",
+    "carrier"
+   ],
+   "mindmap": {
+    "id": "mm2",
+    "center": "Mendelian Genetics",
+    "sub": "Topic 5.3",
+    "branches": [
+     {
+      "title": "Genes &amp; Alleles",
+      "items": [
+       "**Gene**: DNA segment at a **locus**; **alleles** are its alternative versions",
+       "Each diploid organism has **two alleles** per gene, one from each parent",
+       "A population can contain **many** alleles of a gene",
+       "**Homozygous** (AA, aa) vs **heterozygous** (Aa); genotype → phenotype"
+      ]
+     },
+     {
+      "title": "Mendel's Method",
+      "items": [
+       "Pea plants: self- or cross-pollinated; short generations; clear either/or traits",
+       "Started with **true-breeding** P generation → F1 → F2",
+       "Counted large samples and used **ratios** (quantitative)",
+       "Overturned **blending** with **particulate** inheritance"
+      ]
+     },
+     {
+      "title": "Law of Segregation",
+      "items": [
+       "The two alleles of a gene **separate** into different gametes",
+       "Basis: homologs separate in **anaphase I**",
+       "Monohybrid F2: **3:1** phenotype, **1:2:1** genotype",
+       "Each gamete carries **one** allele of each gene"
+      ]
+     },
+     {
+      "title": "Law of Independent Assortment",
+      "items": [
+       "Alleles of different genes assort **independently**",
+       "Basis: random orientation of pairs in **metaphase I**",
+       "Dihybrid F2: **9:3:3:1**; AaBb makes AB, Ab, aB, ab (¼ each)",
+       "Applies to genes on **different chromosomes** (or far apart)"
+      ]
+     },
+     {
+      "title": "Probability &amp; Test Cross",
+      "items": [
+       "**Product rule** (AND): multiply independent probabilities",
+       "**Sum rule** (OR): add mutually exclusive probabilities",
+       "**Test cross**: unknown × homozygous recessive",
+       "All dominant offspring → AA; 1:1 → Aa"
+      ]
+     },
+     {
+      "title": "Pedigrees &amp; Human Traits",
+      "items": [
+       "**Autosomal recessive**: can skip generations; unaffected carrier parents (CF, sickle cell, Tay-Sachs)",
+       "**Autosomal dominant**: every affected child has an affected parent (Huntington's)",
+       "Squares = males, circles = females; shaded = affected"
+      ]
+     },
+     {
+      "title": "Chi-Square (χ^2^)",
+      "items": [
+       "χ^2^ = Σ (o − e)^2^ / e",
+       "df = number of classes − 1; compare with critical value at p = 0.05",
+       "χ^2^ < critical → **fail to reject** H~0~ (differences due to chance)",
+       "χ^2^ ≥ critical → **reject** H~0~"
+      ]
+     }
+    ],
+    "top": {
+     "title": "Common Ancestry (EVO)",
+     "items": [
+      "DNA and RNA carry genetic information in **all** organisms",
+      "Nearly **universal genetic code**",
+      "Shared metabolic pathways (e.g., **glycolysis**) and conserved meiosis in eukaryotes"
+     ]
+    },
+    "bottom": null
+   },
+   "flowcharts": [
+    {
+     "id": "fc2a",
+     "title": "Solving Any Mendelian Cross: The Six-Step Method",
+     "items": [
+      {
+       "type": "node",
+       "t": "1. Read the problem and define the symbols",
+       "d": "Choose letters: capital = dominant (A), lowercase = recessive (a). Write the key.",
+       "k": "start"
+      },
+      {
+       "type": "node",
+       "t": "2. Write the parental genotypes",
+       "d": "Use the phenotype and the clues: true-breeding = homozygous; a recessive phenotype = aa",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "3. Determine the gametes",
+       "d": "**Segregation**: one allele per gene. **Independent assortment**: AaBb → AB, Ab, aB, ab (use FOIL)",
+       "k": "key"
+      },
+      {
+       "type": "node",
+       "t": "4. Combine the gametes",
+       "d": "Punnett square (one or two genes) or the **product rule** (three or more genes)",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "5. Tally the outcomes",
+       "d": "List genotype ratios and phenotype ratios separately; convert to fractions or percentages",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "6. Check and evaluate",
+       "d": "Do the fractions sum to 1? Compare observed with expected using **χ^2^** if data are given",
+       "k": "end"
+      }
+     ],
+     "caption": "Figure 2.1  A reliable sequence for monohybrid, dihybrid and multi-gene problems.",
+     "notes": [],
+     "width": 820
+    },
+    {
+     "id": "fc2b",
+     "title": "Mendel's Monohybrid Experiment and the Law of Segregation",
+     "items": [
+      {
+       "type": "node",
+       "t": "P generation",
+       "d": "True-breeding purple (PP) × true-breeding white (pp)",
+       "k": "start"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "Purple parent gametes",
+          "d": "All carry P",
+          "k": "step"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "White parent gametes",
+          "d": "All carry p",
+          "k": "step"
+         }
+        ]
+       ],
+       "labels": null
+      },
+      {
+       "type": "node",
+       "t": "F1 generation",
+       "d": "All Pp: **100% purple**. The white allele is hidden, not lost",
+       "k": "key"
+      },
+      {
+       "type": "node",
+       "t": "F1 self-fertilized (Pp × Pp)",
+       "d": "Each parent makes gametes ½ P and ½ p (**segregation**)",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "F2 genotypes",
+       "d": "¼ PP : ½ Pp : ¼ pp, a **1:2:1** genotype ratio",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "F2 phenotypes",
+       "d": "¾ purple : ¼ white, a **3:1** phenotype ratio (Mendel: 705 purple : 224 white)",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Conclusion",
+       "d": "Inheritance is **particulate**: alleles stay intact and separate into gametes",
+       "k": "end"
+      }
+     ],
+     "caption": "Figure 2.2  Mendel's reasoning from P to F2. The reappearance of white flowers in the F2 disproved blending inheritance.",
+     "notes": [],
+     "width": 820
+    },
+    {
+     "id": "fc2c",
+     "title": "Test Cross: Revealing an Unknown Genotype",
+     "items": [
+      {
+       "type": "node",
+       "t": "Organism with the dominant phenotype",
+       "d": "Its genotype is unknown: AA or Aa?",
+       "k": "start"
+      },
+      {
+       "type": "node",
+       "t": "Cross it with a homozygous recessive (aa)",
+       "d": "The aa parent contributes only a, so the offspring phenotypes reveal the unknown parent's gametes",
+       "k": "key"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "All offspring show the dominant phenotype",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Unknown parent is AA",
+          "d": "Makes only A gametes",
+          "k": "end"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "About ½ dominant : ½ recessive (1:1)",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Unknown parent is Aa",
+          "d": "Makes ½ A and ½ a gametes",
+          "k": "end"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Dihybrid: 1:1:1:1",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Unknown parent is AaBb",
+          "d": "The genes assort independently. A large excess of parental types suggests linkage (5.4)",
+          "k": "end"
+         }
+        ]
+       ],
+       "labels": [
+        "Result 1",
+        "Result 2",
+        "Two genes"
+       ]
+      }
+     ],
+     "caption": "Figure 2.3  Interpreting test-cross results. A single recessive offspring proves the parent is heterozygous.",
+     "notes": [],
+     "width": 900
+    },
+    {
+     "id": "fc2d",
+     "title": "Chi-Square Analysis: Do the Data Fit the Hypothesis?",
+     "items": [
+      {
+       "type": "node",
+       "t": "State the null hypothesis (H~0~)",
+       "d": "e.g., “There is no statistically significant difference between observed and expected; the genes assort independently (9:3:3:1).”",
+       "k": "start"
+      },
+      {
+       "type": "node",
+       "t": "Calculate the expected values",
+       "d": "Expected = predicted fraction × total offspring",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Calculate χ^2^ = Σ (o − e)^2^ / e",
+       "d": "Do one term per phenotypic class, then add them",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Find the degrees of freedom",
+       "d": "df = number of phenotypic classes − 1",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Compare with the critical value at p = 0.05",
+       "d": "df 1: 3.84 · df 2: 5.99 · df 3: 7.81 · df 4: 9.49",
+       "k": "key"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "χ^2^ < critical value",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Fail to reject H~0~",
+          "d": "Deviations are likely due to random chance; the data support the model",
+          "k": "end"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "χ^2^ ≥ critical value",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Reject H~0~",
+          "d": "Some factor other than chance is acting (e.g., linkage, lethality, sex linkage)",
+          "k": "warn"
+         }
+        ]
+       ],
+       "labels": [
+        "Smaller",
+        "Equal or larger"
+       ]
+      }
+     ],
+     "caption": "Figure 2.4  The chi-square decision path. Never write “prove”: data can only support or fail to support a hypothesis.",
+     "notes": [],
+     "width": 820
+    },
+    {
+     "id": "fc2e",
+     "title": "Reading a Pedigree: Autosomal Dominant or Recessive?",
+     "items": [
+      {
+       "type": "node",
+       "t": "Examine the pedigree",
+       "d": "Shaded = affected. Look for the two key clues below",
+       "k": "start"
+      },
+      {
+       "type": "q",
+       "q": "Do two unaffected parents have an affected child?",
+       "yes": "Recessive",
+       "ydet": "Both parents are heterozygous carriers (Aa × Aa); the affected child is aa. Risk for each child: ¼",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "end"
+      },
+      {
+       "type": "q",
+       "q": "Do two affected parents have an unaffected child?",
+       "yes": "Dominant",
+       "ydet": "Both parents are heterozygous (Aa × Aa); the unaffected child is aa",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "end"
+      },
+      {
+       "type": "q",
+       "q": "Does the trait appear in every generation, with each affected person having an affected parent?",
+       "yes": "Probably dominant",
+       "ydet": "Supportive but not conclusive; test each hypothesis against every family",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "ans"
+      },
+      {
+       "type": "node",
+       "t": "Probably recessive or undetermined",
+       "d": "Skipped generations suggest recessive. Assign genotypes to every person and check for contradictions",
+       "k": "ans"
+      }
+     ],
+     "caption": "Figure 2.5  The two decisive clues for autosomal pedigrees. Sex-linked patterns are added in 5.4.",
+     "notes": [],
+     "width": 820
+    }
+   ],
+   "tables": [
+    {
+     "title": "Classic Mendelian Ratios",
+     "caption": "Table 2.1  Expected ratios assume complete dominance and independent assortment.",
+     "head": [
+      "Cross",
+      "Genotype ratio",
+      "Phenotype ratio",
+      "What it tells you"
+     ],
+     "widths": [
+      2300,
+      2700,
+      2080,
+      3000
+     ],
+     "rows": [
+      [
+       "Aa × Aa",
+       "1 AA : 2 Aa : 1 aa",
+       "3 : 1",
+       "Both parents heterozygous"
+      ],
+      [
+       "Aa × aa (test cross)",
+       "1 Aa : 1 aa",
+       "1 : 1",
+       "Unknown parent heterozygous"
+      ],
+      [
+       "AA × aa",
+       "All Aa",
+       "All dominant",
+       "Parents true-breeding"
+      ],
+      [
+       "AaBb × AaBb",
+       "9 genotype classes",
+       "9 : 3 : 3 : 1",
+       "Two genes, independent assortment"
+      ],
+      [
+       "AaBb × aabb",
+       "1 AaBb : 1 Aabb : 1 aaBb : 1 aabb",
+       "1 : 1 : 1 : 1",
+       "Dihybrid test cross, unlinked genes"
+      ]
+     ]
+    }
+   ],
+   "misconceptions": [
+    [
+     "Dominant alleles are the most common alleles in a population.",
+     "Dominance describes how alleles **interact in a heterozygote**, not how frequent they are. Huntington's allele is dominant but rare; the allele for five fingers is recessive but common.",
+     "Distractor choices often confuse dominance with frequency."
+    ],
+    [
+     "A dominant allele “suppresses” or switches off the recessive allele.",
+     "A recessive allele usually codes for a **non-functional or less functional protein**; one functional allele makes enough product to produce the dominant phenotype.",
+     "Explain dominance at the molecular (protein) level."
+    ],
+    [
+     "A 3:1 ratio means that a family of four children will have exactly three dominant and one recessive.",
+     "Ratios are **probabilities**; each fertilization is an independent event. Small samples often deviate from expected ratios.",
+     "Probability calculations; why large sample sizes are needed."
+    ],
+    [
+     "A couple who already had three affected children is less likely to have a fourth.",
+     "Each child is an **independent event**: the probability stays ¼ for an Aa × Aa couple.",
+     "Pedigree probability questions."
+    ],
+    [
+     "Genotype ratios and phenotype ratios are the same.",
+     "Monohybrid F2: genotype **1:2:1**, phenotype **3:1**, because AA and Aa share a phenotype.",
+     "Always state which ratio a question asks for."
+    ],
+    [
+     "The gametes of an AaBb individual are Aa and Bb.",
+     "Gametes are **haploid** and carry **one allele of each gene**: AB, Ab, aB, ab.",
+     "Gamete-listing items and Punnett square setup."
+    ],
+    [
+     "All genes assort independently.",
+     "Only genes on **different chromosomes** (or far apart on one) assort independently. **Linked** genes deviate (5.4).",
+     "Data with excess parental types → reject independent assortment."
+    ],
+    [
+     "A test cross uses a homozygous dominant individual.",
+     "A test cross uses a **homozygous recessive** (aa) individual, which can contribute only recessive alleles.",
+     "Design a cross to determine an unknown genotype."
+    ],
+    [
+     "A chi-square test proves a hypothesis is correct.",
+     "χ^2^ only lets you **reject** or **fail to reject** the null hypothesis. Failing to reject means the data are consistent with it, not that it is proven.",
+     "Use the exact phrasing “fail to reject the null hypothesis.”"
+    ],
+    [
+     "To find the probability of “A or B,” multiply the probabilities.",
+     "Multiply for **AND** (independent events); add for **OR** (mutually exclusive events).",
+     "Multi-step probability calculations in FRQs."
+    ],
+    [
+     "Heterozygous carriers of a recessive disease allele have the disease.",
+     "Carriers (Aa) are usually **unaffected**, because one functional allele is enough; they can pass the allele on.",
+     "Identify carriers in a pedigree."
+    ],
+    [
+     "Each gene controls exactly one trait, and each trait is controlled by one gene.",
+     "Many traits are **polygenic**, and many genes are **pleiotropic** (affect several traits). Mendel studied simple cases on purpose.",
+     "A bridge to deviations from Mendel's model (5.4)."
+    ]
+   ],
+   "dyk": [
+    [
+     "Mendel grew and analysed close to **30,000 pea plants** between 1856 and 1863.",
+     "Large sample sizes reduce the effect of chance: the basis of statistical analysis."
+    ],
+    [
+     "Mendel's 1866 paper was largely ignored for 34 years until it was **rediscovered in 1900** by Hugo de Vries, Carl Correns and Erich von Tschermak.",
+     "Its importance was recognized only once chromosomes and meiosis were understood."
+    ],
+    [
+     "The **wrinkled-seed allele** Mendel studied is caused by a transposon inserted into the gene for **starch-branching enzyme**. Less starch and more sugar make the seeds absorb more water and then wrinkle as they dry.",
+     "Genotype → protein → phenotype: a recessive allele that is non-functional."
+    ],
+    [
+     "In 1936 the statistician R. A. Fisher argued that Mendel's data fit the expected ratios **“too well”**. The debate continues, but Mendel's conclusions stand.",
+     "Real data normally show random deviation; χ^2^ values of almost exactly zero are unusual."
+    ],
+    [
+     "Mendel was an Augustinian monk at St Thomas's Abbey in Brno (now Czech Republic) and studied physics and mathematics at the University of Vienna.",
+     "His mathematical training led him to analyse **ratios**."
+    ],
+    [
+     "The genetic code is so universal that the **human insulin gene** can be expressed in *E. coli* to make medical insulin.",
+     "Strong evidence for common ancestry (EVO)."
+    ],
+    [
+     "The enzymes of **glycolysis** are found in nearly every living organism, from bacteria to humans.",
+     "A conserved metabolic pathway points to a common ancestor."
+    ],
+    [
+     "About **1 in 25** people of Northern European ancestry is a carrier of a cystic fibrosis allele.",
+     "Carrier (Aa) frequencies are much higher than the frequency of affected (aa) individuals."
+    ],
+    [
+     "Huntington's disease symptoms usually begin between ages **30 and 50**, often after a person has had children, which is why this lethal dominant allele persists.",
+     "Natural selection acts weakly on traits expressed after reproduction."
+    ],
+    [
+     "Punnett squares grow fast: a trihybrid cross needs 64 boxes and a four-gene cross 256. The **product rule** gets the same answers in seconds.",
+     "P(aabbcc) from AaBbCc × AaBbCc = ¼ × ¼ × ¼ = 1/64."
+    ],
+    [
+     "Reginald Punnett, who invented the Punnett square around 1905, also co-discovered **genetic linkage** with William Bateson.",
+     "Linked genes produce the deviations from 9:3:3:1 studied in 5.4."
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "file": "Lesson3_Non-Mendelian_Genetics_5.4",
+   "title": "Non-Mendelian Genetics",
+   "topics": "CED Topic 5.4 Non-Mendelian Genetics",
+   "objectives": [
+    "Explain deviations from Mendel's model of the inheritance of traits."
+   ],
+   "focus": [
+    "Many traits do not follow Mendel's ratios; such patterns are identified by **quantitative analysis** when observed ratios differ statistically from predicted ratios (χ^2^).",
+    "**Linked genes** close together on one chromosome tend to be inherited together; recombination frequency is used to calculate **map distance**.",
+    "**Sex-linked** traits: inheritance can often be predicted from the sex of the parent carrying the allele.",
+    "Many traits result from **multiple genes** and/or physiological processes acting together, so they do not segregate in Mendelian ratios.",
+    "**Non-nuclear inheritance**: traits determined by mitochondrial and chloroplast DNA do not follow Mendelian rules. Mitochondria are transmitted by the egg, so these traits are **maternally inherited**."
+   ],
+   "vocab": [
+    "incomplete dominance",
+    "codominance",
+    "multiple alleles",
+    "sex-linked (X-linked)",
+    "hemizygous",
+    "carrier",
+    "linked genes",
+    "recombination frequency",
+    "map unit (cM)",
+    "polygenic",
+    "continuous variation",
+    "epistasis",
+    "pleiotropy",
+    "non-nuclear inheritance",
+    "maternal inheritance",
+    "heteroplasmy"
+   ],
+   "mindmap": {
+    "id": "mm3",
+    "center": "Non-Mendelian Genetics",
+    "sub": "Topic 5.4",
+    "branches": [
+     {
+      "title": "Incomplete Dominance",
+      "items": [
+       "Heterozygote is **intermediate**: red C^R^C^R^ × white C^W^C^W^ → pink C^R^C^W^",
+       "F2 phenotype ratio **1:2:1** (= genotype ratio)",
+       "Alleles are **not blended**: parental types reappear in the F2"
+      ]
+     },
+     {
+      "title": "Codominance",
+      "items": [
+       "Heterozygote expresses **both** phenotypes fully",
+       "Roan cattle (red + white hairs); **AB** blood type; MN blood group",
+       "Both alleles make functional products"
+      ]
+     },
+     {
+      "title": "Multiple Alleles",
+      "items": [
+       "Three or more alleles exist in the **population**; each person still has **two**",
+       "ABO: I^A^ = I^B^ (codominant) > i",
+       "Rabbit coat: C > c^ch^ > c^h^ > c (dominance series)"
+      ]
+     },
+     {
+      "title": "Sex-Linked Inheritance",
+      "items": [
+       "Genes on the **X** chromosome; males are **hemizygous** (X^a^Y)",
+       "X-linked recessive traits are more common in males: colour blindness, hemophilia",
+       "Sons get their X from the **mother**; fathers pass their X to **all daughters**",
+       "Reciprocal crosses give **different** results"
+      ]
+     },
+     {
+      "title": "Linked Genes",
+      "items": [
+       "Genes close together on **one chromosome** are inherited together",
+       "Excess **parental** types, few **recombinants**",
+       "RF = recombinants ÷ total × 100; **1% = 1 map unit (cM)**",
+       "RF ≤ 50%; larger distance → more crossing over"
+      ]
+     },
+     {
+      "title": "Polygenic &amp; Gene Interaction",
+      "items": [
+       "**Polygenic**: many genes with additive effects → **continuous**, bell-shaped variation (height, skin colour)",
+       "**Epistasis**: one gene masks another (Labrador coat 9:3:4)",
+       "**Pleiotropy**: one gene → many effects (sickle-cell allele)"
+      ]
+     },
+     {
+      "title": "Non-Nuclear Inheritance",
+      "items": [
+       "**mtDNA and cpDNA** are outside the nucleus",
+       "Organelles are randomly distributed to daughter cells and gametes",
+       "Animals: mitochondria come from the **egg** → maternal inheritance",
+       "Plants: chloroplast variegation follows the **seed (maternal)** parent"
+      ]
+     }
+    ],
+    "top": {
+     "title": "Spotting a Deviation",
+     "items": [
+      "Collect data → compare with the Mendelian expectation using **χ^2^**",
+      "Reject H~0~ → look for clues: sex differences, intermediate types, continuous data, maternal pattern"
+     ]
+    },
+    "bottom": null
+   },
+   "flowcharts": [
+    {
+     "id": "fc3a",
+     "title": "Diagnosing the Inheritance Pattern from Data",
+     "items": [
+      {
+       "type": "node",
+       "t": "Observe the offspring phenotypes and counts",
+       "d": "Compare with the Mendelian expectation (3:1, 9:3:3:1, 1:1…) using χ^2^",
+       "k": "start"
+      },
+      {
+       "type": "q",
+       "q": "Do the data fit Mendelian ratios (fail to reject H~0~)?",
+       "yes": "Simple Mendelian inheritance",
+       "ydet": "Complete dominance; independent assortment",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "ans"
+      },
+      {
+       "type": "q",
+       "q": "Does the heterozygote show an intermediate phenotype (F2 1:2:1)?",
+       "yes": "Incomplete dominance",
+       "ydet": "e.g., pink snapdragons",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "end"
+      },
+      {
+       "type": "q",
+       "q": "Does the heterozygote show both parental phenotypes at once?",
+       "yes": "Codominance",
+       "ydet": "e.g., roan cattle, AB blood type",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "end"
+      },
+      {
+       "type": "q",
+       "q": "Do males and females differ, or do reciprocal crosses give different results?",
+       "yes": "Sex-linked (X-linked)",
+       "ydet": "e.g., white eyes in Drosophila, colour blindness",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "end"
+      },
+      {
+       "type": "q",
+       "q": "Two genes: are parental combinations in large excess, with few recombinants?",
+       "yes": "Linked genes",
+       "ydet": "Calculate RF to find the map distance",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "end"
+      },
+      {
+       "type": "q",
+       "q": "Is variation continuous (bell-shaped), with many intermediate classes?",
+       "yes": "Polygenic inheritance",
+       "ydet": "Many genes with additive effects, often plus environment",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "end"
+      },
+      {
+       "type": "q",
+       "q": "Do all offspring match the MOTHER's phenotype, regardless of the father?",
+       "yes": "Non-nuclear (maternal)",
+       "ydet": "Mitochondrial or chloroplast DNA",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "end"
+      },
+      {
+       "type": "node",
+       "t": "Consider gene interaction or environment",
+       "d": "Epistasis (e.g., 9:3:4), lethal alleles (2:1), or environmental effects (5.5)",
+       "k": "ans"
+      }
+     ],
+     "caption": "Figure 3.1  A question-by-question key for identifying non-Mendelian patterns. Ask the questions in this order.",
+     "notes": [],
+     "width": 820
+    },
+    {
+     "id": "fc3b",
+     "title": "Solving an X-Linked Cross",
+     "items": [
+      {
+       "type": "node",
+       "t": "Confirm that the trait is X-linked",
+       "d": "Clues: more affected males; the father never passes the trait to his sons",
+       "k": "start"
+      },
+      {
+       "type": "node",
+       "t": "Write genotypes with sex chromosomes",
+       "d": "Females: X^A^X^A^, X^A^X^a^ (carrier), X^a^X^a^. Males: X^A^Y, X^a^Y (hemizygous)",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "List the gametes",
+       "d": "Carrier mother: ½ X^A^, ½ X^a^. Father: ½ X^A^ or X^a^, ½ Y",
+       "k": "key"
+      },
+      {
+       "type": "node",
+       "t": "Fill in the Punnett square",
+       "d": "Keep the X and Y labels on every genotype",
+       "k": "step"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "Daughters",
+          "d": "Receive the father's X and one of the mother's X chromosomes",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Example: X^A^X^a^ × X^A^Y",
+          "d": "All daughters unaffected (½ carriers)",
+          "k": "step"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Sons",
+          "d": "Receive the father's Y and one of the mother's X chromosomes",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Example: X^A^X^a^ × X^A^Y",
+          "d": "½ of sons affected (X^a^Y)",
+          "k": "step"
+         }
+        ]
+       ],
+       "labels": [
+        "Report separately",
+        "Report separately"
+       ]
+      },
+      {
+       "type": "node",
+       "t": "State the ratios by sex",
+       "d": "e.g., “½ of sons affected; 0 daughters affected”",
+       "k": "end"
+      }
+     ],
+     "caption": "Figure 3.2  For sex-linked crosses, always give the results for each sex separately.",
+     "notes": [],
+     "width": 820
+    },
+    {
+     "id": "fc3c",
+     "title": "From Test-Cross Data to a Linkage Map",
+     "items": [
+      {
+       "type": "node",
+       "t": "Cross a dihybrid heterozygote (AaBb) × aabb",
+       "d": "The test-cross offspring reveal the gametes made by the dihybrid parent",
+       "k": "start"
+      },
+      {
+       "type": "node",
+       "t": "Sort the four phenotype classes",
+       "d": "Two **largest** classes = parental types. Two **smallest** = recombinants (from crossing over)",
+       "k": "key"
+      },
+      {
+       "type": "node",
+       "t": "Calculate the recombination frequency",
+       "d": "RF = (number of recombinants ÷ total offspring) × 100",
+       "k": "step"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "RF ≈ 50%",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Genes assort independently",
+          "d": "On different chromosomes, or far apart on the same one",
+          "k": "ans"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "RF < 50%",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Genes are linked",
+          "d": "Map distance = RF in map units (cM); 1% = 1 cM",
+          "k": "end"
+         }
+        ]
+       ],
+       "labels": [
+        "1:1:1:1",
+        "Excess parentals"
+       ]
+      },
+      {
+       "type": "node",
+       "t": "Map three or more genes",
+       "d": "Place the two genes with the largest RF at the ends; distances are approximately additive (A–B + B–C ≈ A–C)",
+       "k": "key"
+      }
+     ],
+     "caption": "Figure 3.3  Linked genes are separated by crossing over; the farther apart they are, the more often this happens.",
+     "notes": [],
+     "width": 820
+    },
+    {
+     "id": "fc3d",
+     "title": "Non-Nuclear (Maternal) Inheritance",
+     "items": [
+      {
+       "type": "node",
+       "t": "Mitochondria (mtDNA) and chloroplasts (cpDNA) carry their own genes",
+       "d": "They are outside the nucleus and do not undergo meiosis",
+       "k": "start"
+      },
+      {
+       "type": "node",
+       "t": "Organelles are distributed randomly to daughter cells and gametes",
+       "d": "A cell may contain both normal and mutant organelles (**heteroplasmy**)",
+       "k": "step"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "Egg",
+          "d": "Large cytoplasm with many mitochondria",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Mother affected",
+          "d": "**All** of her children may inherit the trait; severity varies with the proportion of mutant mitochondria",
+          "k": "warn"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Sperm",
+          "d": "Contributes the nucleus; its few mitochondria are normally destroyed after fertilization",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Father affected",
+          "d": "**None** of his children inherit the trait",
+          "k": "ans"
+         }
+        ]
+       ],
+       "labels": [
+        "Maternal",
+        "Paternal"
+       ]
+      },
+      {
+       "type": "node",
+       "t": "Result: a maternal pattern",
+       "d": "Does not follow Mendelian ratios; reciprocal crosses differ; in plants, leaf variegation follows the seed parent",
+       "k": "end"
+      }
+     ],
+     "caption": "Figure 3.4  Why mitochondrial traits pass only through mothers, to both sons and daughters.",
+     "notes": [],
+     "width": 820
+    }
+   ],
+   "tables": [
+    {
+     "title": "Non-Mendelian Patterns: Signature Ratios and Clues",
+     "caption": "Table 3.1  Use the signature clue to identify the pattern quickly.",
+     "head": [
+      "Pattern",
+      "Example",
+      "Signature result",
+      "Key clue"
+     ],
+     "widths": [
+      2100,
+      2600,
+      2400,
+      2980
+     ],
+     "rows": [
+      [
+       "Incomplete dominance",
+       "Snapdragon colour",
+       "F2 1 red : 2 pink : 1 white",
+       "Heterozygote is intermediate"
+      ],
+      [
+       "Codominance",
+       "Roan cattle; AB blood",
+       "F2 1 : 2 : 1",
+       "Heterozygote shows both traits"
+      ],
+      [
+       "Multiple alleles",
+       "ABO blood groups",
+       "Up to 4 phenotypes from I^A^, I^B^, i",
+       "More than two alleles in the population"
+      ],
+      [
+       "X-linked recessive",
+       "Colour blindness, hemophilia",
+       "Affected sons from carrier mothers",
+       "Sex ratio differs; no father-to-son transmission"
+      ],
+      [
+       "Linked genes",
+       "Drosophila body colour and wing shape",
+       "Excess parental types",
+       "RF < 50%"
+      ],
+      [
+       "Polygenic",
+       "Human height, skin colour",
+       "Bell-shaped, continuous",
+       "Many intermediate classes"
+      ],
+      [
+       "Epistasis",
+       "Labrador coat colour",
+       "9 : 3 : 4",
+       "One gene masks another"
+      ],
+      [
+       "Non-nuclear",
+       "Mitochondrial disorders; variegation",
+       "All offspring resemble the mother",
+       "Reciprocal crosses differ"
+      ]
+     ]
+    }
+   ],
+   "misconceptions": [
+    [
+     "Incomplete dominance is blending inheritance.",
+     "The alleles stay **intact**: crossing two pink snapdragons gives red, pink and white offspring (1:2:1). Blending would give only pink.",
+     "Explain how F2 data rule out blending."
+    ],
+    [
+     "Codominance and incomplete dominance are the same thing.",
+     "**Codominance**: both phenotypes are fully and separately expressed (red and white hairs). **Incomplete dominance**: one intermediate phenotype (pink).",
+     "Classify a described phenotype."
+    ],
+    [
+     "Because ABO has three alleles, a person can have three ABO alleles.",
+     "Multiple alleles exist in the **population**; every diploid person carries only **two**.",
+     "Determine possible blood types of children or a parent."
+    ],
+    [
+     "X-linked recessive traits occur only in males.",
+     "Females are affected when **homozygous** (X^a^X^a^), e.g., an affected father and a carrier mother. It is just less common.",
+     "Pedigree items with an affected female."
+    ],
+    [
+     "Sons inherit X-linked traits from their fathers.",
+     "Sons receive their **X from the mother** and their Y from the father. Fathers pass their X to all **daughters**.",
+     "“No father-to-son transmission” rules out X-linkage when it is violated."
+    ],
+    [
+     "Linked genes are always inherited together.",
+     "**Crossing over** can separate linked alleles; the closer the genes, the less often this happens.",
+     "Explain why recombinant offspring appear at all."
+    ],
+    [
+     "Recombination frequency can be greater than 50%.",
+     "The maximum observable RF is **50%**, the value expected for unlinked genes. Multiple crossovers between distant genes cancel out.",
+     "Interpret RF ≈ 50% as independent assortment."
+    ],
+    [
+     "Map units measure physical distance in base pairs.",
+     "Map units are based on **recombination frequency**; crossing over is not uniform along a chromosome, so map and physical distances differ.",
+     "Use RF to order genes; do not convert to bases."
+    ],
+    [
+     "Polygenic genes do not follow Mendel's laws.",
+     "Each contributing gene **does segregate** by Mendel's laws; the **additive combined effects** of many genes (plus environment) produce continuous variation.",
+     "Explain a bell-shaped distribution of F2 phenotypes."
+    ],
+    [
+     "Mitochondrial disorders affect only females, or are inherited from both parents.",
+     "Mitochondria come from the **egg**: affected mothers pass the trait to **sons and daughters**, but only daughters pass it on.",
+     "Identify maternal inheritance in a pedigree."
+    ],
+    [
+     "Pleiotropy and polygenic inheritance mean the same thing.",
+     "**Pleiotropy**: one gene → many traits. **Polygenic**: many genes → one trait.",
+     "Vocabulary distractors."
+    ],
+    [
+     "Non-Mendelian ratios mean Mendel's laws are wrong.",
+     "Alleles still segregate. Deviations reflect **allele interactions, chromosome location, gene number or organelle DNA**. They extend Mendel's model rather than overturning it.",
+     "Justify why a χ^2^ result leads you to reject a Mendelian hypothesis."
+    ]
+   ],
+   "dyk": [
+    [
+     "**Calico cats** are almost always female: the orange/black coat gene is X-linked, and random **X inactivation** produces patches. Rare male calicos are usually **XXY**.",
+     "Connects sex linkage, X inactivation and nondisjunction (5.6)."
+    ],
+    [
+     "In 1910 Thomas Hunt Morgan found a single **white-eyed male fruit fly**. Its inheritance showed that genes are on chromosomes, and he won the 1933 Nobel Prize.",
+     "The first evidence that a specific gene lies on a specific chromosome (the X)."
+    ],
+    [
+     "Alfred Sturtevant, then an undergraduate in Morgan's lab, built the **first genetic map** in 1913, reportedly in a single night.",
+     "RF was used to order five X-linked genes."
+    ],
+    [
+     "Red-green **colour blindness** affects about 8% of males but only about 0.5% of females of Northern European ancestry.",
+     "Males need one recessive allele; females need two."
+    ],
+    [
+     "Queen Victoria was a carrier of **hemophilia**, which spread through the royal families of Europe, including Russia's.",
+     "A classic X-linked recessive pedigree."
+    ],
+    [
+     "Human skin colour is influenced by **many genes**, with variants of genes such as *SLC24A5* and *MC1R* each contributing part of the effect.",
+     "Polygenic traits produce continuous variation."
+    ],
+    [
+     "Human **mtDNA** is a small circle of 16,569 base pairs containing just 37 genes.",
+     "Mitochondria have their own genome, which is evidence for endosymbiosis (Unit 2)."
+    ],
+    [
+     "Tracing mtDNA back in time points to a common maternal ancestor of all living humans, nicknamed **“Mitochondrial Eve.”**",
+     "Possible only because mtDNA is maternally inherited and does not recombine."
+    ],
+    [
+     "In 1909 Carl Correns showed that leaf **variegation** in four-o'clock plants follows the **maternal** (seed) parent: an early discovery of non-nuclear inheritance.",
+     "Pollen contributes almost no chloroplasts."
+    ],
+    [
+     "**Labrador retriever** coat colour shows epistasis: gene *E* controls whether pigment is deposited in hair, so all *ee* dogs are yellow, whatever their *B* genotype.",
+     "Explains the modified dihybrid ratio 9:3:4."
+    ],
+    [
+     "**Mitochondrial replacement therapy** (“three-parent IVF”), approved in the UK in 2015, replaces faulty maternal mitochondria with donor mitochondria.",
+     "An application of maternal inheritance with ethical debate (5.6)."
+    ],
+    [
+     "The single sickle-cell allele is **pleiotropic**: it alters red blood cell shape and causes anemia, pain, organ damage and malaria resistance.",
+     "One gene, many phenotypic effects."
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "file": "Lesson4_Environmental_Effects_on_Phenotype_5.5",
+   "title": "Environmental Effects on Phenotype",
+   "topics": "CED Topic 5.5 Environmental Effects on Phenotype",
+   "objectives": [
+    "Explain how the same genotype can result in multiple phenotypes under different environmental conditions."
+   ],
+   "focus": [
+    "Environmental factors influence **gene expression** and can lead to **phenotypic plasticity**.",
+    "Phenotypic plasticity: individuals with the **same genotype** show **different phenotypes** in different environments.",
+    "Know examples: height and weight in humans, flower colour and soil pH, seasonal coat colour in arctic animals, temperature-dependent sex determination in reptiles, density-dependent wing development in aphids, the Himalayan rabbit and Siamese cat, and the PKU diet.",
+    "Design and interpret experiments: hold **genotype constant** (clones, inbred lines) and vary **one** environmental factor."
+   ],
+   "vocab": [
+    "phenotype",
+    "genotype",
+    "gene expression",
+    "phenotypic plasticity",
+    "norm of reaction",
+    "temperature-dependent sex determination",
+    "pivotal temperature",
+    "epigenetic",
+    "DNA methylation",
+    "temperature-sensitive enzyme",
+    "photoperiod",
+    "kairomone",
+    "clone",
+    "control group"
+   ],
+   "mindmap": {
+    "id": "mm4",
+    "center": "Environmental Effects on Phenotype",
+    "sub": "Topic 5.5",
+    "branches": [
+     {
+      "title": "Core Idea",
+      "items": [
+       "**Phenotype = genotype + environment** (and their interaction)",
+       "**Phenotypic plasticity**: one genotype → several phenotypes",
+       "**Norm of reaction**: the range of phenotypes a genotype can produce",
+       "The DNA sequence does **not** change"
+      ]
+     },
+     {
+      "title": "Temperature",
+      "items": [
+       "**Himalayan rabbit and Siamese cat**: temperature-sensitive tyrosinase → dark fur only on cool extremities",
+       "**TSD** in turtles and crocodilians: incubation temperature sets sex",
+       "Heat-shock proteins are expressed at high temperature"
+      ]
+     },
+     {
+      "title": "Soil Chemistry &amp; pH",
+      "items": [
+       "**Hydrangea**: acidic soil → Al^3+^ available → **blue**; neutral or alkaline soil → **pink**",
+       "Same genotype; pigment–metal complex changes colour"
+      ]
+     },
+     {
+      "title": "Light &amp; Season",
+      "items": [
+       "**Arctic fox and snowshoe hare**: photoperiod triggers a white winter coat",
+       "**Etiolation**: dark-grown seedlings are pale and elongated",
+       "**Water buttercup**: thin submerged leaves vs broad aerial leaves"
+      ]
+     },
+     {
+      "title": "Nutrition &amp; Diet",
+      "items": [
+       "**Honeybees**: larval diet (royal jelly) → queen vs worker",
+       "**PKU** (pp): a low-phenylalanine diet prevents intellectual disability",
+       "**Human height and weight** depend on nutrition"
+      ]
+     },
+     {
+      "title": "Biotic Cues &amp; Density",
+      "items": [
+       "**Aphids**: crowding → winged offspring",
+       "**Daphnia**: predator chemicals (kairomones) → protective helmets and spines",
+       "**Locusts**: crowding → swarming phase"
+      ]
+     },
+     {
+      "title": "Mechanisms",
+      "items": [
+       "Environmental signal → **signal transduction**",
+       "Altered **transcription** (transcription factors)",
+       "**Epigenetic** changes (DNA methylation, histone modification)",
+       "Changes in **protein activity** (enzyme sensitivity to temperature)"
+      ]
+     }
+    ],
+    "top": {
+     "title": "Evolution Link",
+     "items": [
+      "Selection acts on **phenotypes**; plasticity can be **adaptive**",
+      "The **capacity** for plasticity (reaction norm) is heritable; the plastic trait itself is **not** inherited"
+     ]
+    },
+    "bottom": null
+   },
+   "flowcharts": [
+    {
+     "id": "fc4a",
+     "title": "From Environmental Signal to Phenotype",
+     "items": [
+      {
+       "type": "node",
+       "t": "Environmental factor",
+       "d": "Temperature, light, pH, nutrients, chemicals, predators, population density",
+       "k": "start"
+      },
+      {
+       "type": "node",
+       "t": "Signal is detected",
+       "d": "Receptor proteins, sensitive enzymes or hormone changes in the organism",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Signal transduction",
+       "d": "Relay molecules and second messengers carry the signal inside the cell",
+       "k": "step"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "Altered gene expression",
+          "d": "Transcription factors switch genes on or off; epigenetic marks (DNA methylation) change accessibility",
+          "k": "step"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Altered protein activity",
+          "d": "e.g., a temperature-sensitive enzyme is active or inactive",
+          "k": "step"
+         }
+        ]
+       ],
+       "labels": [
+        "Pathway A",
+        "Pathway B"
+       ]
+      },
+      {
+       "type": "node",
+       "t": "Different proteins, in different amounts or with different activity",
+       "d": "Different cell structures and functions",
+       "k": "key"
+      },
+      {
+       "type": "node",
+       "t": "Different phenotype",
+       "d": "The genotype (DNA sequence) is unchanged: **phenotypic plasticity**",
+       "k": "end"
+      }
+     ],
+     "caption": "Figure 4.1  The general route by which the environment shapes phenotype without changing the DNA sequence.",
+     "notes": [],
+     "width": 820
+    },
+    {
+     "id": "fc4b",
+     "title": "Coat Pattern of the Himalayan Rabbit and Siamese Cat",
+     "items": [
+      {
+       "type": "node",
+       "t": "Genotype: c^h^ c^h^ (Himalayan allele)",
+       "d": "Codes for a **temperature-sensitive tyrosinase**, the enzyme of melanin synthesis",
+       "k": "start"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "Warm body core",
+          "d": "Higher temperature",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Tyrosinase misfolds and is inactive",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "No melanin → light fur",
+          "d": null,
+          "k": "ans"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Cool extremities",
+          "d": "Ears, nose, paws, tail",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Tyrosinase is active",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Melanin made → dark fur",
+          "d": null,
+          "k": "key"
+         }
+        ]
+       ],
+       "labels": [
+        "Body",
+        "Extremities"
+       ]
+      },
+      {
+       "type": "node",
+       "t": "Experiment: shave a patch on the back and cool it with an ice pack",
+       "d": "The fur grows back **dark**; regrown at normal temperature, it is light",
+       "k": "key"
+      },
+      {
+       "type": "node",
+       "t": "Same genotype in every cell; different phenotype by body region",
+       "d": "Evidence that temperature controls the phenotype",
+       "k": "end"
+      }
+     ],
+     "caption": "Figure 4.2  A single genotype produces two coat phenotypes on one animal.",
+     "notes": [],
+     "width": 820
+    },
+    {
+     "id": "fc4c",
+     "title": "Temperature-Dependent Sex Determination (TSD) in Sea Turtles",
+     "items": [
+      {
+       "type": "node",
+       "t": "Eggs incubate in sand",
+       "d": "No sex chromosomes determine sex",
+       "k": "start"
+      },
+      {
+       "type": "node",
+       "t": "Thermosensitive period",
+       "d": "Incubation temperature during the middle third of development sets the gonad type",
+       "k": "key"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "Cooler sand",
+          "d": "Below the pivotal temperature",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Testis development",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Mostly MALES",
+          "d": null,
+          "k": "ans"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Pivotal temperature",
+          "d": "About 29 °C in many sea turtles",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Both gonad types form",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "About 1 : 1 sex ratio",
+          "d": null,
+          "k": "ans"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Warmer sand",
+          "d": "Above the pivotal temperature",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Aromatase is expressed: testosterone → estradiol",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Mostly FEMALES",
+          "d": null,
+          "k": "ans"
+         }
+        ]
+       ],
+       "labels": [
+        "Cool",
+        "Pivotal",
+        "Warm"
+       ]
+      },
+      {
+       "type": "node",
+       "t": "Rising temperatures skew sex ratios toward females",
+       "d": "Population consequence: fewer males and a risk of reduced reproduction",
+       "k": "warn"
+      }
+     ],
+     "caption": "Figure 4.3  Incubation temperature, not genotype, determines sex in many reptiles.",
+     "notes": [],
+     "width": 900
+    },
+    {
+     "id": "fc4d",
+     "title": "Designing an Experiment to Test Phenotypic Plasticity",
+     "items": [
+      {
+       "type": "node",
+       "t": "Ask a testable question",
+       "d": "e.g., “Does soil pH affect hydrangea flower colour?”",
+       "k": "start"
+      },
+      {
+       "type": "node",
+       "t": "Control the genotype",
+       "d": "Use **clones**, cuttings or an inbred line, so genotype is held constant",
+       "k": "key"
+      },
+      {
+       "type": "node",
+       "t": "Choose the independent variable",
+       "d": "One environmental factor at several levels (e.g., pH 4.5, 5.5, 6.5, 7.5)",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Keep other variables constant",
+       "d": "Light, water, temperature, nutrients, plant age; include a control group",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Replicate and measure",
+       "d": "Several plants per group; measure the dependent variable (e.g., colour score)",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Analyse the data",
+       "d": "Compare means; use error bars (±2 SE~x̄~) or a statistical test",
+       "k": "step"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "Phenotypes differ significantly",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Supports plasticity",
+          "d": "The environment changes phenotype without changing genotype",
+          "k": "end"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "No significant difference",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Not plastic for this factor",
+          "d": "The trait is not affected by this variable over this range",
+          "k": "ans"
+         }
+        ]
+       ],
+       "labels": [
+        "Error bars do not overlap",
+        "Error bars overlap"
+       ]
+      }
+     ],
+     "caption": "Figure 4.4  The logic of an AP-style plasticity experiment: same genotype, different environments.",
+     "notes": [],
+     "width": 820
+    },
+    {
+     "id": "fc4e",
+     "title": "Phenylketonuria (PKU): Genotype × Diet",
+     "items": [
+      {
+       "type": "node",
+       "t": "Genotype: pp (autosomal recessive)",
+       "d": "Non-functional phenylalanine hydroxylase (PAH) cannot convert phenylalanine → tyrosine",
+       "k": "start"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "Normal diet",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Phenylalanine accumulates in the blood",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Damages the developing brain → intellectual disability",
+          "d": null,
+          "k": "warn"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Low-phenylalanine diet from birth",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Blood phenylalanine kept low",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Normal cognitive development",
+          "d": null,
+          "k": "end"
+         }
+        ]
+       ],
+       "labels": [
+        "Environment 1",
+        "Environment 2"
+       ]
+      },
+      {
+       "type": "node",
+       "t": "Same genotype, different phenotype",
+       "d": "Newborn screening (heel-prick test) allows early dietary treatment",
+       "k": "key"
+      }
+     ],
+     "caption": "Figure 4.5  PKU shows that the environment (diet) can change the phenotype of a genetic disorder.",
+     "notes": [],
+     "width": 820
+    }
+   ],
+   "tables": [
+    {
+     "title": "Examples of Phenotypic Plasticity",
+     "caption": "Table 4.1  In each case the genotype is constant; only the environmental factor varies.",
+     "head": [
+      "Organism",
+      "Environmental factor",
+      "Phenotypes produced",
+      "Mechanism (simplified)"
+     ],
+     "widths": [
+      2000,
+      2100,
+      2900,
+      3080
+     ],
+     "rows": [
+      [
+       "Hydrangea",
+       "Soil pH (aluminium availability)",
+       "Blue (acidic) vs pink (alkaline) flowers",
+       "Al^3+^ binds anthocyanin pigment"
+      ],
+      [
+       "Himalayan rabbit / Siamese cat",
+       "Body-surface temperature",
+       "Dark extremities, light body",
+       "Temperature-sensitive tyrosinase"
+      ],
+      [
+       "Sea turtles",
+       "Incubation temperature",
+       "Male (cool) vs female (warm)",
+       "Aromatase expression"
+      ],
+      [
+       "Arctic fox",
+       "Photoperiod (day length)",
+       "Brown summer vs white winter coat",
+       "Hormonal control of moult and pigment genes"
+      ],
+      [
+       "Aphids",
+       "Population density",
+       "Winged vs wingless offspring",
+       "Crowding cues alter development"
+      ],
+      [
+       "Honeybee",
+       "Larval diet",
+       "Queen vs worker",
+       "Diet alters DNA methylation and gene expression"
+      ],
+      [
+       "Humans (PKU, pp)",
+       "Dietary phenylalanine",
+       "Intellectual disability vs normal development",
+       "Toxic accumulation of phenylalanine"
+      ],
+      [
+       "Humans",
+       "Nutrition, health",
+       "Differences in height and weight",
+       "Growth hormone and nutrient availability"
+      ]
+     ]
+    }
+   ],
+   "misconceptions": [
+    [
+     "The environment changes an organism's DNA to produce new phenotypes.",
+     "The environment changes **gene expression or protein activity**; the **DNA sequence (genotype) is unchanged**. (Mutagens are a separate case: they cause mutations.)",
+     "Use “gene expression,” not “mutation,” in plasticity answers."
+    ],
+    [
+     "Phenotypes produced by the environment are passed on to offspring.",
+     "Plastic traits are **not inherited** through DNA sequence (contrary to Lamarck). Offspring inherit the **genotype and its capacity** to respond.",
+     "Predict the phenotype of offspring raised in a different environment."
+    ],
+    [
+     "Phenotypic plasticity is the same as evolution.",
+     "Plasticity happens **within one individual's lifetime**; evolution is a change in **allele frequencies** in a population over generations.",
+     "Distinguish an individual response from population change."
+    ],
+    [
+     "If a trait is genetic, the environment cannot affect it.",
+     "Most traits result from **gene–environment interaction** (PKU, height, skin tanning).",
+     "Explain how a genetic disorder can be managed."
+    ],
+    [
+     "Identical twins and clones always look and behave identically.",
+     "Same genotype, but different **environments and epigenetic marks** cause phenotypic differences.",
+     "Twin and clone studies separate genetic from environmental effects."
+    ],
+    [
+     "Hydrangeas switch alleles to change colour.",
+     "Flower colour depends on **soil pH**, which controls aluminium availability; the genotype is the same.",
+     "Explain a colour change in a single plant moved to new soil."
+    ],
+    [
+     "Siamese cats have different alleles in their dark and light fur.",
+     "All cells have the **same allele**; tyrosinase is active only at the **lower temperature** of the extremities.",
+     "Predict the result of a shaving-and-cooling experiment."
+    ],
+    [
+     "Turtle sex is determined by X and Y chromosomes as in humans.",
+     "Many reptiles have **TSD**: incubation temperature determines sex.",
+     "Interpret sex-ratio graphs vs temperature; predict climate impacts."
+    ],
+    [
+     "Plastic responses are always beneficial.",
+     "Some responses are **non-adaptive** or harmful (e.g., stunted growth from malnutrition; skewed sex ratios with warming).",
+     "Evaluate whether a response increases fitness."
+    ],
+    [
+     "PKU can be cured by diet.",
+     "Diet **manages the phenotype**; the genotype (pp) is unchanged, so the diet must be maintained, especially in childhood and pregnancy.",
+     "Distinguish treatment from a change in genotype."
+    ],
+    [
+     "An experiment on environmental effects does not need genetically identical organisms.",
+     "Genotype must be **controlled** (clones, inbred lines). Otherwise, differences could be genetic rather than environmental.",
+     "Identify the controlled variable and justify it in experimental-design FRQs."
+    ]
+   ],
+   "dyk": [
+    [
+     "Honeybee queens and workers develop from genetically similar fertilized eggs; feeding with **royal jelly** throughout larval life produces a queen. Silencing a DNA methylation enzyme in larvae produced queen-like bees.",
+     "Diet → epigenetic change → different phenotype."
+    ],
+    [
+     "In the northern Great Barrier Reef, about **99% of juvenile green sea turtles** sampled in a 2018 study were female, linked to warmer nesting beaches.",
+     "Temperature-dependent sex determination and climate change."
+    ],
+    [
+     "The **arctic fox** moults from a brown-grey summer coat to a white winter coat, triggered mainly by changing **day length**.",
+     "Photoperiod acts as a reliable seasonal signal."
+    ],
+    [
+     "A single **water buttercup** plant can have finely divided submerged leaves and broad, lobed floating leaves.",
+     "The leaf environment (water vs air), not genotype, determines leaf form."
+    ],
+    [
+     "*Daphnia* (water fleas) grow **helmets and neck spines** when they detect chemicals released by predators. The defences make them harder to eat.",
+     "Inducible defence: an adaptive plastic response."
+    ],
+    [
+     "When colonies become **crowded**, aphid mothers produce **winged** offspring that can disperse to new plants.",
+     "A density-dependent phenotype."
+    ],
+    [
+     "Average human height rose by about **10 cm** in many countries during the 20th century, mainly through better nutrition and health, too fast for genetic change.",
+     "The same gene pool, different environment, different phenotype."
+    ],
+    [
+     "Newborn **PKU screening** (the heel-prick Guthrie test) began in the 1960s and is now routine in many countries.",
+     "Early diagnosis allows environmental (dietary) management."
+    ],
+    [
+     "People exposed to famine before birth during the **Dutch Hunger Winter** (1944–45) showed differences in DNA methylation and health decades later.",
+     "Environmental effects can be long-lasting through epigenetics."
+    ],
+    [
+     "**Flamingos** are pink because of carotenoid pigments in their diet; without them, their feathers fade to white.",
+     "Diet alters phenotype."
+    ],
+    [
+     "**Snowshoe hares** turn white in autumn based on day length. With shorter snow seasons, white hares on brown ground are easier for predators to see.",
+     "A plastic response can become mismatched in a changing environment."
+    ],
+    [
+     "Seedlings grown in darkness are **etiolated**: long, pale and spindly. Light detected by phytochrome switches on genes for chlorophyll and leaf growth.",
+     "Light as an environmental signal regulating gene expression."
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "file": "Lesson5_Chromosomal_Inheritance_5.6",
+   "title": "Chromosomal Inheritance",
+   "topics": "CED Topic 5.6 Chromosomal Inheritance",
+   "objectives": [
+    "Explain how chromosomal inheritance generates genetic variation in sexual reproduction.",
+    "Explain how the chromosomal basis of inheritance, including errors in meiosis, accounts for some human genetic disorders."
+   ],
+   "focus": [
+    "**Segregation, independent assortment** of chromosomes and **fertilization** explain the inheritance of genes and generate variation.",
+    "**Chromosome theory of inheritance**: genes sit on chromosomes, and the behaviour of chromosomes in meiosis explains Mendel's laws.",
+    "Some human disorders come from a **single mutated allele** (sickle-cell anemia, Tay-Sachs, Huntington's, X-linked colour blindness); others from **chromosomal changes** such as **nondisjunction** (trisomy 21, Klinefelter syndrome).",
+    "Many **ethical, social and medical** issues surround human genetic disorders and genetic testing."
+   ],
+   "vocab": [
+    "chromosome theory of inheritance",
+    "karyotype",
+    "autosome",
+    "sex chromosome",
+    "SRY gene",
+    "nondisjunction",
+    "aneuploidy",
+    "trisomy",
+    "monosomy",
+    "polyploidy",
+    "Barr body",
+    "deletion",
+    "duplication",
+    "inversion",
+    "translocation",
+    "genetic counseling",
+    "amniocentesis",
+    "CVS",
+    "NIPT"
+   ],
+   "mindmap": {
+    "id": "mm5",
+    "center": "Chromosomal Inheritance",
+    "sub": "Topic 5.6",
+    "branches": [
+     {
+      "title": "Chromosome Theory",
+      "items": [
+       "**Sutton and Boveri** (1902): genes are located on chromosomes",
+       "Homologs separating in anaphase I → law of **segregation**",
+       "Random orientation in metaphase I → law of **independent assortment**",
+       "**Morgan's** white-eyed flies confirmed it"
+      ]
+     },
+     {
+      "title": "Karyotypes &amp; Sex Chromosomes",
+      "items": [
+       "Humans: **22 pairs of autosomes + XX or XY**",
+       "Made from metaphase chromosomes, paired by size, centromere and banding",
+       "**SRY** gene on Y → testis development",
+       "Females: one X inactivated as a **Barr body**"
+      ]
+     },
+     {
+      "title": "Nondisjunction",
+      "items": [
+       "Homologs (MI) or sister chromatids (MII) **fail to separate**",
+       "Gametes n + 1 and n − 1 → **aneuploid** zygotes",
+       "**Trisomy** (2n + 1), **monosomy** (2n − 1)",
+       "Risk rises with **maternal age**"
+      ]
+     },
+     {
+      "title": "Chromosomal Disorders",
+      "items": [
+       "**Down syndrome**: trisomy 21 (47,+21)",
+       "**Klinefelter**: 47,XXY (male)",
+       "**Turner**: 45,X (female)",
+       "Trisomy 13 (Patau) and 18 (Edwards): severe"
+      ]
+     },
+     {
+      "title": "Single-Gene Disorders",
+      "items": [
+       "**Sickle-cell anemia**: HBB point mutation; autosomal recessive; carriers resist malaria",
+       "**Tay-Sachs**: autosomal recessive; lipid builds up in neurons",
+       "**Huntington's**: autosomal dominant; late onset",
+       "**Colour blindness**: X-linked recessive"
+      ]
+     },
+     {
+      "title": "Structural Changes",
+      "items": [
+       "**Deletion** (lost segment), **duplication**",
+       "**Inversion** (reversed segment)",
+       "**Translocation** (segment moved to a non-homologous chromosome)"
+      ]
+     },
+     {
+      "title": "Ethics &amp; Testing",
+      "items": [
+       "Carrier screening, prenatal tests (**NIPT, CVS, amniocentesis**), newborn screening",
+       "**Genetic counseling** interprets risk",
+       "Issues: consent, **privacy, discrimination**, access, emotional impact"
+      ]
+     }
+    ],
+    "top": {
+     "title": "Polyploidy",
+     "items": [
+      "Whole extra chromosome **sets** (3n, 4n, 6n)",
+      "Common in **plants** (bread wheat 6n); often lethal in animals"
+     ]
+    },
+    "bottom": null
+   },
+   "flowcharts": [
+    {
+     "id": "fc5a",
+     "title": "Nondisjunction in Meiosis I vs Meiosis II",
+     "items": [
+      {
+       "type": "node",
+       "t": "Diploid germ cell (2n) after DNA replication",
+       "d": "Follow one homologous pair",
+       "k": "start"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "Anaphase I: homologs fail to separate",
+          "d": null,
+          "k": "warn"
+         },
+         {
+          "type": "node",
+          "t": "After meiosis I",
+          "d": "One cell has both homologs (n + 1); the other has neither (n − 1)",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Meiosis II proceeds normally",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Four gametes: 2 × (n + 1), 2 × (n − 1)",
+          "d": "**All four abnormal**",
+          "k": "warn"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Anaphase I is normal",
+          "d": "Homologs separate",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Anaphase II: sister chromatids fail to separate in ONE cell",
+          "d": null,
+          "k": "warn"
+         },
+         {
+          "type": "node",
+          "t": "The other cell divides normally",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Four gametes: 2 × n, 1 × (n + 1), 1 × (n − 1)",
+          "d": "**Half abnormal**",
+          "k": "ans"
+         }
+        ]
+       ],
+       "labels": [
+        "Meiosis I error",
+        "Meiosis II error"
+       ]
+      },
+      {
+       "type": "node",
+       "t": "Fertilization by a normal gamete (n)",
+       "d": "(n + 1) + n = 2n + 1 → **trisomy**; (n − 1) + n = 2n − 1 → **monosomy**",
+       "k": "key"
+      },
+      {
+       "type": "node",
+       "t": "Aneuploid zygote",
+       "d": "Gene dosage imbalance → developmental effects; most autosomal aneuploidies end in miscarriage",
+       "k": "end"
+      }
+     ],
+     "caption": "Figure 5.1  Comparing the outcomes of a meiosis I error and a meiosis II error.",
+     "notes": [],
+     "width": 900
+    },
+    {
+     "id": "fc5b",
+     "title": "Preparing and Reading a Human Karyotype",
+     "items": [
+      {
+       "type": "node",
+       "t": "Collect cells",
+       "d": "White blood cells; fetal cells by amniocentesis or chorionic villus sampling (CVS)",
+       "k": "start"
+      },
+      {
+       "type": "node",
+       "t": "Culture and stimulate cell division",
+       "d": "Cells must be dividing for chromosomes to condense",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Arrest cells at metaphase",
+       "d": "**Colchicine** blocks spindle formation; chromosomes are maximally condensed",
+       "k": "key"
+      },
+      {
+       "type": "node",
+       "t": "Swell, fix, spread and stain",
+       "d": "A hypotonic solution spreads the chromosomes; G-banding stain gives each pair a unique band pattern",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Photograph and arrange the pairs",
+       "d": "Order the 22 autosome pairs by size, centromere position and banding; then the sex chromosomes",
+       "k": "step"
+      },
+      {
+       "type": "q",
+       "q": "Are there 46 chromosomes with a normal band pattern?",
+       "yes": "Normal karyotype",
+       "ydet": "46,XX (female) or 46,XY (male)",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "end"
+      },
+      {
+       "type": "q",
+       "q": "Are there 45 or 47 chromosomes (or other counts)?",
+       "yes": "Aneuploidy",
+       "ydet": "e.g., 47,XY,+21 (Down syndrome); 47,XXY; 45,X",
+       "ylab": "Yes",
+       "nlab": "No",
+       "yk": "warn"
+      },
+      {
+       "type": "node",
+       "t": "Altered banding or segment position",
+       "d": "**Structural change**: deletion, duplication, inversion or translocation",
+       "k": "warn"
+      }
+     ],
+     "caption": "Figure 5.2  A karyotype detects changes in chromosome number and large structural changes, but not single-gene (point) mutations.",
+     "notes": [],
+     "width": 820
+    },
+    {
+     "id": "fc5c",
+     "title": "The Chromosome Theory Links Meiosis to Mendel's Laws",
+     "items": [
+      {
+       "type": "node",
+       "t": "Genes occupy specific loci on chromosomes",
+       "d": "Alleles of a gene sit at the same locus on homologous chromosomes",
+       "k": "start"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "Anaphase I",
+          "d": "Homologs separate to opposite poles",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Each gamete gets one allele of each gene",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Law of Segregation",
+          "d": null,
+          "k": "end"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Metaphase I",
+          "d": "Each homologous pair orients independently of the others",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Alleles on different chromosomes sort into gametes independently",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Law of Independent Assortment",
+          "d": null,
+          "k": "end"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Prophase I",
+          "d": "Crossing over between non-sister chromatids",
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Linked alleles can be recombined",
+          "d": null,
+          "k": "step"
+         },
+         {
+          "type": "node",
+          "t": "Recombinants and gene maps",
+          "d": null,
+          "k": "end"
+         }
+        ]
+       ],
+       "labels": [
+        "Chromosome event",
+        "Chromosome event",
+        "Chromosome event"
+       ]
+      }
+     ],
+     "caption": "Figure 5.3  Each of Mendel's laws matches a physical event in meiosis.",
+     "notes": [],
+     "width": 900
+    },
+    {
+     "id": "fc5d",
+     "title": "Genetic Testing: From Risk to Decision",
+     "items": [
+      {
+       "type": "node",
+       "t": "Reason for testing",
+       "d": "Family history, ethnic carrier frequency, advanced maternal age, abnormal ultrasound, newborn screening",
+       "k": "start"
+      },
+      {
+       "type": "node",
+       "t": "Genetic counseling (before the test)",
+       "d": "Explains risks, benefits, limitations and options; **informed consent**",
+       "k": "key"
+      },
+      {
+       "type": "split",
+       "cols": [
+        [
+         {
+          "type": "node",
+          "t": "Carrier screening",
+          "d": "Before or during pregnancy (e.g., CF, Tay-Sachs, sickle cell)",
+          "k": "step"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Prenatal testing",
+          "d": "**NIPT** (cell-free DNA in maternal blood); diagnostic **CVS** or **amniocentesis**",
+          "k": "step"
+         }
+        ],
+        [
+         {
+          "type": "node",
+          "t": "Newborn and predictive testing",
+          "d": "Heel-prick screen (PKU); predictive test for Huntington's",
+          "k": "step"
+         }
+        ]
+       ],
+       "labels": [
+        "Before pregnancy",
+        "During pregnancy",
+        "After birth"
+       ]
+      },
+      {
+       "type": "node",
+       "t": "Results interpreted with a counselor",
+       "d": "Screening tests give **probabilities**; diagnostic tests confirm",
+       "k": "step"
+      },
+      {
+       "type": "node",
+       "t": "Informed personal decisions",
+       "d": "Medical management, reproductive options, preparation",
+       "k": "end"
+      },
+      {
+       "type": "node",
+       "t": "Ethical, social and medical issues",
+       "d": "Privacy of genetic data · discrimination (employment, insurance) · emotional impact · equity of access · testing minors for adult-onset disease",
+       "k": "warn"
+      }
+     ],
+     "caption": "Figure 5.4  The genetic-testing pathway and the ethical issues raised at each step.",
+     "notes": [],
+     "width": 900
+    }
+   ],
+   "tables": [
+    {
+     "title": "Human Chromosomal and Single-Gene Disorders",
+     "caption": "Table 5.1  Compare the cause, inheritance and detection method of each disorder.",
+     "head": [
+      "Disorder",
+      "Cause",
+      "Karyotype / inheritance",
+      "Detected by"
+     ],
+     "widths": [
+      2100,
+      3200,
+      2500,
+      2280
+     ],
+     "rows": [
+      [
+       "Down syndrome",
+       "Nondisjunction of chromosome 21",
+       "47,XX,+21 or 47,XY,+21",
+       "Karyotype, NIPT"
+      ],
+      [
+       "Klinefelter syndrome",
+       "Nondisjunction of sex chromosomes",
+       "47,XXY (male)",
+       "Karyotype"
+      ],
+      [
+       "Turner syndrome",
+       "Nondisjunction or loss of a sex chromosome",
+       "45,X (female)",
+       "Karyotype"
+      ],
+      [
+       "Sickle-cell anemia",
+       "Point mutation in HBB (Glu → Val)",
+       "Autosomal recessive",
+       "DNA or protein test"
+      ],
+      [
+       "Tay-Sachs disease",
+       "Mutation in HEXA (lysosomal enzyme)",
+       "Autosomal recessive",
+       "Enzyme or DNA test"
+      ],
+      [
+       "Huntington's disease",
+       "CAG repeat expansion in HTT",
+       "Autosomal dominant",
+       "DNA test"
+      ],
+      [
+       "Red-green colour blindness",
+       "Mutation in opsin genes on X",
+       "X-linked recessive",
+       "Vision test, DNA"
+      ]
+     ]
+    }
+   ],
+   "misconceptions": [
+    [
+     "Nondisjunction happens only in meiosis I.",
+     "It can occur in **meiosis I** (homologs) or **meiosis II** (sister chromatids), giving different proportions of abnormal gametes; in mitosis it causes **mosaicism**.",
+     "Predict the gamete outcomes for each type of error."
+    ],
+    [
+     "Down syndrome is usually inherited from a parent who has it.",
+     "About 95% of cases arise from **new nondisjunction** in a parent's gamete; a small percentage involve an inherited **translocation**.",
+     "Explain the origin of trisomy 21 from data."
+    ],
+    [
+     "Down syndrome is caused by a gene mutation.",
+     "It is caused by an **extra copy of chromosome 21**; the **gene dosage** imbalance alters development.",
+     "Distinguish chromosomal disorders from single-gene disorders."
+    ],
+    [
+     "A karyotype can detect all genetic disorders.",
+     "Karyotypes detect changes in **chromosome number** and **large structural changes** only. Point mutations (sickle cell, CF) need **DNA tests**.",
+     "Choose an appropriate diagnostic test."
+    ],
+    [
+     "The Y chromosome determines maleness because it carries many genes.",
+     "The Y carries **few** genes; the **SRY gene** triggers testis development. The X carries many more genes.",
+     "Explain why XXY is male and X0 is female."
+    ],
+    [
+     "People with Turner syndrome (45,X) are male because they have only one sex chromosome.",
+     "With **no Y (no SRY)**, development is female.",
+     "Determine sex from a karyotype."
+    ],
+    [
+     "People with Klinefelter syndrome (47,XXY) are female because they have two X chromosomes.",
+     "The **Y (SRY) makes them male**; the extra X is inactivated as a Barr body.",
+     "Count Barr bodies: number of X − 1."
+    ],
+    [
+     "Autosomal monosomies are as survivable as trisomies.",
+     "Human autosomal monosomies are **lethal** early in development; the only viable monosomy is **45,X**, and most 45,X conceptions also miscarry.",
+     "Explain why only a few aneuploidies are seen in live births."
+    ],
+    [
+     "Mendel proposed that genes are on chromosomes.",
+     "Mendel knew nothing of chromosomes; **Sutton and Boveri** proposed the chromosome theory around 1902, and **Morgan** supported it with experiments.",
+     "History-of-science stems."
+    ],
+    [
+     "Genetic test results always predict the future with certainty.",
+     "Many tests report **probabilities** or risk; screening tests can give false positives, and penetrance and environment affect outcomes.",
+     "Evaluate the limitations of a genetic test."
+    ],
+    [
+     "Sickle-cell anemia is a chromosomal disorder.",
+     "It is a **single-gene** disorder: one nucleotide substitution in the HBB gene changes one amino acid (Glu → Val).",
+     "Link genotype → protein → phenotype (Units 6 and 5)."
+    ],
+    [
+     "Only older mothers have children with chromosomal disorders.",
+     "Risk **rises** with maternal age, but nondisjunction occurs at any age and in either parent; most children with Down syndrome are born to mothers **under 35**, because more births occur in that group.",
+     "Interpret maternal-age graphs carefully."
+    ]
+   ],
+   "dyk": [
+    [
+     "Walter Sutton, a graduate student studying grasshopper chromosomes, and Theodor Boveri, working with sea urchins, independently proposed the **chromosome theory of inheritance** in 1902–1903.",
+     "Two model organisms, one conclusion: evidence from multiple sources."
+    ],
+    [
+     "In 1949 Murray Barr saw a dark spot in the nuclei of female cat neurons, an inactivated X chromosome now called the **Barr body**.",
+     "Number of Barr bodies = number of X chromosomes − 1."
+    ],
+    [
+     "About **1 in 700** babies born in the United States has Down syndrome, the most common chromosomal condition in live births.",
+     "Trisomy 21 is viable because chromosome 21 is the smallest autosome, with relatively few genes."
+    ],
+    [
+     "Klinefelter syndrome affects about **1 in 500–1,000** males, yet many are never diagnosed.",
+     "The extra X is largely inactivated, which reduces the effects of the extra genes."
+    ],
+    [
+     "Aneuploidy is the **leading known cause of miscarriage** in humans; many early embryos are aneuploid.",
+     "Most aneuploid zygotes do not survive to birth."
+    ],
+    [
+     "**Polyploidy** is common in crops: bread wheat is hexaploid (6n = 42), many strawberries are octoploid, and seedless watermelons are triploid (3n), which makes them sterile.",
+     "Odd numbers of chromosome sets cannot pair evenly in meiosis."
+    ],
+    [
+     "Humans have 46 chromosomes and chimpanzees have 48: **human chromosome 2** formed by the fusion of two ancestral chromosomes. It still contains telomere-like sequences in the middle and a second, inactive centromere.",
+     "Chromosome evidence for common ancestry (Unit 7)."
+    ],
+    [
+     "Carriers of one **sickle-cell allele** are protected against severe malaria, so the allele is common where malaria is common: **heterozygote advantage**.",
+     "Natural selection maintains a harmful allele (Unit 7)."
+    ],
+    [
+     "Huntington's disease is caused by a repeated **CAG triplet** in the *HTT* gene on chromosome 4. People with 40 or more repeats will develop the disease.",
+     "A dominant single-gene disorder detectable by DNA testing."
+    ],
+    [
+     "**NIPT** analyses fragments of fetal DNA circulating in the mother's blood, from about **10 weeks** of pregnancy, without risk to the fetus.",
+     "A screening test: positive results are confirmed by CVS or amniocentesis."
+    ],
+    [
+     "The US **Genetic Information Nondiscrimination Act (GINA, 2008)** bans the use of genetic information in health insurance and employment decisions, but not in life insurance.",
+     "An example of the social and ethical issues of genetic testing."
+    ],
+    [
+     "**Colchicine**, from the autumn crocus, stops spindle formation. It is used to make karyotypes and to create polyploid plants.",
+     "Without a spindle, chromosomes cannot separate."
+    ]
+   ]
+  }
+ ],
+ "overview": {
+  "file": "Unit5_Overview_Mind_Map",
+  "title": "Unit 5 Heredity: The Big Picture",
+  "mindmap": {
+   "id": "mm0",
+   "center": "Unit 5: Heredity",
+   "sub": "8–11% of the AP exam",
+   "branches": [
+    {
+     "title": "Lesson 1 · 5.1–5.2 Meiosis",
+     "items": [
+      "Reduction division: 2n → four n gametes",
+      "Crossing over, independent assortment, random fertilization",
+      "Mitosis vs meiosis"
+     ]
+    },
+    {
+     "title": "Lesson 2 · 5.3 Mendelian Genetics",
+     "items": [
+      "Genes, alleles, genotype, phenotype",
+      "Laws of segregation and independent assortment",
+      "Punnett squares, probability, test cross, χ^2^, pedigrees",
+      "Common ancestry: conserved processes"
+     ]
+    },
+    {
+     "title": "Lesson 3 · 5.4 Non-Mendelian",
+     "items": [
+      "Incomplete dominance, codominance, multiple alleles",
+      "Sex-linked traits, linked genes and map units",
+      "Polygenic traits; non-nuclear (maternal) inheritance"
+     ]
+    },
+    {
+     "title": "Lesson 4 · 5.5 Environment",
+     "items": [
+      "Phenotypic plasticity: same genotype, different phenotypes",
+      "Temperature, pH, light, diet, density",
+      "Environment changes gene expression, not DNA"
+     ]
+    },
+    {
+     "title": "Lesson 5 · 5.6 Chromosomal Inheritance",
+     "items": [
+      "Chromosome theory of inheritance",
+      "Nondisjunction → aneuploidy (trisomy 21, XXY, X0)",
+      "Single-gene disorders; ethics of genetic testing"
+     ]
+    },
+    {
+     "title": "Science Practices",
+     "items": [
+      "**Probability**: product and sum rules",
+      "**Chi-square** hypothesis testing",
+      "**Pedigree** analysis; **graphs** with error bars",
+      "**Experimental design**: control genotype or environment"
+     ]
+    }
+   ],
+   "top": {
+    "title": "Connecting Threads",
+    "items": [
+     "Meiosis **explains** Mendel's laws (chromosome theory)",
+     "Crossing over → **linkage maps**; errors → **nondisjunction**",
+     "Genotype + environment → **phenotype** → natural selection (Unit 7)"
+    ]
+   },
+   "bottom": null
+  },
+  "flow": {
+   "id": "fc0",
+   "title": "How the Unit Fits Together: From DNA to Phenotype",
+   "items": [
+    {
+     "type": "node",
+     "t": "DNA replication (S phase)",
+     "d": "Genes are copied; each chromosome has two sister chromatids",
+     "k": "start"
+    },
+    {
+     "type": "node",
+     "t": "Meiosis (5.1–5.2)",
+     "d": "Segregation, independent assortment and crossing over make genetically unique haploid gametes",
+     "k": "key"
+    },
+    {
+     "type": "split",
+     "cols": [
+      [
+       {
+        "type": "node",
+        "t": "Normal meiosis",
+        "d": null,
+        "k": "step"
+       },
+       {
+        "type": "node",
+        "t": "Normal gametes (n)",
+        "d": null,
+        "k": "step"
+       }
+      ],
+      [
+       {
+        "type": "node",
+        "t": "Error: nondisjunction (5.6)",
+        "d": null,
+        "k": "step"
+       },
+       {
+        "type": "node",
+        "t": "Aneuploid gametes (n ± 1)",
+        "d": null,
+        "k": "warn"
+       }
+      ]
+     ],
+     "labels": [
+      "Usually",
+      "Sometimes"
+     ]
+    },
+    {
+     "type": "node",
+     "t": "Fertilization",
+     "d": "Random union of gametes restores 2n; the zygote has two alleles of each gene",
+     "k": "step"
+    },
+    {
+     "type": "node",
+     "t": "Genotype",
+     "d": "Transmission predicted by Mendel's laws (5.3) and its extensions (5.4): dominance relations, sex linkage, linkage, polygenes, organelle DNA",
+     "k": "step"
+    },
+    {
+     "type": "node",
+     "t": "Gene expression + environment (5.5)",
+     "d": "Phenotypic plasticity: the environment influences which genes are expressed and how proteins work",
+     "k": "key"
+    },
+    {
+     "type": "node",
+     "t": "Phenotype",
+     "d": "Observable traits, including human genetic disorders (5.6)",
+     "k": "end"
+    },
+    {
+     "type": "node",
+     "t": "Natural selection acts on phenotypes",
+     "d": "Heritable variation → evolution (Unit 7)",
+     "k": "ans"
+    }
+   ],
+   "caption": "Figure 0.1  The Unit 5 storyline: each lesson adds one link to the chain from DNA to phenotype.",
+   "notes": [],
+   "width": 900
+  }
+ }
+}
