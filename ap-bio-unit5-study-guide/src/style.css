@@ -175,3 +175,5 @@ dl.vocab dd { margin:0 0 0 .12in; font-size:10.3pt; }
 .box.ex .exrow, .box.ex .ans, .box.ex .given { break-inside:avoid; }
 .box > .label, .ex .given, h2, h3 { break-after:avoid; }
 .box.ex > .label + .given { break-before:avoid; }
+table.t.data { break-inside:avoid; }
+table.t tr { break-inside:avoid; }

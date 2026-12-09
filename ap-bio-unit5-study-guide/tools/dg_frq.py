@@ -69,3 +69,34 @@ ped(s, P, Lx, ["I", "II", "III"], [50, 140, 230])
 s.add(text(280, 290, "Figure 1. Inheritance of a rare trait in a family (shaded = affected)", 11, 700, "#333"))
 s.save(OUT + "frq_l3_pedigree.svg")
 print("ok3")
+
+# FRQ L4 model: seasonal coat pathway
+s = SVG(700, 250, "#fff")
+steps = [("Short autumn", "day length"), ("Pineal gland:", "melatonin ↑"), ("Receptor on", "pituitary cells"), ("Prolactin", "secretion ↓"), ("Pigment genes in", "follicle: OFF")]
+for i, (a, b) in enumerate(steps):
+    x = 20 + i * 136
+    s.add(box(x, 60, 118, 66, "#e3f1f3", "#0b5d6b", 8, 1.6))
+    s.add(ctext(x + 59, 88, [a, b], 11.5, 800, INK))
+    s.add(text(x + 59, 50, f"Step {i+1}", 10, 800, "#0b5d6b"))
+    if i < 4: s.add(arrow(x + 120, 93, x + 134, 93, 2))
+s.add(arrow(632, 128, 632, 168, 2))
+s.add(box(470, 170, 220, 46, "#fff6e6", "#c98a2c", 8, 1.6))
+s.add(ctext(580, 190, ["New hairs grow in WHITE"], 12, 900, INK))
+s.add(text(350, 240, "Figure 1. Simplified model of the seasonal coat-colour change in an arctic mammal", 11, 700, "#333"))
+s.save(OUT + "frq_l4_pathway.svg")
+print("ok4")
+
+# FRQ L5 model: four gametes from one meiosis (2n = 6)
+s = SVG(700, 230, "#fff")
+sets = [[("L", MOM), ("M", DAD), ("M", MOM), ("S", MOM)], [("L", MOM), ("M", DAD), ("M", MOM), ("S", MOM)], [("L", DAD), ("S", DAD)], [("L", DAD), ("S", DAD)]]
+size = {"L": 54, "M": 40, "S": 26}
+for i, chs in enumerate(sets):
+    cx = 95 + i * 170
+    s.add(cell(cx, 105, 62, 62))
+    n = len(chs)
+    for k, (z, c) in enumerate(chs):
+        s.add(chromosome(cx + (k - (n - 1) / 2) * 22, 105, size[z], c, rep=False, w=9))
+    s.add(text(cx, 192, f"Gamete {'ABCD'[i]}", 12, 900))
+s.add(text(350, 222, "Figure 1. The four gametes produced by one meiotic division of a cell with 2n = 6 (long, medium and short chromosome pairs)", 10.5, 700, "#333"))
+s.save(OUT + "frq_l5_gametes.svg")
+print("ok5")

@@ -1,31 +1,171 @@
 {
- "karyo_male": {"title": "Human male karyotpe high resolution.jpg", "author": "Courtesy: National Human Genome Research Institute (NHGRI)", "license": "Public domain"},
- "m_23": {"title": "Meiosis (261 23).jpg", "author": "Doc. RNDr. Josef Reischig, CSc.", "license": "CC BY-SA 3.0", "mod": "Cropped and labelled"},
- "m_27": {"title": "Meiosis (261 27).jpg", "author": "Doc. RNDr. Josef Reischig, CSc.", "license": "CC BY-SA 3.0", "mod": "Cropped and labelled"},
- "m_28": {"title": "Meiosis (261 28).jpg", "author": "Doc. RNDr. Josef Reischig, CSc.", "license": "CC BY-SA 3.0", "mod": "Cropped and labelled"},
- "meiosis_261_26": {"title": "Meiosis (261 26).jpg", "author": "Doc. RNDr. Josef Reischig, CSc.", "license": "CC BY-SA 3.0", "mod": "Cropped and labelled"},
- "m_36": {"title": "Meiosis (261 36)- Dividing pollen mother cells M I, A I, T I (metaphase I, anaphase I, telophase I) - Lilium plant.jpg", "author": "Doc. RNDr. Josef Reischig, CSc.", "license": "CC BY-SA 3.0", "mod": "Cropped and labelled"},
- "m_34": {"title": "Meiosis (261 34).jpg", "author": "Doc. RNDr. Josef Reischig, CSc.", "license": "CC BY-SA 3.0", "mod": "Cropped and labelled"},
- "m_29": {"title": "Meiosis (261 29).jpg", "author": "Doc. RNDr. Josef Reischig, CSc.", "license": "CC BY-SA 3.0", "mod": "Cropped and labelled"},
- "meiosis_248_22": {"title": "Meiosis (248 22).jpg", "author": "Doc. RNDr. Josef Reischig, CSc.", "license": "CC BY-SA 3.0", "mod": "Cropped"},
- "diakinesis": {"title": "Diakinesis.jpg", "author": "Vallusruti", "license": "CC BY-SA 4.0"},
- "janssens": {"title": "Janssens's theory of chiasmatype.jpg", "author": "Frans Alfons Janssens (1865-1924)", "license": "Public domain"},
- "mendel": {"title": "Gregor Mendel.jpg", "author": "Unknown author (photograph c. 1862)", "license": "Public domain"},
- "mendel_seeds": {"title": "Fairbanks - Mendel Seed Shape & Color.jpg", "author": "Daniel J. Fairbanks", "license": "CC BY-SA 4.0"},
- "pea_flower": {"title": "Pisum sativum flower.jpg", "author": "Dyorkey", "license": "CC BY-SA 3.0", "mod": "Cropped"},
- "snapdragon": {"title": "Incomplete dominance - Antirrhinum majus.png", "author": "Jacek Halicki, I am Jim, Crochet.david and Sciencia58", "license": "CC BY-SA 4.0", "mod": "Flower photographs cropped from the original chart"},
- "roan": {"title": "Light Roan Shorthorn Heifer DSCN1872b.jpg", "author": "Wikimedia Commons contributor (see file page)", "license": "CC BY-SA 2.0", "mod": "Cropped"},
- "calico": {"title": "Calico cat, Lebanon 5.jpg", "author": "ولاء (Walaa)", "license": "Public domain", "mod": "Cropped"},
- "fly_eyes": {"title": "Fruit Fly Eye Colors.jpg", "author": "Ktbn (assumed, per file page)", "license": "Public domain"},
- "white_fly": {"title": "White-eyed Drosophila.jpg", "author": "Paul Reynolds", "license": "CC BY 2.5"},
- "variegated": {"title": "Pelargonium Prince Rupert Variegated 0zz.jpg", "author": "David J. Stang", "license": "CC BY-SA 4.0", "mod": "Cropped"},
- "hydrangea": {"title": "Hydrangea macrophylla pink and blue.jpg", "author": "Gustamons", "license": "CC0 1.0"},
- "himalayan2": {"title": "Purebredhimalayan 01.JPG", "author": "Amber", "license": "CC BY 3.0", "mod": "Cropped"},
- "himalayan": {"title": "Himalayanrabbitchilling.JPG", "author": "Amber", "license": "CC BY 3.0", "mod": "Cropped"},
- "fox_summer": {"title": "Arctic Fox Summer Coat (9123137826).jpg", "author": "Eric Kilby", "license": "CC BY-SA 2.0", "mod": "Cropped"},
- "fox_winter": {"title": "Arctic Fox in the Snow (52734404259).jpg", "author": "Eric Kilby", "license": "CC BY-SA 2.0", "mod": "Cropped"},
- "down_karyo": {"title": "Down Syndrome Karyotype.png", "author": "Courtesy: National Human Genome Research Institute (NHGRI)", "license": "Public domain"},
- "xxy_karyo": {"title": "Human karyotype (259 30) Karyotype Human 47,XXY (Klinefelter).jpg", "author": "Doc. RNDr. Josef Reischig, CSc.", "license": "CC BY-SA 3.0", "mod": "Cropped"},
- "sickle": {"title": "Sickle Cell Anemia (5610746554).jpg", "author": "Ed Uthman", "license": "CC BY 2.0", "mod": "Cropped and labelled"},
- "barr": {"title": "Sd4hi-unten-crop.jpg", "author": "Steffen Dietzel (User:Dietzel65)", "license": "CC BY-SA 3.0"}
+ "karyo_male": {
+  "title": "Human male karyotpe high resolution.jpg",
+  "author": "Courtesy: National Human Genome Research Institute (NHGRI)",
+  "license": "Public domain"
+ },
+ "m_23": {
+  "title": "Meiosis (261 23).jpg",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "license": "CC BY-SA 3.0",
+  "mod": "Cropped and labelled"
+ },
+ "m_27": {
+  "title": "Meiosis (261 27).jpg",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "license": "CC BY-SA 3.0",
+  "mod": "Cropped and labelled"
+ },
+ "m_28": {
+  "title": "Meiosis (261 28).jpg",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "license": "CC BY-SA 3.0",
+  "mod": "Cropped and labelled"
+ },
+ "meiosis_261_26": {
+  "title": "Meiosis (261 26).jpg",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "license": "CC BY-SA 3.0",
+  "mod": "Cropped and labelled"
+ },
+ "m_36": {
+  "title": "Meiosis (261 36)- Dividing pollen mother cells M I, A I, T I (metaphase I, anaphase I, telophase I) - Lilium plant.jpg",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "license": "CC BY-SA 3.0",
+  "mod": "Cropped and labelled"
+ },
+ "m_34": {
+  "title": "Meiosis (261 34).jpg",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "license": "CC BY-SA 3.0",
+  "mod": "Cropped and labelled"
+ },
+ "m_29": {
+  "title": "Meiosis (261 29).jpg",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "license": "CC BY-SA 3.0",
+  "mod": "Cropped and labelled"
+ },
+ "meiosis_248_22": {
+  "title": "Meiosis (248 22).jpg",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "license": "CC BY-SA 3.0",
+  "mod": "Cropped"
+ },
+ "diakinesis": {
+  "title": "Diakinesis.jpg",
+  "author": "Vallusruti",
+  "license": "CC BY-SA 4.0"
+ },
+ "janssens": {
+  "title": "Janssens's theory of chiasmatype.jpg",
+  "author": "Frans Alfons Janssens (1865-1924)",
+  "license": "Public domain"
+ },
+ "mendel": {
+  "title": "Gregor Mendel.jpg",
+  "author": "Unknown author (photograph c. 1862)",
+  "license": "Public domain"
+ },
+ "mendel_seeds": {
+  "title": "Fairbanks - Mendel Seed Shape & Color.jpg",
+  "author": "Daniel J. Fairbanks",
+  "license": "CC BY-SA 4.0"
+ },
+ "pea_flower": {
+  "title": "Pisum sativum flower.jpg",
+  "author": "Dyorkey",
+  "license": "CC BY-SA 3.0",
+  "mod": "Cropped"
+ },
+ "snapdragon": {
+  "title": "Incomplete dominance - Antirrhinum majus.png",
+  "author": "Jacek Halicki, I am Jim, Crochet.david and Sciencia58",
+  "license": "CC BY-SA 4.0",
+  "mod": "Flower photographs cropped from the original chart"
+ },
+ "roan": {
+  "title": "Light Roan Shorthorn Heifer DSCN1872b.jpg",
+  "author": "Wikimedia Commons contributor (see file page)",
+  "license": "CC BY-SA 2.0",
+  "mod": "Cropped"
+ },
+ "calico": {
+  "title": "Calico cat, Lebanon 5.jpg",
+  "author": "\u0648\u0644\u0627\u0621 (Walaa)",
+  "license": "Public domain",
+  "mod": "Cropped"
+ },
+ "fly_eyes": {
+  "title": "Fruit Fly Eye Colors.jpg",
+  "author": "Ktbn (assumed, per file page)",
+  "license": "Public domain"
+ },
+ "white_fly": {
+  "title": "White-eyed Drosophila.jpg",
+  "author": "Paul Reynolds",
+  "license": "CC BY 2.5"
+ },
+ "variegated": {
+  "title": "Pelargonium Prince Rupert Variegated 0zz.jpg",
+  "author": "David J. Stang",
+  "license": "CC BY-SA 4.0",
+  "mod": "Cropped"
+ },
+ "hydrangea": {
+  "title": "Hydrangea macrophylla pink and blue.jpg",
+  "author": "Gustamons",
+  "license": "CC0 1.0"
+ },
+ "himalayan2": {
+  "title": "Purebredhimalayan 01.JPG",
+  "author": "Amber",
+  "license": "CC BY 3.0",
+  "mod": "Cropped"
+ },
+ "himalayan": {
+  "title": "Himalayanrabbitchilling.JPG",
+  "author": "Amber",
+  "license": "CC BY 3.0",
+  "mod": "Cropped"
+ },
+ "fox_summer": {
+  "title": "Arctic Fox Summer Coat (9123137826).jpg",
+  "author": "Eric Kilby",
+  "license": "CC BY-SA 2.0",
+  "mod": "Cropped"
+ },
+ "fox_winter": {
+  "title": "Arctic Fox in the Snow (52734404259).jpg",
+  "author": "Eric Kilby",
+  "license": "CC BY-SA 2.0",
+  "mod": "Cropped"
+ },
+ "down_karyo": {
+  "title": "Down Syndrome Karyotype.png",
+  "author": "Courtesy: National Human Genome Research Institute (NHGRI)",
+  "license": "Public domain"
+ },
+ "xxy_karyo": {
+  "title": "Human karyotype (259 30) Karyotype Human 47,XXY (Klinefelter).jpg",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "license": "CC BY-SA 3.0",
+  "mod": "Cropped"
+ },
+ "sickle": {
+  "title": "Sickle Cell Anemia (5610746554).jpg",
+  "author": "Ed Uthman",
+  "license": "CC BY 2.0",
+  "mod": "Cropped and labelled"
+ },
+ "barr": {
+  "title": "Sd4hi-unten-crop.jpg",
+  "author": "Steffen Dietzel (User:Dietzel65)",
+  "license": "CC BY-SA 3.0"
+ },
+ "down_real": {
+  "title": "Human karyotype (263 15) Karyotype Human 47, XY, +21 (Down syndrome).jpg",
+  "author": "Doc. RNDr. Josef Reischig, CSc.",
+  "license": "CC BY-SA 3.0"
+ }
 }

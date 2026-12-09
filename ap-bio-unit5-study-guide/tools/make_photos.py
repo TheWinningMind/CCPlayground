@@ -68,3 +68,27 @@ crop("calico.jpg", (560, 10, 980, 470), "calico_c.jpg", 700)
 crop("roan.jpg", (60, 80, 1240, 900), "roan_c.jpg", 900)
 crop("variegated.jpg", (300, 60, 1000, 640), "variegated_c.jpg", 800)
 crop("white_fly.jpg", (0, 0, 1280, 960), "white_fly_c.jpg", 800)
+crop("himalayan2.jpg", (600, 0, 1280, 960), "himalayan_c.jpg", 600)
+crop("fox_summer.jpg", (250, 40, 1050, 853), "fox_summer_c.jpg", 700)
+crop("fox_winter.jpg", (180, 0, 900, 640), "fox_winter_c.jpg", 700)
+crop("hydrangea.jpg", (0, 0, 960, 1004), "hydrangea_c.jpg", 700)
+
+def labelled(src, box, out, labels, w=1000):
+    from PIL import ImageDraw, ImageFont
+    im = Image.open(RAW / src).convert("RGB").crop(box)
+    sc = w / im.width; im = im.resize((w, round(im.height * sc)), Image.LANCZOS)
+    d = ImageDraw.Draw(im)
+    f = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", 22)
+    for text, (tx, ty), (lx, ly) in labels:
+        tx, ty, lx, ly = [v * sc for v in (tx - box[0], ty - box[1], lx - box[0], ly - box[1])]
+        d.line([(lx, ly), (tx, ty)], fill=(20, 20, 20), width=3)
+        d.ellipse([tx - 5, ty - 5, tx + 5, ty + 5], fill=(20, 20, 20))
+        bb = d.textbbox((lx, ly), text, font=f, anchor="mm")
+        d.rounded_rectangle([bb[0] - 8, bb[1] - 6, bb[2] + 8, bb[3] + 6], 6, fill=(255, 255, 255), outline=(20, 20, 20), width=2)
+        d.text((lx, ly), text, font=f, fill=(20, 20, 20), anchor="mm")
+    im.save(PH / out, quality=90)
+labelled("sickle.jpg", (380, 60, 1280, 600), "sickle_lab.jpg",
+         [("Sickled red blood cell", (662, 322), (640, 560)),
+          ("Normal red blood cell", (470, 272), (520, 110)),
+          ("White blood cell (neutrophil)", (1180, 160), (1100, 270)),
+          ("Platelet", (533, 456), (450, 560))])
