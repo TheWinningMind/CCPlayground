@@ -3,6 +3,7 @@
   <div class="ttl">Feedback, the Cell Cycle &amp; Its Regulation</div>
   <div class="topics">4.5 Feedback<br>4.6 Cell Cycle<br>4.7 Regulation of Cell Cycle</div>
   <div class="contents">Big Ideas: <b>Energetics (ENE)</b>, for feedback and homeostasis, and <b>Information Storage and Transmission (IST)</b>, for passing a complete genome to daughter cells and controlling when cells divide.<br>Suggested pacing: about 7&ndash;8 class periods.</div>
+  <div class="center" style="margin-top:0.4in"><img src="img/user/Regulation_of_Cell_Cycle_Mind_Map.png" style="width:3.6in" alt=""></div>
 </section>
 
 <!-- ======================= 4.5 ======================= -->
@@ -66,7 +67,9 @@
     </div>
   </div>
   <p class="small center sans" style="color:#555;margin-top:4pt"><b>Flowchart 4.5</b> &nbsp;Two opposing negative feedback loops keep blood glucose near about 70&ndash;110 mg/dL (90 mg/100 mL).</p>
-  <slot id="C01" title="Negative feedback regulation of blood glucose" labels="Stimulus: blood glucose rises; β cells of pancreas release insulin; Body cells take up glucose; Liver stores glycogen; Blood glucose declines; Homeostasis: ~90 mg/100 mL; Stimulus: blood glucose falls; α cells release glucagon; Liver breaks down glycogen, releases glucose; Blood glucose rises" caption="Insulin and glucagon are antagonistic hormones: their opposing negative feedback loops keep blood glucose close to the set point."></slot>
+  <slot id="C01" title="Negative feedback regulation of blood glucose" labels="Stimulus: blood glucose rises; β cells of pancreas release insulin; Body cells take up glucose; Liver stores glycogen; Blood glucose declines; Homeostasis: ~90 mg/100 mL; Stimulus: blood glucose falls; α cells release glucagon; Liver breaks down glycogen, releases glucose; Blood glucose rises" caption="When blood glucose is too high: glucose absorbed from a meal enters the blood, &beta; cells in the pancreatic islets release insulin, and muscle, fat and liver cells respond by taking up and storing glucose."></slot>
+  
+  <figure><img src="img/user/Flowchart_Blood_Glucose_Too_Low_Glucagon.png" alt=""><figcaption>When blood glucose is too low (for example, during exercise): &alpha; cells release glucagon, liver cells break down glycogen, and glucose is released into the blood.</figcaption></figure>
   <div class="box tip">
     <div class="label">AP Exam Tip</div>
     <p>Insulin and glucagon are <b>antagonistic hormones</b>. In diabetes, the negative feedback loop is broken: no insulin (type 1) or no response to insulin (type 2), so blood glucose stays high. A question about diabetes is really a question about a <b>disrupted negative feedback loop</b>, which connects Topic 4.5 to Topic 4.4.</p>
@@ -81,10 +84,17 @@
       <tr><td>Result</td><td>Temperature falls toward the set point</td><td>Temperature rises toward the set point</td></tr>
     </tbody>
   </table>
-  <slot id="C02" size="half" title="Thermoregulation by negative feedback" labels="Hypothalamus (control center); Set point 37 °C; Sweat glands secrete sweat; Vasodilation; Vasoconstriction; Shivering; Body temperature returns to set point" caption="The hypothalamus acts as a thermostat, activating cooling or warming effectors."></slot>
+  <slot id="C02" size="half" title="Thermoregulation by negative feedback" labels="Hypothalamus (control center); Set point 37 °C; Sweat glands secrete sweat; Vasodilation; Vasoconstriction; Shivering; Body temperature returns to set point" caption="Thermoregulation: the hypothalamus acts as the thermostat, triggering sweating (heat loss) when the body is too warm and shivering (heat production) when it is too cold."></slot>
 
   <h3>Example 3: Plant responses to water limitation</h3>
   <p>When soil water is scarce, roots and leaves produce the hormone <b class="v">abscisic acid (ABA)</b>. ABA binds receptors on <b>guard cells</b>, triggering a signaling pathway (involving Ca<sup>2+</sup> as a second messenger) that causes K<sup>+</sup> and water to leave the guard cells. The guard cells lose turgor and the <b>stomata close</b>, reducing water loss by transpiration. When water is again available, ABA levels fall and the stomata reopen. The response (water conservation) counteracts the stimulus (water shortage).</p>
+
+  <h3>More negative feedback loops in the human body</h3>
+  <p><b>Thyroid hormone.</b> The hypothalamus releases TRH, which stimulates the pituitary to release TSH, which stimulates the thyroid to release thyroid hormones (T<sub>3</sub> and T<sub>4</sub>). Rising T<sub>3</sub> and T<sub>4</sub> inhibit both the hypothalamus and the pituitary, so the thyroid's own product shuts down its stimulation.</p>
+  <p><b>Water balance.</b> When the blood becomes too concentrated, you feel thirsty and the pituitary releases antidiuretic hormone (ADH). ADH causes kidney collecting-duct cells to insert aquaporins, so more water is reabsorbed into the blood. As water balance is restored, ADH release falls.</p>
+  <figure><img src="img/user/Flowchart_enrichment_Thyroid_Hormone_Feedback.png" alt=""><figcaption>Negative feedback control of thyroid hormone: T<sub>3</sub> and T<sub>4</sub> inhibit release of TRH and TSH. <span class="credit">Thyroid illustration: Henry Gray, <i>Anatomy of the Human Body</i>, plate 1174, public domain.</span></figcaption></figure>
+
+  <figure><img src="img/user/Flowchart_enrichment_Water_Balance_and_ADH.png" alt=""><figcaption>Water balance: thirst and ADH release lead to more aquaporins in the kidney collecting ducts and more water reabsorbed.</figcaption></figure>
 
   <h3>Example 4: Operons in gene regulation (molecular negative feedback)</h3>
   <p>Negative feedback also works inside a single cell. In <i>E. coli</i>, the <b><i>trp</i> operon</b> contains genes for enzymes that make the amino acid tryptophan. When tryptophan is abundant, it binds a repressor protein, which then binds DNA and <b>switches off</b> transcription of the <i>trp</i> genes. The product (tryptophan) shuts down its own production. This is <b>feedback inhibition</b> at the level of gene expression. Enzyme pathways also use feedback inhibition, in which the final product binds an allosteric site on an early enzyme (see Unit 3). Operons are covered in detail in Unit 6.</p>
@@ -109,13 +119,15 @@
   <h3>Example 2: Lactation in mammals</h3>
   <p>When a baby suckles, nerve signals from the nipple reach the hypothalamus, which causes the pituitary to release <b>prolactin</b> (stimulating milk production) and <b>oxytocin</b> (stimulating milk ejection). More suckling causes more hormone release and more milk. The loop ends when the baby stops feeding.</p>
 
-  <h3>Example 3: Ripening of fruit</h3>
+  
+  <figure><img src="img/user/Flowchart_Lactation.png" alt=""><figcaption>Positive feedback in lactation: suckling stimulates sensory nerves; the hypothalamus and pituitary release prolactin and oxytocin, causing milk production and ejection, which encourages more suckling. <span class="credit">Artwork: Stanis&#322;aw Wyspia&#324;ski, <i>Macierzy&#324;stwo</i> (Motherhood), 1902, public domain.</span></figcaption></figure>
+<h3>Example 3: Ripening of fruit</h3>
   <p>A ripening fruit produces the gaseous plant hormone <b>ethylene</b>. Ethylene stimulates further ripening <b>and</b> more ethylene production, in that fruit and in neighboring fruits. A whole bunch of bananas ripens quickly and together. (Shippers store fruit in low-oxygen, ethylene-scrubbed containers to slow this loop.)</p>
-  <slot id="C04" size="half" title="Positive feedback in fruit ripening" labels="Ripening fruit; Ethylene gas; Neighboring fruit ripen; More ethylene produced" caption="Ethylene released by ripening fruit stimulates ripening and further ethylene release."></slot>
+  <slot id="C04" size="half" title="Positive feedback in fruit ripening" labels="Ripening fruit; Ethylene gas; Neighboring fruit ripen; More ethylene produced" caption="Ethylene diffuses from a ripe banana to the surrounding fruit, which ripen and release more ethylene (positive feedback)."></slot>
 
   <h3>Example 4: Blood clotting</h3>
   <p>When a blood vessel is damaged, platelets stick to the site and release chemicals that attract and activate <b>more</b> platelets. A cascade of clotting factors then amplifies itself, converting fibrinogen to fibrin, which forms a mesh. The loop stops when the clot seals the wound.</p>
-  <slot id="C05" size="half" title="Positive feedback in blood clotting" labels="Damaged vessel wall; Platelets; Chemical signals attract more platelets; Platelet plug; Fibrin; Red blood cells; Clot" caption="Activated platelets recruit more platelets until the wound is sealed."></slot>
+  <slot id="C05" size="half" title="Positive feedback in blood clotting" labels="Damaged vessel wall; Platelets; Chemical signals attract more platelets; Platelet plug; Fibrin; Red blood cells; Clot" caption="Blood clotting: platelets recruited to a damaged vessel release signals that recruit more platelets, forming a plug that is reinforced by a fibrin mesh."></slot>
 
   <h3>Negative vs positive feedback</h3>
   <table>
@@ -307,10 +319,16 @@
     <div class="box sci" style="margin:0"><div class="label">Animal cells: cleavage furrow</div><p>A <b>contractile ring of actin microfilaments</b> (interacting with myosin) forms just inside the plasma membrane at the old metaphase plate. The ring tightens like a drawstring, creating a <b>cleavage furrow</b> that pinches the cell in two.</p></div>
     <div class="box sci" style="margin:0"><div class="label">Plant cells: cell plate</div><p>The rigid cell wall prevents pinching. Instead, <b>vesicles from the Golgi apparatus</b> carrying cell-wall materials move along microtubules to the middle of the cell and fuse, forming a <b>cell plate</b>. The plate grows outward until it fuses with the plasma membrane, and a <b>new cell wall</b> forms between the daughter cells.</p></div>
   </div>
-  <slot id="C11" title="Cytokinesis in animal and plant cells" labels="Cleavage furrow; Contractile ring of microfilaments (actin & myosin); Daughter cells; Vesicles forming cell plate (from Golgi); Cell plate; Wall of parent cell; New cell wall; Daughter cells" caption="Left: a cleavage furrow forms in an animal cell. Right: a cell plate forms in a plant cell."></slot>
+  <slot id="C11" credit="Left: &copy; 2011 Carvalho, A. et al., <i>PLOS ONE</i> 6: e24656, Fig. 4F (control embryo, 140 s), CC BY; channels combined, cropped, contrast adjusted and annotated. Right: staticd, &ldquo;Onion root mitosis&rdquo; (2012), Wikimedia Commons, CC BY-SA 3.0; cropped, converted to grayscale and labeled." title="Cytokinesis in animal and plant cells" labels="Cleavage furrow; Contractile ring of microfilaments (actin & myosin); Daughter cells; Vesicles forming cell plate (from Golgi); Cell plate; Wall of parent cell; New cell wall; Daughter cells" caption="Cytokinesis seen in real cells. Left: a cleavage furrow divides a <i>C. elegans</i> embryo (animal). Right: a cell plate forms between two daughter nuclei in an onion root tip (plant)."></slot>
 
-  <h2>Quantitative Skills: Estimating the Length of Each Phase</h2>
+  
+  <figure><img src="img/user/Flowchart_Cytokinesis_in_Animal_and_Plant_Cells.png" alt=""><figcaption>Illustrated comparison of cytokinesis: an animal cell pinches in two at the cleavage furrow; in a plant cell, vesicles fuse to form a cell plate.</figcaption></figure>
+<h2>Quantitative Skills: Estimating the Length of Each Phase</h2>
   <p>Because cells in a root tip divide at random times (they are not synchronized), the <b>fraction of cells observed in a stage is proportional to the fraction of the cell cycle spent in that stage</b>. This is the basis of a classic AP Biology lab.</p>
+  <figure><img src="img/user/Figure_3.3.png" alt=""><figcaption>Onion root-tip cells in five stages, seen by light microscopy. Practice: describe the feature that identifies each stage. <span class="credit">Interphase panel: Natalierussell77 (2023), Wikimedia Commons, CC BY-SA 4.0. Other panels: staticd, &ldquo;Onion root mitosis&rdquo; (2012), Wikimedia Commons, CC BY-SA 3.0. Cropped, converted to grayscale and labeled.</span></figcaption></figure>
+
+  <figure><img src="img/user/Flowchart_Analyzing_Mitosis_Lab_Data.png" alt=""><figcaption>Practice counting grid: classify each cell in the field, record a tally for each stage, and use the counts to calculate the mitotic index. <span class="credit">Micrograph: staticd, &ldquo;Onion root mitosis&rdquo; (2012), Wikimedia Commons, CC BY-SA 3.0. Cropped, converted to grayscale, with counting grid added.</span></figcaption></figure>
+
   <div class="box sci">
     <div class="label">Worked example</div>
     <p>A student counts 200 onion root-tip cells: 160 interphase, 20 prophase, 8 metaphase, 4 anaphase, 8 telophase. The onion root cell cycle takes 24 hours.</p>
@@ -388,7 +406,7 @@
       <tr><td>M checkpoint<br>(spindle assembly checkpoint)</td><td>During metaphase, before anaphase</td><td>Are <b>all chromosomes attached</b> to spindle microtubules from <b>both poles</b> at their kinetochores?</td><td>Anaphase is delayed, preventing daughter cells from receiving the wrong number of chromosomes (aneuploidy).</td></tr>
     </tbody>
   </table>
-  <slot id="C14" title="The cell-cycle control system and its checkpoints" labels="Control system; G1 checkpoint (cell size, nutrients, growth factors, DNA damage); G2 checkpoint (DNA replicated completely and correctly); M checkpoint (all chromosomes attached to spindle); p53; G0" caption="The cell-cycle clock: three major checkpoints act as stop/go gates."></slot>
+  <slot id="C14" title="The cell-cycle control system and its checkpoints" labels="Control system; G1 checkpoint (cell size, nutrients, growth factors, DNA damage); G2 checkpoint (DNA replicated completely and correctly); M checkpoint (all chromosomes attached to spindle); p53; G0" caption="Two of the checkpoints. G<sub>2</sub>: has the DNA been replicated completely and correctly? M: are all chromosomes attached to spindle microtubules from both poles?"></slot>
 
   <h2>Cyclins and Cyclin-Dependent Kinases (Cdks)</h2>
   <p>Interactions between <b class="v">cyclins</b> and <b class="v">cyclin-dependent kinases (Cdks)</b> control the cell cycle.</p>
@@ -428,6 +446,8 @@
   <h2>External Signals That Regulate Division</h2>
   <h3>Growth factors</h3>
   <p>A <b class="v">growth factor</b> is a protein released by certain cells that stimulates other cells to divide. Growth factors bind receptor tyrosine kinases and activate signal transduction pathways (e.g., Ras &rarr; kinase cascade) that allow cells to pass the G<sub>1</sub> checkpoint.</p>
+  <figure><img src="img/user/Flowchart_From_Growth_Signal_to_Cell_Division.png" alt=""><figcaption>From growth signal to cell division: a growth factor binds its receptor, a kinase cascade carries the signal inward, and genes for cyclins are transcribed so the cell can pass the G<sub>1</sub> checkpoint.</figcaption></figure>
+
   <p><b>Classic experiment:</b> fibroblasts (connective-tissue cells) grown in culture divide only if <b>platelet-derived growth factor (PDGF)</b> is added to the medium. In the body, platelets release PDGF at a wound, stimulating nearby fibroblasts to divide and heal it.</p>
   <slot id="C15" size="half" title="The effect of PDGF on fibroblast division" labels="Scalpels; Petri dish; Fibroblast cells; Cultured with PDGF: cells divide; Cultured without PDGF: cells do not divide; PDGF receptor" caption="Fibroblasts divide in culture only when PDGF is present."></slot>
 
@@ -457,7 +477,9 @@
   <h4>p53: "the guardian of the genome"</h4>
   <p>The tumor-suppressor protein <b>p53</b> is a transcription factor activated when DNA is damaged. It (1) <b>halts the cell cycle at the G<sub>1</sub> checkpoint</b> (by switching on a gene for a Cdk inhibitor), (2) activates <b>DNA-repair</b> genes, and (3) if the damage cannot be repaired, triggers <b>apoptosis</b>. Mutations in the <i>TP53</i> gene are found in <b>about half of all human cancers</b>. Without functional p53, cells with damaged DNA keep dividing and accumulate more mutations.</p>
 
-  <h4>Rb protein</h4>
+  
+  <figure><img src="img/user/Flowchart_DNA_Damage_Repair_or_Apoptosis.png" alt=""><figcaption>DNA damage: p53 pauses the cell cycle, and the cell either repairs its DNA and divides normally (top) or undergoes apoptosis (bottom).</figcaption></figure>
+<h4>Rb protein</h4>
   <p>The tumor-suppressor protein <b>Rb</b> (retinoblastoma protein) normally binds and blocks a transcription factor needed to enter S phase. When growth factors signal, cyclin&ndash;Cdk complexes <b>phosphorylate Rb</b>, which releases the transcription factor, and the cell passes the G<sub>1</sub> checkpoint. Loss of Rb removes this brake.</p>
 
   <h4>From one cell to a tumor</h4>
@@ -466,12 +488,13 @@
     <li>A <b class="v">benign tumor</b> stays at its original site. A <b class="v">malignant tumor</b> invades surrounding tissue. In <b class="v">metastasis</b>, cancer cells enter the blood or lymph vessels and spread to form new tumors elsewhere.</li>
     <li>Treatments target dividing cells: radiation and chemotherapy damage DNA or block the spindle (for example, <b>Taxol</b> freezes microtubules, so cells cannot pass the M checkpoint).</li>
   </ul>
-  <slot id="C17" title="Development of cancer and metastasis" labels="Glandular tissue; Tumor; Lymph vessel; Blood vessel; Cancer cell; Metastatic tumor; Transformation → Benign tumor → Malignant tumor → Metastasis" caption="Stages in the development of a malignant tumor and its spread by metastasis."></slot>
+  <figure><img src="img/user/Flowchart_How_Cancer_Develops.png" alt=""><figcaption>How cancer develops: a normal epithelium, an altered cell, a benign growth, and an invasive tumor.</figcaption></figure>
+<slot id="C17" title="Development of cancer and metastasis" labels="Glandular tissue; Tumor; Lymph vessel; Blood vessel; Cancer cell; Metastatic tumor; Transformation → Benign tumor → Malignant tumor → Metastasis" caption="Metastasis: a tumor grows from a normal epithelium, invades nearby tissue, and tumor cells enter the bloodstream to spread to other parts of the body."></slot>
 
   <h3>Apoptosis: programmed cell death</h3>
   <p><b class="v">Apoptosis</b> is an orderly, signal-triggered process of cell suicide. Cells with irreparable DNA damage, infected cells, or cells no longer needed (e.g., webbing between embryonic fingers) are removed without harming neighbors. During apoptosis, enzymes called <b>caspases</b> are activated, chromatin condenses, the nucleus fragments, the cell shrinks and <b>blebs</b>, and it breaks into membrane-enclosed <b>apoptotic bodies</b> that are engulfed by phagocytes.</p>
   <p>Apoptosis is a <b>safety mechanism</b> of the cell-cycle control system. When checkpoints detect irreparable damage, the cell is eliminated rather than allowed to pass on errors. Too little apoptosis contributes to <b>cancer</b>; too much contributes to <b>neurodegenerative diseases</b> (e.g., Alzheimer's, Parkinson's).</p>
-  <slot id="C18" title="Apoptosis (programmed cell death)" labels="Healthy cell; Chromatin condensation; Nuclear fragmentation; Membrane blebbing; Apoptotic bodies; Phagocytic cell (macrophage); Interdigital tissue removed by apoptosis" caption="Stages of apoptosis, ending with engulfment of apoptotic bodies by a phagocytic cell."></slot>
+  <slot id="C18" title="Apoptosis (programmed cell death)" labels="Healthy cell; Chromatin condensation; Nuclear fragmentation; Membrane blebbing; Apoptotic bodies; Phagocytic cell (macrophage); Interdigital tissue removed by apoptosis" caption="Apoptosis shapes the hand: at about 6 weeks the human hand is a webbed plate; cells in the interdigital tissue undergo apoptosis and are broken into apoptotic bodies, leaving separate fingers by about 8 weeks."></slot>
 
   <div class="box mis">
     <div class="label">Misconception Alert</div>

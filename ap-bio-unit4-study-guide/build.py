@@ -39,7 +39,8 @@ def slot(m):
     cap = attrs.get("caption", title)
     if found:
         return (f'<figure class="slotfig"><img src="{found[0].as_uri()}" alt="{title}">'
-                f'<figcaption><b>{title}.</b> {cap if cap != title else ""}</figcaption></figure>')
+                f'<figcaption>{cap}'
+                + (f' <span class="credit">{attrs["credit"]}</span>' if attrs.get("credit") else "") + '</figcaption></figure>')
     labels = "; ".join(l.strip() for l in attrs.get("labels", "").split(";") if l.strip())
     return (f'<figure><div class="slot-ph {attrs.get("size","")}"><div class="id">IMAGE SLOT {sid}</div>'
             f'<div class="tt">{title}</div><div class="lb"><b>Labels:</b> {labels}</div>'

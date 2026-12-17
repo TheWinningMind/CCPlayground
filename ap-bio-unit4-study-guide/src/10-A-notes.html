@@ -3,6 +3,7 @@
   <div class="ttl">Cell Communication &amp; Signal Transduction</div>
   <div class="topics">4.1 Introduction to Cell Communication<br>4.2 Introduction to Signal Transduction<br>4.3 Signal Transduction</div>
   <div class="contents">Big Idea: <b>Information Storage and Transmission (IST)</b>. Cells receive, process and respond to information from their environment and from other cells.<br>Suggested pacing: about 5&ndash;6 class periods.</div>
+  <div class="center" style="margin-top:0.4in"><img src="img/user/Cell_Communication_Mind_Map.png" style="width:3.6in" alt=""></div>
 </section>
 
 <!-- ======================= 4.1 ======================= -->
@@ -58,6 +59,8 @@
     </div>
   </div>
   <p class="small center sans" style="color:#555;margin-top:4pt"><b>Flowchart 4.1</b> &nbsp;Classification of cell communication by distance.</p>
+  <figure><img src="img/user/Flowchart_How_Does_a_Signal_Reach_Its_Target.png" alt=""><figcaption>Three ways a signal reaches its target: through gap junctions between touching cells, across a synapse (synaptic signaling), and through the blood (endocrine signaling).</figcaption></figure>
+
 
   <h2>1. Communication by Direct Contact</h2>
   <h3>Cell junctions</h3>
@@ -90,7 +93,7 @@
     <li><i>Vibrio fischeri</i> living in the light organ of the Hawaiian bobtail squid produce light (<b>bioluminescence</b>) only at high density. A few glowing bacteria would be useless and would waste energy.</li>
     <li>Many pathogens (for example, <i>Pseudomonas aeruginosa</i>, <i>Vibrio cholerae</i>) wait until their numbers are high before releasing toxins, which avoids triggering the host's immune system too early. Quorum sensing also coordinates the formation of <b>biofilms</b> (for example, dental plaque).</li>
   </ul>
-  <slot id="A06" size="half" title="Quorum sensing in Vibrio fischeri" labels="Low cell density; High cell density; Autoinducer (signaling molecule); Receptor; Bioluminescence (coordinated gene expression)" caption="At high cell density, autoinducer concentration crosses a threshold and the whole population switches on light-producing genes together."></slot>
+  <slot id="A06" size="half" title="Quorum sensing in Vibrio fischeri" labels="Low cell density; High cell density; Autoinducer (signaling molecule); Receptor; Bioluminescence (coordinated gene expression)" caption="Quorum sensing in <i>Vibrio fischeri</i>, which lives in the light organ of the Hawaiian bobtail squid. At low density the bacteria stay dark; at high density the autoinducer concentration passes a threshold and the whole population produces light."></slot>
 
   <h3>(d) Other local signals named in the CED</h3>
   <ul>
@@ -111,7 +114,7 @@
       <tr><td>Epinephrine (adrenaline)</td><td>Adrenal medulla</td><td>"Fight or flight": liver breaks down glycogen; heart rate rises.</td></tr>
     </tbody>
   </table>
-  <slot id="A05" title="Long-distance (endocrine) signaling" labels="Endocrine cell (β cell of pancreatic islet); Hormone (insulin); Blood vessel; Red blood cells; Target cell (liver cell); Receptor" caption="Endocrine cells secrete hormones into the blood, which carries them to target cells throughout the body."></slot>
+  <slot id="A05" title="Long-distance (endocrine) signaling" labels="Endocrine cell (β cell of pancreatic islet); Hormone (insulin); Blood vessel; Red blood cells; Target cell (liver cell); Receptor" caption="Endocrine cells in a pancreatic islet: &beta; cells secrete insulin and &alpha; cells secrete glucagon directly into the blood, which carries the hormones to target cells throughout the body. Surrounding exocrine acini secrete digestive enzymes into ducts instead. (Shading is illustrative.)"></slot>
 
   <div class="box dyk">
     <div class="label">Do You Know?</div>
@@ -210,7 +213,9 @@
     </tbody>
   </table>
 
-  <h3>Types of membrane receptors and their functions</h3>
+  
+  <figure><img src="img/user/Flowchart_From_Ligand_to_Response.png" alt=""><figcaption>Where the receptor is depends on the ligand. Left: a hydrophilic ligand binds a cell-surface receptor. Right: a steroid hormone crosses the membrane and binds an intracellular receptor.</figcaption></figure>
+<h3>Types of membrane receptors and their functions</h3>
   <h4>(1) G protein-coupled receptors (GPCRs): the CED's named example</h4>
   <p>A <b class="v">G protein-coupled receptor</b> is a single plasma-membrane protein whose polypeptide chain crosses the membrane <b>seven times</b> (seven transmembrane &alpha;-helices). On its cytoplasmic side, it works with a <b class="v">G protein</b>: a protein that binds the energy-rich nucleotide <b>GTP</b>. The G protein acts as a molecular <b>on/off switch</b>:</p>
   <ul>
@@ -225,8 +230,10 @@
     <div class="ar">&darr;</div>
     <div class="st r"><b class="h">Step 4: Switch-off</b>The G protein is itself a <b>GTPase</b>: it hydrolyzes its GTP to GDP + P<sub>i</sub>. It becomes inactive, leaves the enzyme, and is ready to be reused. The pathway shuts down quickly once the ligand is gone.</div>
   </div>
-  <slot id="A08" size="tall" title="How a G protein-coupled receptor works (four steps)" labels="Signal molecule; GPCR (7 transmembrane α-helices); Inactive G protein (α, β, γ subunits); GDP; GTP; Activated G protein; Activated receptor; Inactive / active enzyme (adenylyl cyclase); ATP → cAMP; Pi; Cellular response; CYTOPLASM; EXTRACELLULAR FLUID" caption="The GPCR–G protein cycle: the G protein is switched on by exchanging GDP for GTP and switches itself off by hydrolysing GTP."></slot>
-  <p><b>Why GPCRs matter:</b> GPCRs are the largest family of cell-surface receptors in animals (about 800 genes in humans). They detect hormones (epinephrine, glucagon), neurotransmitters, light (rhodopsin in the eye), odors and tastes. Many bacterial infections (for example, cholera and whooping cough) produce toxins that interfere with G protein function. About <b>one-third of all prescription drugs</b> act on GPCRs.</p>
+  <slot id="A08" size="tall" title="How a G protein-coupled receptor works (four steps)" labels="Signal molecule; GPCR (7 transmembrane α-helices); Inactive G protein (α, β, γ subunits); GDP; GTP; Activated G protein; Activated receptor; Inactive / active enzyme (adenylyl cyclase); ATP → cAMP; Pi; Cellular response; CYTOPLASM; EXTRACELLULAR FLUID" caption="The G protein switch: a GPCR activates a G protein by causing GTP to replace GDP; the active G protein activates adenylyl cyclase, which converts ATP to the second messenger cAMP."></slot>
+  
+  <figure><img src="img/user/Figure_1.6.png" alt=""><figcaption>Structure of a G protein-coupled receptor. Left: the GPCR crosses the lipid bilayer seven times; its ligand binds outside the cell and the G protein binds on the cytoplasmic side. Right: the seven membrane-spanning helices viewed from above. <span class="credit">Overhead view rendered from the backbone coordinates of the &beta;<sub>2</sub>-adrenergic receptor, RCSB Protein Data Bank entry 3SN6 (Rasmussen, S.G.F. et al., 2011, <i>Nature</i> 477: 549&ndash;555). Side view is an explanatory illustration.</span></figcaption></figure>
+<p><b>Why GPCRs matter:</b> GPCRs are the largest family of cell-surface receptors in animals (about 800 genes in humans). They detect hormones (epinephrine, glucagon), neurotransmitters, light (rhodopsin in the eye), odors and tastes. Many bacterial infections (for example, cholera and whooping cough) produce toxins that interfere with G protein function. About <b>one-third of all prescription drugs</b> act on GPCRs.</p>
 
   <h4>(2) Receptor tyrosine kinases (RTKs)</h4>
   <p>A <b class="v">receptor tyrosine kinase</b> is a membrane receptor that is <b>also an enzyme</b>: its cytoplasmic tail can transfer phosphate groups from ATP to the amino acid <b>tyrosine</b>.</p>
@@ -237,12 +244,12 @@
     <li><b>Activation of relay proteins:</b> the fully activated receptor is recognized by <b>many different relay proteins</b>, each of which binds a specific phosphorylated tyrosine and changes shape. Each one can start a different transduction pathway.</li>
   </ol>
   <p><b>Key advantage:</b> a single ligand-binding event on an RTK can trigger <b>several different responses at once</b>, which is ideal for growth factors that must coordinate cell growth and cell division. <b>Abnormal RTKs that dimerize even without a ligand contribute to some cancers</b> (see Topic 4.4).</p>
-  <slot id="A09" size="tall" title="Receptor tyrosine kinase activation" labels="Signal-binding site; α-helix in membrane; Tyrosines (Tyr); RTK monomers; Dimer; 6 ATP → 6 ADP; Activated tyrosine kinase regions; Fully activated receptor tyrosine kinase (phosphorylated dimer); Inactive / activated relay proteins; Cellular response 1; Cellular response 2" caption="Ligand binding causes RTK monomers to dimerize and cross-phosphorylate their tyrosines; phosphorylated tyrosines then activate many relay proteins."></slot>
+  <slot id="A09" size="tall" title="Receptor tyrosine kinase activation" labels="Signal-binding site; α-helix in membrane; Tyrosines (Tyr); RTK monomers; Dimer; 6 ATP → 6 ADP; Activated tyrosine kinase regions; Fully activated receptor tyrosine kinase (phosphorylated dimer); Inactive / activated relay proteins; Cellular response 1; Cellular response 2" caption="A receptor tyrosine kinase pathway: growth-factor binding causes the RTK to dimerize and activate Ras, starting a kinase cascade that ends in changes in gene expression."></slot>
 
   <h4>(3) Ligand-gated ion channel receptors</h4>
   <p>A <b class="v">ligand-gated ion channel</b> is a membrane receptor containing a region that can act as a <b>gate</b>. When the signal molecule binds, the receptor changes shape and the gate <b>opens (or closes)</b>, allowing specific ions such as <b>Na<sup>+</sup>, K<sup>+</sup>, Ca<sup>2+</sup> or Cl<sup>&minus;</sup></b> to flow through. The resulting change in ion concentration inside the cell directly causes the response. When the ligand dissociates, the gate closes again.</p>
   <p><b>Example:</b> at the neuromuscular junction, acetylcholine binds ligand-gated Na<sup>+</sup> channels on a muscle cell. Na<sup>+</sup> rushes in, changing the membrane voltage, and the muscle contracts. Ligand-gated channels are crucial in the nervous system because they act in <b>milliseconds</b>.</p>
-  <slot id="A10" size="half" title="Ligand-gated ion channel receptor" labels="Signal molecule (ligand); Gate closed; Gate open; Ions (Na⁺ / Ca²⁺); Ligand-gated ion channel receptor; Plasma membrane; Cellular response" caption="Binding of the ligand opens the gate; ions flow down their concentration gradient; when the ligand leaves, the gate closes."></slot>
+  <slot id="A10" size="half" title="Ligand-gated ion channel receptor" labels="Signal molecule (ligand); Gate closed; Gate open; Ions (Na⁺ / Ca²⁺); Ligand-gated ion channel receptor; Plasma membrane; Cellular response" caption="A ligand-gated ion channel at the neuromuscular junction: acetylcholine released from the motor neuron terminal binds channel receptors, which open so Na<sup>+</sup> enters the muscle fiber."></slot>
 
   <h4>(4) Intracellular receptors</h4>
   <p>Intracellular receptor proteins are found in the <b>cytoplasm or nucleus</b> of target cells. Their ligands must be able to cross the plasma membrane: <b>hydrophobic</b> molecules such as <b>steroid hormones</b> (testosterone, estrogen, cortisol), <b>thyroid hormones</b>, and the gas <b>nitric oxide</b>.</p>
@@ -253,7 +260,7 @@
     <li>The complex acts as a <b class="v">transcription factor</b>: it binds specific DNA sequences and turns on specific genes.</li>
     <li>The mRNA is translated into new proteins, which produce the response (for example, male secondary sex characteristics).</li>
   </ol>
-  <slot id="A11" title="Steroid hormone interacting with an intracellular receptor" labels="Hormone (testosterone); Plasma membrane; Receptor protein; Hormone–receptor complex; Nucleus; Nuclear pore; DNA; mRNA; New protein; EXTRACELLULAR FLUID; CYTOPLASM" caption="A hydrophobic hormone crosses the membrane, binds an intracellular receptor, and the complex acts as a transcription factor in the nucleus."></slot>
+  <slot id="A11" title="Steroid hormone interacting with an intracellular receptor" labels="Hormone (testosterone); Plasma membrane; Receptor protein; Hormone–receptor complex; Nucleus; Nuclear pore; DNA; mRNA; New protein; EXTRACELLULAR FLUID; CYTOPLASM" caption="A steroid hormone is released from its carrier protein in the blood, crosses the plasma membrane, binds a cytoplasmic receptor, and the hormone&ndash;receptor complex binds DNA in the nucleus."></slot>
 
   <h3>Summary: types of receptors and their functions</h3>
   <table>
@@ -404,7 +411,9 @@
     </tbody>
   </table>
 
-  <h3>4. Programmed cell death (apoptosis)</h3>
+  
+  <figure><img src="img/user/Flowchart_HOX_Genes_and_the_Body_Plan.png" alt=""><figcaption>Hox genes and the body plan. Signals in the embryo switch on different Hox genes along the head-to-tail axis of a fruit fly and the corresponding regions of a mouse embryo. Gray bands compare relative body regions; they do not mark exact gene boundaries.</figcaption></figure>
+<h3>4. Programmed cell death (apoptosis)</h3>
   <p>Some signals tell a cell to <b>kill itself</b> in a controlled way. In <b class="v">apoptosis</b>, the cell's DNA is chopped up, the cell shrinks and forms bubbles (blebs), and it breaks into small membrane-bound pieces that are engulfed by phagocytes. Nothing leaks out, so there is no inflammation. Apoptosis is triggered by signals from outside the cell (for example, "death signals" from immune cells) or from inside it (for example, irreparable DNA damage detected through the protein p53). It is essential for:</p>
   <ul>
     <li>Normal development: removing the webbing between fingers and toes in a human embryo; shaping the nervous system.</li>
@@ -441,7 +450,7 @@
 
   <h2>Evolution of Cell Signaling</h2>
   <p>Yeast (<i>Saccharomyces cerevisiae</i>) cells come in two mating types, <b>a</b> and <b>&alpha;</b>. Each secretes a mating factor (a factor or &alpha; factor) that binds a <b>GPCR</b> on cells of the opposite type. The cells grow toward each other and fuse. The yeast pathway uses G proteins and kinase cascades very similar to those in human cells. This suggests that these signaling mechanisms <b>evolved in a common ancestor more than a billion years ago</b>, before animals and fungi diverged.</p>
-  <slot id="A17" size="half" title="Communication between mating yeast cells" labels="Exchange of mating factors; a factor; α factor; Receptor; a cell; α cell; Mating; New a/α cell" caption="Yeast mating factors bind GPCRs on cells of the opposite mating type, leading to fusion."></slot>
+  <slot id="A17" size="half" title="Communication between mating yeast cells" labels="Exchange of mating factors; a factor; α factor; Receptor; a cell; α cell; Mating; New a/α cell" caption="Yeast mating: cells of opposite mating types exchange pheromones (mating factors), grow mating projections toward each other, fuse, and form a zygote."></slot>
 
   <div class="box mis">
     <div class="label">Misconception Alert</div>
