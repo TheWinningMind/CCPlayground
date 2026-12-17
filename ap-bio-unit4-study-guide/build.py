@@ -54,6 +54,7 @@ def assemble(toc):
     body = body.replace("{{AUTHOR}}", html.escape(AUTHOR))
     for attr in ("src", "href"):
         body = body.replace(f'{attr}="img/', f'{attr}="{(ROOT/"img").as_uri()}/')
+    body = body.replace('url("img/', f'url("{(ROOT/"img").as_uri()}/')
     if toc:
         body = re.sub(r'data-toc="([^"]+)"><', lambda m: f'data-toc="{m.group(1)}">{toc.get(html.unescape(m.group(1)), "")}<', body)
     css = (SRC / "style.css").read_text()

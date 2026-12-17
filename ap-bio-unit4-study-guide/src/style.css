@@ -273,3 +273,19 @@ table.mito td:first-child { width: 0.95in; font: 800 9.6pt Inter; color: var(--t
 .ts-l { font: 600 8.8pt Inter; color: var(--teal); margin-top: 6pt; display: flex; gap: 4pt; }
 .ts-l span { flex: 1; border-bottom: 0.8pt solid #9ab; }
 .ts-q li { margin-bottom: 4pt; }
+
+/* ---------- Cover, Unit 2 style: pastel page, one large glossy cell ---------- */
+.cover2 { background: radial-gradient(ellipse at 50% 30%, #fffafd 0%, #fbeef6 45%, #f4dcec 100%); align-items: center; }
+.c2-top { text-align: center; padding: 0.85in 0.8in 0; }
+.c2-kicker { font: 800 12pt Inter; letter-spacing: 0.42em; text-transform: uppercase; color: #9b5bd6; }
+.c2-kicker sup { font-size: 60%; letter-spacing: 0; }
+.c2-unit { font: 900 60pt/1 Inter; color: #6a2fb8; letter-spacing: -0.01em; margin-top: 0.14in; }
+.c2-title { font: 800 34pt/1.08 Inter; color: #3b1d6e; margin-top: 0.12in; letter-spacing: -0.01em; }
+.c2-rule { width: 1.4in; height: 5pt; margin: 0.22in auto 0.16in; border-radius: 3pt; background: linear-gradient(90deg, #ff9a3c, #e07f9a, #9b5bd6); }
+.c2-sub { font: 700 13pt Inter; letter-spacing: 0.16em; text-transform: uppercase; color: #c2507f; }
+.c2-feat { font: 600 9.6pt Inter; color: #6d5a80; margin-top: 0.12in; }
+.c2-art { flex: 1; width: 100%; display: flex; align-items: center; justify-content: center; padding: 0 0.35in; }
+.c2-art img { width: 7.6in; max-height: 6.1in; object-fit: contain; }
+.c2-foot { width: 100%; display: flex; justify-content: space-between; align-items: flex-end; padding: 0 0.75in 0.5in; }
+.c2-by { font: 800 12.5pt Inter; letter-spacing: 0.1em; color: #6a2fb8; }
+.c2-tm { font: 500 7pt/1.35 Inter; color: #8a7a96; max-width: 3.6in; text-align: right; }
