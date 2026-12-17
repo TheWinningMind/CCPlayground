@@ -108,7 +108,7 @@ const EXTRACT = () => {
     const tag = n.tagName.toLowerCase();
     const c = (x) => has(n, x);
     if (tag === "section") {
-      if (c("title-page")) return [{ k: "title" }];
+      if (c("cover")) return [{ ...mark(n), k: "cover" }];
       if (c("toc")) return [{ k: "toc" }];
       if (c("subunit")) return [{ k: "subunit", lbl: T(n.querySelector(".lbl")).trim(), ttl: T(n.querySelector(".ttl")).trim(),
         topics: n.querySelector(".topics").innerHTML.split(/<br\s*\/?>/).map((s) => s.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").trim()),
@@ -455,7 +455,11 @@ function titlePage() {
   }
   await browser.close();
   // The extracted section list starts with a page break before the first topic; drop the one right after the title page content.
-  const body = render(blocks, W);
+  const coverBlock = blocks.find((b) => b.k === "cover");
+  const rest = blocks.filter((b) => b.k !== "cover");
+  // the cover is its own section, so the page break that opens the next page is not needed
+  if (coverBlock && rest.length && rest[0].k === "break") rest.shift();
+  const body = render(rest, W);
 
   const H = (size, before, after) => ({ run: { font: HFONT, size, bold: true, color: "0B5C6B" }, paragraph: { spacing: { before, after }, keepNext: true, keepLines: true } });
   const doc = new D.Document({
@@ -475,7 +479,11 @@ function titlePage() {
       { reference: "bul", levels: [0, 1, 2].map((l) => ({ level: l, format: D.LevelFormat.BULLET, text: ["•", "–", "◦"][l], alignment: D.AlignmentType.LEFT, style: { paragraph: { indent: { left: 360 * (l + 1), hanging: 260 } } } })) },
       { reference: "num", levels: [0, 1].map((l) => ({ level: l, format: l ? D.LevelFormat.LOWER_ROMAN : D.LevelFormat.DECIMAL, text: `%${l + 1}.`, alignment: D.AlignmentType.LEFT, style: { paragraph: { indent: { left: 360 * (l + 1), hanging: 300 } } } })) },
     ] },
-    sections: [{
+    sections: [...(coverBlock ? [{
+      properties: { page: { size: { width: 12240, height: 15840 }, margin: { top: 0, bottom: 0, left: 0, right: 0, header: 0, footer: 0 } } },
+      children: [new D.Paragraph({ spacing: { before: 0, after: 0, line: 240, lineRule: D.LineRuleType.AUTO }, children: [new D.ImageRun({
+        type: "png", data: fs.readFileSync(path.join(SHOTS, `s${coverBlock.shot}.png`)), transformation: { width: 816, height: 1054 } })] })],
+    }] : []), {
       properties: { page: { size: { width: 12240, height: 15840 }, margin: { top: 1080, bottom: 1080, left: 1080, right: 1080 } } },
       headers: { default: new D.Header({ children: [new D.Paragraph({ children: [new D.TextRun({ text: "AP® Biology • Unit 4: Cell Communication and Cell Cycle", size: 16, bold: true, color: "0B5C6B" })] })] }) },
       footers: { default: new D.Footer({ children: [new D.Paragraph({ alignment: D.AlignmentType.CENTER, children: [new D.TextRun({ children: [D.PageNumber.CURRENT], bold: true, size: 18, color: "0B5C6B" })] })] }) },
