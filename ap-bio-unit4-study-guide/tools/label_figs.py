@@ -168,9 +168,9 @@ SPECS = {
  "C06_Cell_Cycle_Illustrated.png": dict(top=150, bottom=150, labels=lambda h: [
     ("G\u2082: growth; prepares for mitosis", 430, T1, (520, 170), ""),
     ("Mitosis (M)", 910, T1, (920, 120), ""),
-    ("Cytokinesis", 1180, T1, (1160, 135), ""),
-    ("G\u2082 checkpoint", 700, T2, (765, 60), ""),
-    ("M checkpoint*", 1350, T2, (1278, 55), ""),
+    ("Cytokinesis", 1260, T1, (1160, 135), ""),
+    ("G\u2082 checkpoint", 620, T2, (765, 60), ""),
+    ("M checkpoint", 960, T2, (1043, 58), ""),
     ("G\u2080 (nondividing)", 1830, 380, (1830, 300), ""),
     ("S: DNA replication", 500, B1(h), (530, 420), ""),
     ("G\u2081 checkpoint", 860, B1(h), (840, 500), ""),
@@ -244,13 +244,14 @@ SPECS = {
     ("Monolayer: density-dependent inhibition", 530, B1(h), (250, 320), ""),
     ("Cells divide to fill a gap, then stop", 720, 540, (530, 340), ""),
     ("Multiple layers: no density-dependent inhibition", 1590, B1(h), (1600, 250), "")]),
- "C19_Cell_Fusion_Experiments.png": dict(top=150, bottom=95, labels=lambda h: [
+ "C19_Cell_Fusion_Experiments.png": dict(top=150, bottom=150, labels=lambda h: [
     ("S-phase cell", 230, T1, (230, 100), ""),
-    ("Fused cell: G\u2081 nucleus starts replicating DNA", 780, T1, (870, 280), ""),
-    ("Fused cell: G\u2081 chromatin condenses", 1780, T1, (1880, 300), ""),
-    ("M-phase cell", 1240, T2, (1240, 90), ""),
+    ("Fused cell: G\u2081 nucleus starts replicating DNA", 760, T2, (870, 280), ""),
+    ("G\u2081 chromatin condenses into single,\nunreplicated chromosomes", 1650, h + 85, (1900, 330), ""),
+    ("M-phase cell", 1240, T1, (1240, 90), ""),
     ("G\u2081 cell", 230, B1(h), (230, 500), ""),
-    ("G\u2081 cell", 1230, B1(h), (1230, 500), "")]),
+    ("G\u2081 cell", 1230, B1(h), (1230, 500), ""),
+    ("Fused cell", 1780, T1, (1780, 110), "")]),
  "C20_Oncogenes_and_Tumor_Suppressors.png": dict(top=0, bottom=150, labels=lambda h: [
     ("Uncontrolled cell division", 900, 150, (1050, 300), ""),
     ("Oncogene (e.g., mutant Ras):\nstuck accelerator", 330, h + 75, (330, 450), ""),
