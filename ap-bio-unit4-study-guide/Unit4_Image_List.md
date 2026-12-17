@@ -74,7 +74,7 @@
 
 ### A15: Signal amplification (epinephrine to glucose)
 - **Prompt:** Pyramid-style illustration inside a liver cell: one hormone molecule at top binds one receptor; below it a few G proteins, more adenylyl cyclase, then many cAMP molecules, more kinases, and a huge spray of glucose molecules at the bottom being released from glycogen. Each tier visibly wider than the last.
-- **Labels to add:** 1 molecule epinephrine · Receptor · G protein · Adenylyl cyclase · 10² cAMP · Protein kinase A (10²) · Phosphorylase kinase (10³) · Glycogen phosphorylase (10⁴) · 10⁸ glucose-1-phosphate · Glycogen
+- **Labels to add:** 1 molecule epinephrine · Receptor · G protein · Adenylyl cyclase · 10⁴ cAMP · Protein kinase A (10⁴) · Phosphorylase kinase (10⁵) · Glycogen phosphorylase (10⁶) · 10⁸ glucose-1-phosphate · Glycogen
 
 ### A16: Cytoplasmic vs nuclear responses
 - **Prompt:** Side-by-side. Left: response in the cytoplasm, i.e. an activated enzyme (glycogen phosphorylase) breaking glycogen into glucose. Right: response in the nucleus: growth factor binds a receptor, phosphorylation cascade, active transcription factor enters the nucleus and binds DNA, gene transcribed into mRNA.
