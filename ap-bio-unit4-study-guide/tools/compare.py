@@ -36,7 +36,7 @@ C = [
  [("Structure", "One polypeptide crossing the membrane 7 times", "Single-pass monomers that pair into a dimer"),
   ("Activation", "Activates a G protein (GDP replaced by GTP)", "Dimerization and autophosphorylation of tyrosines"),
   ("Enzyme activity", "None itself; works through G protein and effector enzyme", "Is itself a kinase"),
-  ("Number of pathways", "Usually one per activation", "Many relay proteins at once"),
+  ("Relay proteins activated", "Usually one effector pathway (e.g., adenylyl cyclase)", "Many different relay proteins at once"),
   ("Typical ligands", "Epinephrine, glucagon, odorants, light", "Growth factors, insulin")],
  "If a question describes <b>dimerization or tyrosine phosphorylation</b>, it is an RTK; <b>GTP/GDP</b> points to a GPCR."),
 ("4.2", "Ligand-gated ion channel", "Intracellular receptor",

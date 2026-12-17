@@ -35,7 +35,7 @@ MAPS = [
    ("Endocrine (long distance)", ["Hormones travel in the blood", "Reach all cells; only target cells respond", "Insulin, hGH, thyroid hormones, testosterone, estrogen", "Plants: ethylene, auxin"]),
    ("Quorum sensing", ["Bacteria release <b>autoinducers</b>", "Signal rises with population density", "Threshold switches on genes in all cells", "<i>Vibrio fischeri</i> light; biofilms"]),
    ("Specificity", ["Response needs the matching <b>receptor</b>", "Same signal, different cells, different responses"]),
-   ("Evolution", ["Similar receptors, kinases, G proteins in bacteria, yeast, animals", "Evidence of common ancestry"]),
+   ("Evolution", ["Chemical signaling is found in bacteria, yeast, plants and animals", "Yeast and human G proteins and kinases are very similar", "Evidence of common ancestry"]),
  ]),
  dict(title="Introduction to Signal Transduction", topic="Topic 4.2", img="Introduction_to_Signal_Transduction_Mind_Map.png", center="Reception &rarr;<br>Transduction &rarr;<br>Response", branches=[
    ("1. Reception", ["Ligand binds the <b>ligand-binding domain</b>", "Receptor changes shape (conformational change)", "Ligand is not changed and usually stays outside"]),
@@ -82,7 +82,7 @@ MAPS = [
    ("Prophase &amp; prometaphase", ["Chromatin condenses", "Spindle forms; nucleoli vanish", "Envelope fragments; kinetochores attach"]),
    ("Metaphase &amp; anaphase", ["Chromosomes on the <b>metaphase plate</b>", "Cohesins cut; sister chromatids separate", "Pulled to opposite poles"]),
    ("Telophase &amp; cytokinesis", ["Nuclei and nucleoli re-form", "Animal: cleavage furrow (actin)", "Plant: cell plate (Golgi vesicles)"]),
-   ("Roles of mitosis", ["Growth", "Tissue repair", "Asexual reproduction", "Two identical diploid cells"]),
+   ("Roles of mitosis", ["Growth", "Tissue repair", "Asexual reproduction", "Two genetically identical cells"]),
    ("Chromosome terms", ["Chromatin: DNA + histones", "Sister chromatids joined at centromere", "Count centromeres = chromosomes"]),
    ("G<sub>0</sub>", ["Nondividing state", "Neurons, heart muscle", "Liver cells can reenter"]),
    ("Data skills", ["Mitotic index = dividing &divide; total", "Time in stage = fraction &times; cycle length", "DNA content: 1x &rarr; 2x &rarr; 1x"]),
