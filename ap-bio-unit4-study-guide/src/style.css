@@ -203,7 +203,7 @@ table.mito td:first-child { width: 0.95in; font: 800 9.6pt Inter; color: var(--t
 
 /* ---------- Cover (page 1, full bleed) ---------- */
 @page cover { margin: 0; @top-left { content: none; } @top-right { content: none; } @bottom-center { content: none; } }
-.cover { page: cover; width: 8.5in; height: 11in; break-after: page; position: relative; overflow: hidden; background: #fff; display: flex; flex-direction: column; }
+.cover { page: cover; width: 8.5in; height: 11in; break-after: page; position: relative; overflow: hidden; background: #fff7d6; display: flex; flex-direction: column; }
 .cv-hero { position: relative; height: 6.35in; background: radial-gradient(ellipse at 50% 85%, #0f3d47 0%, #071b22 55%, #040d11 100%); color: #fff; overflow: hidden; }
 .cv-hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 0.09in; background: linear-gradient(90deg, #0b5c6b, #13808f 45%, #d9661a); }
 .cv-text { position: relative; z-index: 2; padding: 0.62in 0.7in 0; }
@@ -219,12 +219,57 @@ table.mito td:first-child { width: 0.95in; font: 800 9.6pt Inter; color: var(--t
   -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 28%, #000 100%); mask-image: linear-gradient(to bottom, transparent 0%, #000 28%, #000 100%); }
 .cv-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.16in; padding: 0.3in 0.7in 0; }
 .cv-strip div { text-align: center; }
-.cv-strip img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8pt; border: 1.5pt solid #c9d3d6; display: block; }
+.cv-strip img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8pt; border: 1.5pt solid #e2cf8a; background: #fff; display: block; }
 .cv-strip span { display: block; font: 700 8.5pt Inter; color: #0b5c6b; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 5pt; }
 .cv-foot { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding: 0.26in 0.7in 0.45in; }
 .cv-topics { font: 500 9.6pt/1.6 Inter; color: #333; display: grid; grid-template-columns: 1fr 1fr; column-gap: 0.3in; }
 .cv-topics b { color: #d9661a; font-weight: 800; margin-right: 4pt; }
 .cv-topics .cv-aligned { font: 600 8.4pt Inter; color: #0b5c6b; align-self: center; }
-.cv-author { display: flex; justify-content: space-between; align-items: flex-end; border-top: 1pt solid #c9d3d6; padding-top: 0.1in; }
+.cv-author { display: flex; justify-content: space-between; align-items: flex-end; border-top: 1pt solid #e2cf8a; padding-top: 0.1in; }
 .cv-by { font: 800 12.5pt Inter; letter-spacing: 0.08em; color: #0b5c6b; }
 .cv-tm { font: 500 7pt/1.35 Inter; color: #888; max-width: 3.6in; text-align: right; }
+
+/* ---------- Review: mind maps ---------- */
+.mmpage { break-before: page; }
+.mm-head { display: flex; align-items: baseline; gap: 10pt; margin: 0 0 0.06in; border-bottom: 2pt solid var(--teal); padding-bottom: 3pt; }
+.mm-topic { font: 800 9pt Inter; letter-spacing: 0.18em; text-transform: uppercase; color: var(--orange); }
+.mm-title { font: 800 17pt Inter; color: var(--teal); }
+.mmap { position: relative; width: 7in; height: 8.85in; margin: 0 auto; }
+.mm-links { position: absolute; left: 0; top: 0; width: 7in; height: 8.85in; }
+.mm-c { position: absolute; left: 2.3in; top: 3.6in; width: 2.4in; height: 2.7in; border-radius: 50%; background: #fff; border: 3.5pt solid var(--teal);
+  box-shadow: 0 0 0 5pt #e3f1f3; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; overflow: hidden; }
+.mm-c img { width: 2.0in; max-height: 1.55in; object-fit: contain; }
+.mm-ct { font: 800 13pt/1.12 Inter; color: var(--teal); margin-top: 3pt; }
+.mm-b { position: absolute; width: 2.2in; background: #fff; border: 2pt solid; border-radius: 7pt; overflow: hidden; font: 500 10pt/1.36 Inter; color: #1d2428; }
+.mm-b h5 { margin: 0; padding: 5pt 8pt; color: #fff; font: 800 10.8pt/1.2 Inter; }
+.mm-b ul { margin: 4pt 0 5pt; padding-left: 15pt; }
+.mm-b li { margin-bottom: 4pt; }
+
+/* ---------- Review: similarities and differences ---------- */
+.cmp { break-inside: avoid; margin: 0.12in 0 0.22in; }
+.cmp h3 { font-size: 13pt; border-bottom: 1.2pt solid var(--rule); padding-bottom: 3pt; }
+.cmp h3::before { content: none; }
+.cmp-topic { font: 800 8.5pt Inter; color: #fff; background: var(--orange); border-radius: 3pt; padding: 1pt 5pt; margin-right: 5pt; vertical-align: 2pt; }
+.cmp-vs { color: var(--orange); font-style: italic; font-weight: 700; padding: 0 3pt; }
+.cmp .box { margin: 0.06in 0; }
+.cmp-t { margin: 0.06in 0; }
+.cmp-t td:first-child { width: 1.45in; color: var(--teal); }
+
+/* ---------- Review: Who Am I? ---------- */
+.wai-sec { break-before: auto; margin-top: 0.3in; }
+.wq { text-align: left; margin: 0 0 0.09in; padding-left: 0.32in; text-indent: -0.32in; break-inside: avoid; }
+.wq .n { font-family: Inter, sans-serif; color: var(--teal); display: inline-block; width: 0.32in; text-indent: 0; }
+.wq .blank { display: block; margin: 5pt 0 0 0; width: 3.2in; border-bottom: 0.8pt solid #9ab; height: 12pt; }
+.wa { text-align: left; margin: 0 0 3pt; font-size: 9.6pt; }
+.wa b { font-family: Inter, sans-serif; color: var(--teal); }
+
+/* ---------- Review: stage-identification task sheets ---------- */
+.ts-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.14in 0.16in; margin: 0.1in 0 0.12in; }
+.ts-grid.ts-wide { grid-template-columns: repeat(2, 1fr); }
+.ts-t { border: 1.2pt solid #c9d3d6; border-radius: 6pt; padding: 6pt 7pt 7pt; position: relative; break-inside: avoid; }
+.ts-t img { width: 100%; aspect-ratio: 1; object-fit: contain; display: block; border-radius: 4pt; background: #fff; }
+.ts-wide .ts-t img { aspect-ratio: 360 / 226; }
+.ts-n { position: absolute; top: 4pt; left: 4pt; width: 20pt; height: 20pt; border-radius: 50%; background: var(--orange); color: #fff; font: 800 10.5pt/20pt Inter; text-align: center; z-index: 2; }
+.ts-l { font: 600 8.8pt Inter; color: var(--teal); margin-top: 6pt; display: flex; gap: 4pt; }
+.ts-l span { flex: 1; border-bottom: 0.8pt solid #9ab; }
+.ts-q li { margin-bottom: 4pt; }

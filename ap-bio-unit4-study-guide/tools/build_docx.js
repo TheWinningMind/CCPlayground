@@ -43,6 +43,7 @@ const EXTRACT = () => {
       if (has(n, "v") || has(n, "vocab-term")) g.c = "0B5C6B";
       if (has(n, "key")) { out.push({ t: " " + T(n).trim() + " ", b: true, c: "FFFFFF", sh: "D9661A" }); out.push({ t: " " }); continue; }
       if (has(n, "credit")) { out.push({ br: true }); g.small = true; g.c = "777777"; }
+      if (has(n, "blank")) { out.push({ t: "  ______________________________" }); continue; }
       out.push(...inl(n, g));
     }
     return out;
@@ -125,6 +126,7 @@ const EXTRACT = () => {
     }
     if (tag === "ul" || tag === "ol") {
       if (c("parts")) return parts(n);
+      if (c("ts-q")) return [...n.children].flatMap((li, i) => [{ k: "p", style: "part", runs: [{ t: (i + 1) + ".  ", b: true, c: "0B5C6B" }, ...trim(inl(li))] }, { k: "lines", n: 2 }]);
       if (c("rubric")) return [...n.children].map((li) => ({ k: "p", runs: trim(inl(li)), indent: true }));
       return [list(n)];
     }
@@ -138,6 +140,8 @@ const EXTRACT = () => {
       const lead = [...n.childNodes].filter((x) => x.nodeType === 3).map((x) => x.textContent).join(" ").trim();
       return [{ k: "box", kind: "joke", label: "☺ BIO-LAUGH", blocks: [{ k: "p", runs: [{ t: lead }] }, { k: "p", runs: [{ t: T(i).trim(), b: true }] }] }];
     }
+    if (c("mmap") || c("ts-grid")) return [mark(n)];
+    if (c("mm-head")) return [{ k: "p", style: "h2", runs: [{ t: [...n.children].map((x) => T(x).trim()).join("  \u00b7  ") }] }];
     if (c("tnum")) return [{ k: "p", style: "tnum", runs: [{ t: T(n).trim() }] }];
     if (c("eyebrow")) return [{ k: "p", style: "eyebrow", runs: [{ t: T(n).trim().toUpperCase() }] }];
     if (c("ced")) return [{ k: "p", style: "ced", runs: [{ t: [...n.children].map((s) => T(s).trim()).join("   •   ") }] }];
@@ -246,6 +250,8 @@ function image(b, maxW) {
   let w = b.w, h = b.h;
   const maxPx = (maxW / 1440) * 96 - 4;
   if (w > maxPx) { h = h * maxPx / w; w = maxPx; }
+  const maxH = 860; // about 9 in: keeps tall figures on one page
+  if (h > maxH) { w = w * maxH / h; h = maxH; }
   const ext = path.extname(file).slice(1).toLowerCase().replace("jpeg", "jpg");
   return new D.Paragraph({ alignment: D.AlignmentType.CENTER, spacing: { before: 60, after: 60, line: 240, lineRule: D.LineRuleType.AUTO }, keepNext: true,
     children: [new D.ImageRun({ type: ext === "jpg" ? "jpg" : "png", data: fs.readFileSync(file), transformation: { width: Math.round(w), height: Math.round(h) } })] });
