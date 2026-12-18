@@ -11,7 +11,7 @@ Everything needed to set up the **paperback** and the **Kindle eBook** on Amazon
 | KDP step | Paperback | Kindle eBook |
 |---|---|---|
 | Manuscript | `AP-Biology-Unit-4-KDP-Paperback-Interior.pdf` (170 pages, 8.5 × 11 in, full colour, fonts embedded, no bleed; page 1 is a title page) | `AP-Biology-Unit-4-Study-Guide-Kindle.epub` (EPUB 3, 33 chapters, 7.0 MB; EPUBCheck: 0 errors, 0 warnings) |
-| Cover | `AP-Biology-Unit-4-Cover-Wrap-Premium-Color.pdf` **or** `...-Standard-Color.pdf` (must match the paper you choose, see section 7) | `AP-Biology-Unit-4-Study-Guide-Kindle-Cover.jpg` (1979 × 2560 px RGB JPEG) |
+| Cover | `AP-Biology-Unit-4-Cover-Wrap-Standard-Color.pdf` (spine 0.383 in, for Standard Color paper) | `AP-Biology-Unit-4-Study-Guide-Kindle-Cover.jpg` (1979 × 2560 px RGB JPEG) |
 
 Do **not** upload `AP-Biology-Unit-4-Study-Guide.pdf` to KDP: its page 1 is the edge-to-edge cover, which KDP's checker flags in a no-bleed interior. That file is for sharing and printing yourself.
 
@@ -131,20 +131,17 @@ Leave blank (KDP uses the day it goes live), unless you are re-publishing a prev
 
 | Setting | Choose |
 |---|---|
-| Ink and paper type | **Premium Color, white paper** *or* **Standard Color, white paper** |
+| Ink and paper type | **Standard Color, white paper** |
 | Trim size | **8.5 × 11 in (21.59 × 27.94 cm)** |
 | Bleed settings | **No Bleed** |
 | Paperback cover finish | **Matte** (or Glossy) |
 | Reading direction | Left to right |
 
-**Which colour paper?**
-- **Premium Color:** brighter, more saturated printing, better for the micrographs and colour diagrams; higher printing cost. Upload `...Cover-Wrap-Premium-Color.pdf` (spine 0.399 in).
-- **Standard Color:** cheaper printing (your Mind Maps book used this). Upload `...Cover-Wrap-Standard-Color.pdf` (spine 0.383 in).
-The cover must match the paper, because the spine width depends on the paper thickness.
+**Chosen: Standard Color.** Upload `AP-Biology-Unit-4-Cover-Wrap-Standard-Color.pdf` (spine 0.383 in). The Premium Color cover is kept in `output/` only in case you switch paper later; the two are not interchangeable.
 
 ## 19. PAPERBACK: Manuscript and cover
 - Manuscript: upload `AP-Biology-Unit-4-KDP-Paperback-Interior.pdf`.
-- Cover: choose **"Upload a cover you already have (print-ready PDF only)"** and upload the matching cover PDF.
+- Cover: choose **"Upload a cover you already have (print-ready PDF only)"** and upload `AP-Biology-Unit-4-Cover-Wrap-Standard-Color.pdf`.
 - **Barcode:** the white box at the lower right of the back cover is where KDP prints the barcode. Leave "Apply barcode" on (default).
 - Run **Launch Previewer** and page through every page. It should report no errors.
 
@@ -154,7 +151,7 @@ Margins have been checked: nothing on any of the 170 pages comes within 0.25 in 
 - **Territories:** All territories (worldwide rights).
 - **Royalty:** 60% of list price minus printing cost (Amazon marketplaces) (check).
 - **Printing cost:** shown by KDP after you upload the interior. Use the cost KDP shows, not an estimate.
-- **Suggested list price:** **US $29.99–$34.99**. Comparable full-colour AP Biology review books sell in this range, and full-colour printing of 170 pages at 8.5 × 11 is costly. Check that your royalty per copy (list price × 0.60 − printing cost) is worth it at the price you choose.
+- **Suggested list price:** **US $29.99–$34.99**. Standard Color costs less to print than Premium, so a price toward the lower end still leaves a good royalty. Check that your royalty per copy (list price × 0.60 − printing cost) is worth it at the price you choose.
 - **Expanded Distribution:** optional (bookstores and libraries). It pays a lower royalty and needs a higher minimum price.
 
 ---
