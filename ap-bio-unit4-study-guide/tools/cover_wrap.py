@@ -66,19 +66,20 @@ body {{ width: {W:.4f}in; height: {H:.4f}in; position: relative; overflow: hidde
   background: radial-gradient(ellipse at 80% 10%, #2e1b4d 0%, #1c1233 55%, #140c26 100%); color: #fff; }}
 .bin {{ position: absolute; left: {B + 0.55:.3f}in; top: {B + 0.5:.3f}in; width: 7.4in; }}
 .k {{ font: 800 12pt Inter; letter-spacing: 0.16em; color: #ff8a5c; }}
-.hl {{ font: 900 25pt/1.12 Inter; margin: 4pt 0 9pt; }}
+.hl {{ font: 900 24pt/1.12 Inter; margin: 4pt 0 9pt; }}
 .blurb {{ font: 500 12.2pt/1.45 Inter; color: #eee6ff; margin: 0 0 8pt; }}
 .ul {{ margin: 0 0 0 0; padding: 0; list-style: none; columns: 2; column-gap: 0.3in; }}
 .ul li {{ font: 600 11pt/1.35 Inter; color: #fff; margin: 0 0 5pt; padding-left: 14pt; position: relative; break-inside: avoid; }}
 .ul li::before {{ content: ""; position: absolute; left: 0; top: 5pt; width: 7pt; height: 7pt; background: #ff8a5c; border-radius: 1pt; }}
-.series {{ margin-top: 0.4in; border-top: 2pt solid #ff8a5c; padding-top: 0.14in; }}
+.series {{ margin-top: 0.22in; border-top: 2pt solid #ff8a5c; padding-top: 0.14in; }}
 .series .k {{ display: flex; justify-content: space-between; }}
-.row {{ display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.16in; margin-top: 0.12in; }}
+.row {{ display: flex; flex-wrap: wrap; justify-content: center; gap: 0.16in 0.32in; margin-top: 0.16in; }}
+.bk {{ width: 1.88in; }}
 .bk img, .ph {{ width: 100%; aspect-ratio: 8.5 / 11; object-fit: cover; display: block; border-radius: 3pt; box-shadow: 0 6pt 14pt #0008; }}
 .ph {{ border: 2pt dashed #ff8a5c; display: flex; flex-direction: column; justify-content: center; text-align: center; font: 800 10pt/1.4 Inter; color: #ff8a5c; background: #2c1f4a; }}
 .ph small {{ font: 500 7pt Inter; color: #c9b8ec; }}
-.bt {{ font: 800 9.6pt/1.22 Inter; margin-top: 7pt; }}
-.bs {{ font: 500 9pt/1.3 Inter; color: #c9b8ec; margin-top: 2pt; }}
+.bt {{ font: 800 10.5pt/1.22 Inter; margin-top: 7pt; }}
+.bs {{ font: 500 9.5pt/1.3 Inter; color: #c9b8ec; margin-top: 2pt; }}
 .author {{ position: absolute; left: {B + 0.55:.3f}in; bottom: {B + 0.45:.3f}in; width: 4.95in; }}
 .author .k {{ margin-bottom: 5pt; }}
 .author p {{ font: 500 10pt/1.42 Inter; color: #eee6ff; margin: 0 0 5pt; }}
@@ -93,14 +94,8 @@ def back_html():
     return f'''<div class="back"><div class="bin">
   <div class="k">AP&reg; BIOLOGY &middot; UNIT 4</div>
   <div class="hl">Master how cells talk, decide and divide.</div>
-  <p class="blurb">Unit 4 links two of the most tested ideas in AP Biology: how cells send and receive signals, and how they control when to divide. This guide explains every topic clearly, shows each process in labeled diagrams and real micrographs, and gives you exam-style practice with full explanations.</p>
-  <ul class="ul">
-    <li>All 7 topics: signaling, transduction, feedback, mitosis, cell-cycle control</li>
-    <li>75 AP-style MCQs and 15 FRQs with scoring guides</li>
-    <li>8 mind maps and 18 similarities &amp; differences</li>
-    <li>175 Who Am I? clues and stage-identification task sheets</li>
-  </ul>
-  <div class="series"><div class="k"><span>COMPLETE YOUR AP BIOLOGY SERIES</span><span>by {html.escape(AUTHOR)}</span></div>
+  <p class="blurb">Clear lessons, labeled diagrams, real micrographs and exam-style practice for all seven Unit 4 topics, with every answer explained.</p>
+  <div class="series"><div class="k"><span>COMPLETE YOUR AP BIOLOGY SERIES</span></div>
     <div class="row">
       {book(f"{u}/unit1.jpg", "Unit 1: Chemistry of Life", "Study Guide")}
       {book(f"{u}/unit2.jpg", "Unit 2: Cell Structure and Function", "Study Guide")}
@@ -109,7 +104,7 @@ def back_html():
       {book(mm, "Mind Maps Made Easy", "Units 1&ndash;3")}
     </div></div>
 </div>
-<div class="author"><div class="k">ABOUT THE AUTHOR</div><div class="name">{html.escape(AUTHOR)}</div>{bio()}</div>
+<div class="author"><div class="k">ABOUT THE AUTHOR</div>{bio()}</div>
 <div class="barcode"></div></div>'''
 
 def build():
