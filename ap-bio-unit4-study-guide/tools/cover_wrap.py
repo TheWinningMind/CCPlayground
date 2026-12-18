@@ -71,17 +71,17 @@ body {{ width: {W:.4f}in; height: {H:.4f}in; position: relative; overflow: hidde
 .ul {{ margin: 0 0 0 0; padding: 0; list-style: none; columns: 2; column-gap: 0.3in; }}
 .ul li {{ font: 600 11pt/1.35 Inter; color: #fff; margin: 0 0 5pt; padding-left: 14pt; position: relative; break-inside: avoid; }}
 .ul li::before {{ content: ""; position: absolute; left: 0; top: 5pt; width: 7pt; height: 7pt; background: #ff8a5c; border-radius: 1pt; }}
-.series {{ margin-top: 0.55in; border-top: 2pt solid #ff8a5c; padding-top: 0.14in; }}
+.series {{ margin-top: 0.4in; border-top: 2pt solid #ff8a5c; padding-top: 0.14in; }}
 .series .k {{ display: flex; justify-content: space-between; }}
-.row {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.2in; margin-top: 0.12in; }}
+.row {{ display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.16in; margin-top: 0.12in; }}
 .bk img, .ph {{ width: 100%; aspect-ratio: 8.5 / 11; object-fit: cover; display: block; border-radius: 3pt; box-shadow: 0 6pt 14pt #0008; }}
 .ph {{ border: 2pt dashed #ff8a5c; display: flex; flex-direction: column; justify-content: center; text-align: center; font: 800 10pt/1.4 Inter; color: #ff8a5c; background: #2c1f4a; }}
 .ph small {{ font: 500 7pt Inter; color: #c9b8ec; }}
-.bt {{ font: 800 10.5pt/1.25 Inter; margin-top: 7pt; }}
+.bt {{ font: 800 9.6pt/1.22 Inter; margin-top: 7pt; }}
 .bs {{ font: 500 9pt/1.3 Inter; color: #c9b8ec; margin-top: 2pt; }}
-.author {{ position: absolute; left: {B + 0.55:.3f}in; bottom: {B + 0.45:.3f}in; width: 4.75in; }}
+.author {{ position: absolute; left: {B + 0.55:.3f}in; bottom: {B + 0.45:.3f}in; width: 4.95in; }}
 .author .k {{ margin-bottom: 5pt; }}
-.author p {{ font: 500 10.5pt/1.45 Inter; color: #eee6ff; margin: 0 0 5pt; }}
+.author p {{ font: 500 10pt/1.42 Inter; color: #eee6ff; margin: 0 0 5pt; }}
 .author .name {{ font: 900 15pt Inter; letter-spacing: 0.05em; margin-bottom: 4pt; }}
 .phtext {{ border: 1.5pt dashed #ff8a5c; padding: 6pt 8pt; color: #ffb08f !important; }}
 .barcode {{ position: absolute; right: {0.4:.3f}in; bottom: {B + 0.4:.3f}in; width: 2.1in; height: 1.3in; background: #fff; border-radius: 3pt; }}
@@ -103,9 +103,10 @@ def back_html():
   <div class="series"><div class="k"><span>COMPLETE YOUR AP BIOLOGY SERIES</span><span>by {html.escape(AUTHOR)}</span></div>
     <div class="row">
       {book(f"{u}/unit1.jpg", "Unit 1: Chemistry of Life", "Study Guide")}
-      {book(f"{u}/unit2.jpg", "Unit 2: Cell Structure and Function", "Study Guide &amp; Practice Book")}
+      {book(f"{u}/unit2.jpg", "Unit 2: Cell Structure and Function", "Study Guide")}
+      {book(f"{u}/unit2wb.jpg", "Unit 2: Cell Structure and Function", "Practice Workbook")}
       {book(f"{u}/unit3.jpg", "Unit 3: Cellular Energetics", "Study Guide")}
-      {book(mm, "Mind Maps Made Easy", "AP Biology visual review")}
+      {book(mm, "Mind Maps Made Easy", "Units 1&ndash;3")}
     </div></div>
 </div>
 <div class="author"><div class="k">ABOUT THE AUTHOR</div><div class="name">{html.escape(AUTHOR)}</div>{bio()}</div>
