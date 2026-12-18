@@ -224,7 +224,7 @@ def section_title(sec):
     return ""
 
 def make_cover():
-    pdf = pypdfium2.PdfDocument(OUT / "AP-Biology-Unit-4-Cover-Wrap.pdf")
+    pdf = pypdfium2.PdfDocument(OUT / "AP-Biology-Unit-4-Cover-Wrap-Premium-Color.pdf")
     page = pdf[0]; w_in = page.get_width() / 72
     spine = w_in - 2 * B - 2 * TW
     img = page.render(scale=2560 / (TH * 72)).to_pil().convert("RGB")

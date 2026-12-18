@@ -86,6 +86,23 @@ def main():
     render(BUILD / "final.html", out)
     with pdfplumber.open(out) as p: n = len(p.pages)
     print("TOC:", json.dumps(toc)); print("Pages:", n, "->", out)
+    # KDP paperback interior: page 1 becomes a title page inside the margins (the full-bleed cover
+    # would be flagged in a no-bleed interior). Same page count, so the contents numbers stay correct.
+    final = (BUILD / "final.html").read_text()
+    i = final.index('<section class="cover'); j = final.index("</section>", i) + len("</section>")
+    title = ('<section class="title-page"><div class="band"><div class="kicker">AP&reg; Biology &middot; Comprehensive Study Guide</div>'
+             '<div class="big">Unit 4</div><div class="sub">Cell Communication<br>and Cell Cycle</div></div>'
+             '<div class="feat"><div>Topics 4.1&ndash;4.7, aligned to the AP Biology CED</div><div>Labeled diagrams &amp; real micrographs</div>'
+             '<div>8 mind maps &amp; 18 comparisons</div><div>175 Who Am I? vocabulary clues</div><div>75 AP-style MCQs &amp; 15 FRQs</div>'
+             '<div>Full answer explanations &amp; scoring guides</div></div>'
+             f'<div><div class="author">{html.escape(AUTHOR)}</div><div class="sans small" style="color:#666">2026&ndash;2027 Edition. '
+             'AP&reg; is a registered trademark of the College Board, which is not affiliated with this book.</div></div></section>')
+    (BUILD / "kdp.html").write_text(final[:i] + title + final[j:])
+    kdp = OUT / "AP-Biology-Unit-4-KDP-Paperback-Interior.pdf"
+    render(BUILD / "kdp.html", kdp)
+    with pdfplumber.open(kdp) as p: k = len(p.pages)
+    assert k == n, f"KDP interior has {k} pages, expected {n}"
+    print("KDP interior:", k, "pages ->", kdp)
 
 if __name__ == "__main__":
     main()

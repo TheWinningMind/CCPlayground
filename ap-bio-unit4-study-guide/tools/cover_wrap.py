@@ -20,7 +20,8 @@ front = importlib.util.module_from_spec(spec); spec.loader.exec_module(front)
 with pdfplumber.open(ROOT / "output" / "AP-Biology-Unit-4-Study-Guide.pdf") as p:
     PAGES = len(p.pages)
 B, TW, TH = 0.125, 8.5, 11.0
-SPINE = round(PAGES * 0.002347, 4)
+PAPER = os.environ.get("PAPER", "premium")          # KDP colour paper: premium or standard
+SPINE = round(PAGES * (0.002347 if PAPER == "premium" else 0.002252), 4)
 W, H = 2 * B + 2 * TW + SPINE, 2 * B + TH
 
 # Mind Maps Made Easy cover: put the file at img/series/mindmaps.jpg; until then a marked placeholder is shown.
@@ -113,7 +114,7 @@ def build():
            f'{back_html()}<div class="spine"><div><b>AP BIOLOGY</b> &nbsp;UNIT 4 &middot; CELL COMMUNICATION &amp; CELL CYCLE &nbsp; <b>{html.escape(AUTHOR)}</b></div></div>'
            f'{front_html()}</body></html>')
     out = ROOT / ".build" / "wrap.html"; out.write_text(doc)
-    pdf = ROOT / "output" / "AP-Biology-Unit-4-Cover-Wrap.pdf"
+    pdf = ROOT / "output" / f"AP-Biology-Unit-4-Cover-Wrap-{PAPER.capitalize()}-Color.pdf"
     js = ROOT / ".build" / "wrap.js"
     js.write_text("""const { chromium } = require('playwright');
 (async () => { const [src, out, png, w, h] = process.argv.slice(2);
@@ -121,7 +122,7 @@ def build():
  await p.goto('file://' + src, { waitUntil: 'load' }); await p.evaluate(() => document.fonts.ready);
  await p.pdf({ path: out, preferCSSPageSize: true, printBackground: true });
  await p.screenshot({ path: png }); await b.close(); })();""")
-    subprocess.run(["node", str(js), str(out), str(pdf), str(ROOT / "output" / "Cover_Wrap_Preview.png"), f"{W}", f"{H}"], check=True)
+    subprocess.run(["node", str(js), str(out), str(pdf), str(ROOT / "output" / ("Cover_Wrap_Preview.png" if PAPER == "premium" else ".cover_std_preview.png")), f"{W}", f"{H}"], check=True)
     print(f"pages {PAGES}, spine {SPINE} in, sheet {W:.3f} x {H:.3f} in -> {pdf}")
 
 if __name__ == "__main__":

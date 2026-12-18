@@ -43,8 +43,8 @@ sub, sup { font-size: 70%; line-height: 0; }
 
 /* ---------- Contents ---------- */
 .toc ol { list-style: none; padding: 0; margin: 0; }
-.toc li { display: flex; align-items: baseline; font-family: Inter, sans-serif; font-size: 10.8pt; margin: 0 0 5pt; }
-.toc li.part { font-weight: 800; margin-top: 11pt; color: var(--teal); text-transform: uppercase; letter-spacing: 0.04em; }
+.toc li { display: flex; align-items: baseline; font-family: Inter, sans-serif; font-size: 10.4pt; margin: 0 0 3.2pt; }
+.toc li.part { font-weight: 800; margin-top: 8pt; color: var(--teal); text-transform: uppercase; letter-spacing: 0.04em; }
 .toc li.sub { padding-left: 0.3in; font-size: 10.4pt; }
 .toc .dots { flex: 1; border-bottom: 1pt dotted #999; margin: 0 6pt; transform: translateY(-3pt); }
 .toc .pg { font-weight: 700; min-width: 0.3in; text-align: right; }
@@ -59,7 +59,7 @@ sub, sup { font-size: 70%; line-height: 0; }
 .topic .tnum { font: 900 46pt/1 Inter; color: #d4e6ea; letter-spacing: -0.03em; }
 .topic .eyebrow { font: 800 9pt Inter; letter-spacing: 0.22em; text-transform: uppercase; color: var(--orange); margin-top: 2pt; }
 .topic h1 { margin-top: 2pt; max-width: 4.4in; }
-.joke { position: absolute; top: 0; right: 0; width: 2.35in; background: var(--yellow2); border: 1pt solid #e8d77a; padding: 7pt 9pt; font: 500 9pt/1.35 Inter; color: #4a3d00; transform: rotate(1.6deg); box-shadow: 2pt 2pt 0 #e9dfa6; border-radius: 2pt; }
+.joke { float: right; margin: 0 0 0.08in 0.2in; width: 2.35in; background: var(--yellow2); border: 1pt solid #e8d77a; padding: 7pt 9pt; font: 500 9pt/1.35 Inter; color: #4a3d00; box-shadow: 2pt 2pt 0 #e9dfa6; border-radius: 2pt; }
 .joke::before { content: "\263A  BIO-LAUGH"; display: block; font: 800 7.5pt Inter; letter-spacing: 0.18em; color: #9a7d00; margin-bottom: 3pt; }
 .joke i { display: block; margin-top: 3pt; font-style: normal; font-weight: 700; }
 .ced { display: flex; flex-wrap: wrap; gap: 4pt; margin: 6pt 0 2pt; }
@@ -125,7 +125,7 @@ svg text { font-family: Inter, sans-serif; }
 .slot-ph .note { font: 600 8pt Inter; color: #7a9196; margin-top: 6pt; }
 
 /* ---------- Flowcharts (HTML) ---------- */
-.flow { display: flex; flex-direction: column; align-items: stretch; gap: 0; margin: 0.1in 0 0.14in; break-inside: avoid; }
+.flow { display: flow-root; margin: 0 0 0.14in; padding-top: 0.1in; break-inside: avoid; }
 .flow .st { border: 1.4pt solid var(--teal); border-radius: 6pt; padding: 5pt 9pt; background: #fff; font: 500 9.8pt/1.35 Inter; text-align: left; }
 .flow .st b.h { display: block; font: 800 9.6pt Inter; color: #fff; background: var(--teal); margin: -5pt -9pt 4pt; padding: 3pt 9pt; border-radius: 4pt 4pt 0 0; }
 .flow .st.o { border-color: var(--orange); } .flow .st.o b.h { background: var(--orange); }
