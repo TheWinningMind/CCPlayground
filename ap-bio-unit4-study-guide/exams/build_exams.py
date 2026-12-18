@@ -32,6 +32,7 @@ EXTRA_CSS = r"""
 .lns { margin: 2pt 0 10pt; }
 .lns div { height: 0.3in; border-bottom: 0.8pt solid #b7c4c8; }
 ol.rubric { list-style: none; padding-left: 0; }
+.exam-s2 .frq + .frq { break-before: page; }
 .stim p { margin: 0 0 4pt; }
 .formula td, .formula th { font-size: 10pt; }
 .chi td, .chi th { text-align: center; padding: 2pt 7pt; font-size: 10pt; }

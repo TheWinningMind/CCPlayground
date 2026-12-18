@@ -8,9 +8,11 @@ const { chromium } = require(process.env.PW_PATH || "playwright");
 const D = require("docx");
 
 const ROOT = path.resolve(__dirname, "..");
-const HTML = path.join(ROOT, ".build", "final.html");
-const SHOTS = path.join(ROOT, ".build", "shots");
-const OUT = path.join(ROOT, "output", "AP-Biology-Unit-4-Study-Guide.docx");
+const HTML = process.env.DOCX_HTML || path.join(ROOT, ".build", "final.html");
+const SHOTS = process.env.DOCX_SHOTS || path.join(ROOT, ".build", "shots");
+const OUT = process.env.DOCX_OUT || path.join(ROOT, "output", "AP-Biology-Unit-4-Study-Guide.docx");
+const HEADER = process.env.DOCX_HEADER || "AP® Biology • Unit 4: Cell Communication and Cell Cycle";
+const TITLE = process.env.DOCX_TITLE || "AP Biology Unit 4 Study Guide";
 fs.mkdirSync(SHOTS, { recursive: true });
 
 // ------------------------------------------------------------------ extract
@@ -209,7 +211,8 @@ const EXTRACT = () => {
     if (c("keybar")) return [{ k: "p", style: "keybar", runs: [{ t: [...n.children].map((s) => T(s).trim()).join("    "), b: true }] }];
     if (c("a")) return [P(n, { style: "ans" })];
     if (c("lines")) return [{ k: "lines", n: c("s") ? 2 : 4 }];
-    if (c("grid-paper")) return [mark(n)];
+    if (c("grid-paper") || c("bubble-sheet")) return [mark(n)];
+    if (c("lns")) return [{ k: "lines", n: n.children.length > 3 ? 4 : 2 }];
     return walk(n, ctx);
   }
   function parts(ol) {
@@ -219,6 +222,7 @@ const EXTRACT = () => {
       for (const k of li.children) {
         if (has(k, "lines")) out.push({ k: "lines", n: has(k, "s") ? 2 : 4 });
         if (has(k, "grid-paper")) out.push(mark(k));
+        if (has(k, "lns")) out.push({ k: "lines", n: k.children.length > 3 ? 4 : 2 });
       }
     });
     return out;
@@ -469,7 +473,7 @@ function titlePage() {
 
   const H = (size, before, after) => ({ run: { font: HFONT, size, bold: true, color: "0B5C6B" }, paragraph: { spacing: { before, after }, keepNext: true, keepLines: true } });
   const doc = new D.Document({
-    creator: process.env.GUIDE_AUTHOR || "DAVID SREERAMA", title: "AP Biology Unit 4 Study Guide",
+    creator: process.env.GUIDE_AUTHOR || "DAVID SREERAMA", title: TITLE,
     features: { updateFields: true },
     styles: {
       default: { document: { run: { font: FONT, size: 22 }, paragraph: { spacing: { line: 264, lineRule: D.LineRuleType.AUTO } } } },
@@ -491,7 +495,7 @@ function titlePage() {
         type: "png", data: fs.readFileSync(path.join(SHOTS, `s${coverBlock.shot}.png`)), transformation: { width: 816, height: 1054 } })] })],
     }] : []), {
       properties: { page: { size: { width: 12240, height: 15840 }, margin: { top: 1080, bottom: 1080, left: 1080, right: 1080 } } },
-      headers: { default: new D.Header({ children: [new D.Paragraph({ children: [new D.TextRun({ text: "AP® Biology • Unit 4: Cell Communication and Cell Cycle", size: 16, bold: true, color: "0B5C6B" })] })] }) },
+      headers: { default: new D.Header({ children: [new D.Paragraph({ children: [new D.TextRun({ text: HEADER, size: 16, bold: true, color: "0B5C6B" })] })] }) },
       footers: { default: new D.Footer({ children: [new D.Paragraph({ alignment: D.AlignmentType.CENTER, children: [new D.TextRun({ children: [D.PageNumber.CURRENT], bold: true, size: 18, color: "0B5C6B" })] })] }) },
       children: body,
     }],
