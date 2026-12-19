@@ -20,33 +20,42 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT, BUILD = ROOT / "output", ROOT / ".build"
-WORK = BUILD / "epub"
-SHOTS = BUILD / "epub-shots"
+BOOK = os.environ.get("BOOK", "guide")      # guide (study guide) or exams (practice-exam booklet)
+EXAMS = BOOK == "exams"
+SRC_HTML = BUILD / ("exams/final.html" if EXAMS else "final.html")
+WORK = BUILD / ("epub-exams" if EXAMS else "epub")
+SHOTS = BUILD / ("epub-exams-shots" if EXAMS else "epub-shots")
 AUTHOR = os.environ.get("GUIDE_AUTHOR", "DAVID SREERAMA")
 TITLE = "AP Biology Unit 4: Cell Communication and Cell Cycle"
-SUBTITLE = "The Comprehensive Study Guide"
+SUBTITLE = "3 Full-Length Practice Exams" if EXAMS else "The Comprehensive Study Guide"
 YEAR = "2026"
-EPUB = OUT / "AP-Biology-Unit-4-Study-Guide-Kindle.epub"
-COVER_JPG = OUT / "AP-Biology-Unit-4-Study-Guide-Kindle-Cover.jpg"
+STEM = "AP-Biology-Unit-4-Practice-Exams" if EXAMS else "AP-Biology-Unit-4-Study-Guide"
+EPUB = OUT / f"{STEM}-Kindle.epub"
+COVER_JPG = OUT / f"{STEM}-Kindle-Cover.jpg"
+WRAP_PDF = OUT / ("AP-Biology-Unit-4-Practice-Exams-Cover-Wrap-Premium-Color.pdf" if EXAMS else "AP-Biology-Unit-4-Cover-Wrap-Premium-Color.pdf")
 B, TW, TH = 0.125, 8.5, 11.0
 
 PREP_JS = r"""
 const { chromium } = require('playwright');
 const fs = require('fs');
 (async () => {
-  const [src, shots, out] = process.argv.slice(2);
+  const [src, shots, out, perSection] = process.argv.slice(2);
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 700, height: 1000 }, deviceScaleFactor: 2 });
   await p.goto('file://' + src, { waitUntil: 'load' });
   await p.evaluate(() => document.fonts.ready);
-  const n = await p.evaluate(() => {
+  const n = await p.evaluate((perSection) => {
     const T = (el) => el.textContent.replace(/\s+/g, ' ').trim();
     // 1. write CSS-generated numbering into the text
-    let fig = 0;
+    let fig = 0; const secFig = new Map();
     document.querySelectorAll('figure').forEach((f) => {
       const cap = f.querySelector('figcaption'); if (!cap) return;
-      const inQ = !!f.closest('.qsec');
-      const s = document.createElement('b'); s.textContent = 'Figure ' + (inQ ? 1 : ++fig) + '. ';
+      const q = f.closest('.qsec');
+      let num;
+      if (!q) num = ++fig;
+      else if (perSection === '1') { num = (secFig.get(q) || 0) + 1; secFig.set(q, num); }
+      else num = 1;
+      const s = document.createElement('b'); s.textContent = 'Figure ' + num + '. ';
       cap.prepend(s);
     });
     document.querySelectorAll('.quiz').forEach((qz) => {
@@ -69,7 +78,7 @@ const fs = require('fs');
     document.querySelectorAll('img').forEach((im) => { if (/\.svg$/i.test(im.getAttribute('src') || '') && !im.closest('[data-shot]') && !im.closest('.cover')) mark(im); });
     document.querySelectorAll('.stim .grid3').forEach(mark);
     return marked.length;
-  });
+  }, perSection);
   for (let i = 1; i <= n; i++) {
     const loc = p.locator(`[data-shot="${i}"]`);
     await loc.scrollIntoViewIfNeeded();
@@ -131,7 +140,8 @@ figcaption { font-family: sans-serif; font-size: 0.8em; text-align: left; margin
 .stim { border: 1px solid #b9c9cd; background-color: #f8fbfb; padding: 0.5em 0.7em; margin: 0.6em 0 1em; }
 .fh { font-family: sans-serif; font-weight: bold; background-color: #d9661a; color: #fff; padding: 0.1em 0.4em; }
 .ftype { font-family: sans-serif; font-size: 0.8em; font-weight: bold; color: #d9661a; margin-left: 0.4em; }
-.keybar span { font-family: sans-serif; font-weight: bold; margin-right: 0.6em; }
+.keybar span { font-family: sans-serif; font-weight: bold; margin-right: 0.6em; white-space: nowrap; display: inline-block; }
+.stim .sh { font-family: sans-serif; font-weight: bold; color: #0b5c6b; margin-bottom: 0.3em; }
 .key { font-family: sans-serif; font-weight: bold; background-color: #d9661a; color: #fff; padding: 0 0.3em; }
 .pt { font-family: sans-serif; font-weight: bold; color: #2e7d32; }
 .wq { margin: 0 0 0.8em; }
@@ -144,6 +154,12 @@ figcaption { font-family: sans-serif; font-size: 0.8em; text-align: left; margin
 .center { text-align: center; }
 .title-block { text-align: center; margin-top: 2em; }
 .title-block .big { font-family: sans-serif; font-size: 2em; font-weight: bold; color: #0b5c6b; margin: 0.4em 0; }
+.tag { font-family: sans-serif; font-size: 0.75em; font-weight: bold; color: #6a3d9a; background-color: #f2ebfa; padding: 0 0.3em; }
+.exam-divider { text-align: center; margin-top: 3em; }
+.exam-divider .l { font-family: sans-serif; font-size: 0.85em; font-weight: bold; letter-spacing: 0.2em; color: #d9661a; }
+.exam-divider .n { font-family: sans-serif; font-size: 3em; font-weight: bold; color: #0b5c6b; margin: 0.2em 0; }
+.exam-divider .d { font-family: sans-serif; font-size: 1.2em; font-weight: bold; }
+.exam-divider .rules { margin-top: 1.5em; }
 .title-block .author { font-family: sans-serif; font-weight: bold; letter-spacing: 0.1em; margin-top: 2em; }
 """
 
@@ -158,10 +174,22 @@ def prepare():
     shutil.rmtree(SHOTS, ignore_errors=True); SHOTS.mkdir(parents=True)
     js = BUILD / "epub-prep.js"; js.write_text(PREP_JS)
     out = BUILD / "epub-body.html"
-    subprocess.run(["node", str(js), str(BUILD / "final.html"), str(SHOTS), str(out)], check=True)
+    subprocess.run(["node", str(js), str(SRC_HTML), str(SHOTS), str(out), "1" if EXAMS else "0"], check=True)
     return out.read_text()
 
 def clean(soup):
+    if EXAMS:
+        for li in soup.select("ol.parts > li"):
+            if li.select_one(".grid-paper"):
+                li.append(" (Draw your graph on graph paper.)")
+        for el in soup.select(".bubble-sheet"):
+            sec = el.find_parent("section")
+            for p_ in sec.find_all("p"):
+                p_.decompose()
+            el.replace_with(BeautifulSoup('<p>In this Kindle edition, number a sheet of paper from 1 to 60 and write one letter (A, B, C or D) for each question. '
+                                          'Time Section I for 90 minutes, then check your answers with the key at the back of the book.</p>', "html.parser"))
+        for el in soup.select(".lns"):
+            el.decompose()
     for sel in [".toc", ".cover", ".dots", ".lines", ".grid-paper", ".c5-dot", "style", "script", ".title-page"]:
         for el in soup.select(sel):
             el.decompose()
@@ -216,6 +244,10 @@ def section_title(sec):
         lbl, ttl = sec.select_one(".lbl"), sec.select_one(".ttl")
         if lbl and ttl:
             return f"{lbl.get_text(strip=True)}: {ttl.get_text(' ', strip=True)}"
+    if "exam-divider" in (sec.get("class") or []):
+        n = sec.select_one(".n")
+        if n:
+            return f"Practice {n.get_text(strip=True)}"
     for sel in ["h1", ".qhead .t", ".ttl", ".mm-head"]:
         el = sec.select_one(sel)
         if el:
@@ -224,7 +256,7 @@ def section_title(sec):
     return ""
 
 def make_cover():
-    pdf = pypdfium2.PdfDocument(OUT / "AP-Biology-Unit-4-Cover-Wrap-Premium-Color.pdf")
+    pdf = pypdfium2.PdfDocument(WRAP_PDF)
     page = pdf[0]; w_in = page.get_width() / 72
     spine = w_in - 2 * B - 2 * TW
     img = page.render(scale=2560 / (TH * 72)).to_pil().convert("RGB")
@@ -242,8 +274,9 @@ def build():
 
     chapters = [("title.xhtml", TITLE,
         f'<section class="title-block"><p class="eyebrow">AP&#174; Biology &#183; Unit 4</p><p class="big">Cell Communication and Cell Cycle</p>'
-        f'<p>{SUBTITLE}: lessons, diagrams, practice questions, mind maps and full answer explanations</p>'
-        f'<p class="author">{html.escape(AUTHOR)}</p><p class="small">AP&#174; is a registered trademark of the College Board, which is not affiliated with this book.</p>'
+        + (f'<p class="big">{SUBTITLE}</p><p>180 AP-style multiple-choice questions, 18 free-response questions, scoring guidelines and full answer explanations</p>'
+           if EXAMS else f'<p>{SUBTITLE}: lessons, diagrams, practice questions, mind maps and full answer explanations</p>')
+        + f'<p class="author">{html.escape(AUTHOR)}</p><p class="small">AP&#174; is a registered trademark of the College Board, which is not affiliated with this book.</p>'
         f'<p class="small">Copyright &#169; {YEAR} {html.escape(AUTHOR)}. All rights reserved.</p></section>')]
     n = 0
     for sec in soup.find_all("section", recursive=False):
@@ -270,7 +303,7 @@ def build():
            f'<nav epub:type="landmarks" hidden=""><ol><li><a epub:type="cover" href="cover.xhtml">Cover</a></li>'
            f'<li><a epub:type="toc" href="nav.xhtml">Contents</a></li><li><a epub:type="bodymatter" href="{toc[0][0]}">Start</a></li></ol></nav>')
     (oebps / "nav.xhtml").write_text(xhtml("Contents", nav))
-    book_id = f"urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, 'ap-bio-unit4-study-guide/' + AUTHOR)}"
+    book_id = f"urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, ('ap-bio-unit4-practice-exams/' if EXAMS else 'ap-bio-unit4-study-guide/') + AUTHOR)}"
     (oebps / "toc.ncx").write_text(
         f'<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">'
         f'<head><meta name="dtb:uid" content="{book_id}"/></head><docTitle><text>{html.escape(TITLE)}</text></docTitle><navMap>'
@@ -295,7 +328,7 @@ def build():
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bookid" xml:lang="en">
   <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
     <dc:identifier id="bookid">{book_id}</dc:identifier>
-    <dc:title>{html.escape(TITLE)}</dc:title>
+    <dc:title>{html.escape(TITLE + (": " + SUBTITLE if EXAMS else ""))}</dc:title>
     <dc:creator>{html.escape(AUTHOR)}</dc:creator>
     <dc:language>en</dc:language>
     <dc:rights>Copyright {YEAR} {html.escape(AUTHOR)}. All rights reserved.</dc:rights>

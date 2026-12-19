@@ -1,6 +1,6 @@
-# KDP Publishing Details: AP Biology Unit 4 Practice Exams (paperback)
+# KDP Publishing Details: AP Biology Unit 4 Practice Exams (paperback and Kindle eBook)
 
-Everything needed to set up the practice-exam booklet as a **paperback** on Amazon KDP, in the order KDP asks for it. Copy the text in the grey boxes into the matching fields.
+Everything needed to set up the practice-exam booklet as a **paperback** and a **Kindle eBook** on Amazon KDP, in the order KDP asks for it. Copy the text in the grey boxes into the matching fields.
 
 > Figures marked **(check)** come from KDP's published rules as I know them. KDP changes prices and limits from time to time, so confirm them on KDP before you publish.
 
@@ -13,10 +13,12 @@ Everything needed to set up the practice-exam booklet as a **paperback** on Amaz
 | Manuscript | `AP-Biology-Unit-4-Practice-Exams-KDP-Paperback-Interior.pdf` (102 pages, 8.5 × 11 in, full colour, fonts embedded, no bleed; page 1 is a title page) |
 | Cover (Standard Color paper) | `AP-Biology-Unit-4-Practice-Exams-Cover-Wrap-Standard-Color.pdf` (spine 0.230 in) |
 | Cover (only if you choose Premium Color) | `AP-Biology-Unit-4-Practice-Exams-Cover-Wrap-Premium-Color.pdf` (spine 0.239 in) |
+| Kindle eBook manuscript | `AP-Biology-Unit-4-Practice-Exams-Kindle.epub` (EPUB 3, 19 chapters, 1.1 MB; EPUBCheck: 0 errors, 0 warnings) |
+| Kindle eBook cover | `AP-Biology-Unit-4-Practice-Exams-Kindle-Cover.jpg` (1978 × 2560 px RGB JPEG) |
 
 Do **not** upload `AP-Biology-Unit-4-Practice-Exams.pdf` to KDP. Its page 1 is the edge-to-edge cover, which KDP flags in a no-bleed interior. That file and the `.docx` are for sharing and for printing yourself.
 
-If you ever change the exams, rebuild in this order so the page count and spine stay in step: `python3 exams/build_exams.py`, then `BOOK=exams PAPER=standard python3 tools/cover_wrap.py`.
+If you ever change the exams, rebuild in this order so the page count and spine stay in step: `python3 exams/build_exams.py`, then `BOOK=exams PAPER=standard python3 tools/cover_wrap.py` and `BOOK=exams PAPER=premium python3 tools/cover_wrap.py`, then `BOOK=exams python3 tools/build_epub.py`.
 
 ---
 
@@ -142,5 +144,25 @@ Checks already done: nothing on any of the 102 pages comes within 0.25 in of the
 - Check that your royalty per copy (list price × 0.60 − printing cost) is worth it at the price you choose.
 - **Expanded Distribution:** optional.
 
-## 21. After publishing
+## 21. KINDLE EBOOK: details
+- Repeat steps 2–15 with the same title, subtitle, author, description, categories and keywords.
+- **Manuscript:** upload `AP-Biology-Unit-4-Practice-Exams-Kindle.epub`.
+- **Cover:** "Upload a cover you already have" → `AP-Biology-Unit-4-Practice-Exams-Kindle-Cover.jpg`.
+- **ISBN:** not needed (Amazon assigns an ASIN).
+- **DRM:** your choice; it cannot be changed after publishing.
+- **Kindle Previewer:** check a question set with a graph, an FRQ and an answer key on phone, tablet and e-reader views.
+
+**How the eBook differs from print**
+- There is no bubble sheet: the Answer Sheet chapter tells readers to number a sheet of paper from 1 to 60.
+- The ruled answer lines are removed, and the graphing questions say "Draw your graph on graph paper."
+- Graphs and pathway diagrams are images; tables stay as real text, so they resize on any screen.
+
+## 22. KINDLE EBOOK: pricing and enrolment
+- **Royalty plan:** **70%** (allowed for list prices US $2.99–$9.99 (check)).
+- **Delivery cost:** about US $0.15 per MB (check) → about **US $0.17 per sale** for this 1.1 MB file.
+- **Suggested list price: US $7.99** (royalty ≈ (7.99 − 0.17) × 0.70 ≈ US $5.47 per sale). This stays below the study guide's eBook at $9.99.
+- **KDP Select:** optional (Kindle Unlimited reads and promotions, but the eBook must be exclusive to Amazon for 90-day terms).
+
+## 23. After publishing
+- Link the paperback and Kindle editions (KDP usually does this automatically when title and author match exactly).
 - Mention the booklet in the study guide's A+ Content or author page, and vice versa: the back cover of this booklet already shows the Unit 4 Study Guide as its companion.
