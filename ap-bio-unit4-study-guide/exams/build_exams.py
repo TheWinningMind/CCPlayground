@@ -208,6 +208,22 @@ def main():
     import pdfplumber
     with pdfplumber.open(PDF) as p: n = len(p.pages)
     print("TOC:", json.dumps(toc)); print("Pages:", n, "->", PDF)
+    # KDP paperback interior: the full-bleed cover becomes a title page inside the margins (same page count).
+    final = (BUILD / "final.html").read_text()
+    i = final.index('<section class="cover'); j = final.index("</section>", i) + len("</section>")
+    title = ('<section class="title-page"><div class="band"><div class="kicker">AP&reg; Biology &middot; Unit 4</div>'
+             '<div class="big">3 Practice Exams</div><div class="sub">Cell Communication<br>and Cell Cycle</div></div>'
+             '<div class="feat"><div>3 full-length exams, Topics 4.1&ndash;4.7</div><div>Standard, challenging and advanced levels</div>'
+             '<div>180 AP-style multiple-choice questions</div><div>18 free-response questions</div>'
+             '<div>Every answer explained</div><div>Scoring guidelines &amp; score conversion</div></div>'
+             f'<div><div class="author">{html.escape(AUTHOR)}</div><div class="sans small" style="color:#666">2026&ndash;2027 Edition. '
+             'AP&reg; is a registered trademark of the College Board, which is not affiliated with this book.</div></div></section>')
+    (BUILD / "kdp.html").write_text(final[:i] + title + final[j:])
+    kdp = OUT / "AP-Biology-Unit-4-Practice-Exams-KDP-Paperback-Interior.pdf"
+    build.render(BUILD / "kdp.html", kdp)
+    with pdfplumber.open(kdp) as p: k = len(p.pages)
+    assert k == n, f"KDP interior has {k} pages, expected {n}"
+    print("KDP interior:", k, "pages ->", kdp)
     for m in mods:
         c = {L: sum(q["ans"] == L for q in m.QS) for L in "ABCD"}
         print(f"Exam {m.N}: keys {c}, FRQ points {[f['points'] for f in m.FRQS]}")

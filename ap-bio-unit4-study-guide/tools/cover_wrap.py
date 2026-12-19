@@ -17,7 +17,10 @@ AUTHOR = os.environ.get("GUIDE_AUTHOR", "DAVID SREERAMA")
 spec = importlib.util.spec_from_file_location("front", ROOT / "tools" / "cover_u3style.py")
 front = importlib.util.module_from_spec(spec); spec.loader.exec_module(front)
 
-with pdfplumber.open(ROOT / "output" / "AP-Biology-Unit-4-Study-Guide.pdf") as p:
+BOOK = os.environ.get("BOOK", "guide")              # guide (study guide) or exams (practice-exam booklet)
+EXAMS = BOOK == "exams"
+SRC_PDF = "AP-Biology-Unit-4-Practice-Exams.pdf" if EXAMS else "AP-Biology-Unit-4-Study-Guide.pdf"
+with pdfplumber.open(ROOT / "output" / SRC_PDF) as p:
     PAGES = len(p.pages)
 B, TW, TH = 0.125, 8.5, 11.0
 PAPER = os.environ.get("PAPER", "premium")          # KDP colour paper: premium or standard
@@ -43,7 +46,13 @@ def bio():
     return '<p class="phtext">[AUTHOR BIO NEEDED: paste the description from your master prompt into img/series/author_bio.txt and rebuild.]</p>'
 
 def front_html():
-    h = front.HTML.replace("{{AUTHOR}}", html.escape(AUTHOR)).replace('src="img/', f'src="{IMG}/')
+    if EXAMS:
+        import sys; sys.path[:0] = [str(ROOT / "exams"), str(ROOT)]
+        import build_exams
+        src = build_exams.cover()
+    else:
+        src = front.HTML
+    h = src.replace("{{AUTHOR}}", html.escape(AUTHOR)).replace('src="img/', f'src="{IMG}/')
     # extend the front panel into the right and bottom bleed, keep bottom-anchored text inside the trim
     h = h.replace('<section class="cover cover5">', '<div class="cover5 frontwrap">').replace("</section>", "</div>")
     return h
@@ -86,16 +95,29 @@ body {{ width: {W:.4f}in; height: {H:.4f}in; position: relative; overflow: hidde
 .author p {{ font: 500 10pt/1.42 Inter; color: #eee6ff; margin: 0 0 5pt; }}
 .author .name {{ font: 900 15pt Inter; letter-spacing: 0.05em; margin-bottom: 4pt; }}
 .phtext {{ border: 1.5pt dashed #ff8a5c; padding: 6pt 8pt; color: #ffb08f !important; }}
+.exams .bk {{ width: 1.5in; }}
+.exams .row {{ gap: 0.12in 0.5in; margin-top: 0.12in; }}
+.exams .bt {{ font-size: 9.5pt; margin-top: 5pt; }}
+.exams .bs {{ font-size: 8.5pt; }}
 .barcode {{ position: absolute; right: {0.4:.3f}in; bottom: {B + 0.4:.3f}in; width: 2.1in; height: 1.3in; background: #fff; border-radius: 3pt; }}
 '''
 
 def back_html():
     u = f"{IMG}/series"
     mm = f"{u}/mindmaps.jpg" if MM.exists() else None
-    return f'''<div class="back"><div class="bin">
+    if EXAMS:
+        hl = "Walk into the exam having already taken it three times."
+        blurb = ("Three full-length practice exams on Unit 4, built like the real AP Biology Exam and rising from standard to advanced. "
+                 "180 data-rich multiple-choice questions, 18 free-response questions, every answer explained and every FRQ scored.")
+        extra = book(f"{u}/unit4.jpg", "Unit 4: Cell Communication and Cell Cycle", "Study Guide (companion)")
+    else:
+        hl = "Master how cells talk, decide and divide."
+        blurb = "Clear lessons, labeled diagrams, real micrographs and exam-style practice for all seven Unit 4 topics, with every answer explained."
+        extra = ""
+    return f'''<div class="back{' exams' if EXAMS else ''}"><div class="bin">
   <div class="k">AP&reg; BIOLOGY &middot; UNIT 4</div>
-  <div class="hl">Master how cells talk, decide and divide.</div>
-  <p class="blurb">Clear lessons, labeled diagrams, real micrographs and exam-style practice for all seven Unit 4 topics, with every answer explained.</p>
+  <div class="hl">{hl}</div>
+  <p class="blurb">{blurb}</p>
   <div class="series"><div class="k"><span>COMPLETE YOUR AP BIOLOGY SERIES</span></div>
     <div class="row">
       {book(f"{u}/unit1.jpg", "Unit 1: Chemistry of Life", "Study Guide")}
@@ -103,6 +125,7 @@ def back_html():
       {book(f"{u}/unit2wb.jpg", "Unit 2: Cell Structure and Function", "Practice Workbook")}
       {book(f"{u}/unit3.jpg", "Unit 3: Cellular Energetics", "Study Guide")}
       {book(mm, "Mind Maps Made Easy", "Units 1&ndash;3")}
+      {extra}
     </div></div>
 </div>
 <div class="author"><div class="k">ABOUT THE AUTHOR</div>{bio()}</div>
@@ -111,10 +134,11 @@ def back_html():
 def build():
     fonts = '@font-face { font-family: "Inter"; src: local("Inter"); }'
     doc = (f'<!doctype html><html><head><meta charset="utf-8"><style>{fonts}{CSS}</style></head><body>'
-           f'{back_html()}<div class="spine"><div><b>AP BIOLOGY</b> &nbsp;UNIT 4 &middot; CELL COMMUNICATION &amp; CELL CYCLE &nbsp; <b>{html.escape(AUTHOR)}</b></div></div>'
+           f'{back_html()}<div class="spine"><div><b>AP BIOLOGY</b> &nbsp;UNIT 4 &middot; {"3 PRACTICE EXAMS" if EXAMS else "CELL COMMUNICATION &amp; CELL CYCLE"} &nbsp; <b>{html.escape(AUTHOR)}</b></div></div>'
            f'{front_html()}</body></html>')
-    out = ROOT / ".build" / "wrap.html"; out.write_text(doc)
-    pdf = ROOT / "output" / f"AP-Biology-Unit-4-Cover-Wrap-{PAPER.capitalize()}-Color.pdf"
+    tag = "Practice-Exams-" if EXAMS else ""
+    out = ROOT / ".build" / f"wrap-{BOOK}.html"; out.write_text(doc)
+    pdf = ROOT / "output" / f"AP-Biology-Unit-4-{tag}Cover-Wrap-{PAPER.capitalize()}-Color.pdf"
     js = ROOT / ".build" / "wrap.js"
     js.write_text("""const { chromium } = require('playwright');
 (async () => { const [src, out, png, w, h] = process.argv.slice(2);
@@ -122,7 +146,7 @@ def build():
  await p.goto('file://' + src, { waitUntil: 'load' }); await p.evaluate(() => document.fonts.ready);
  await p.pdf({ path: out, preferCSSPageSize: true, printBackground: true });
  await p.screenshot({ path: png }); await b.close(); })();""")
-    subprocess.run(["node", str(js), str(out), str(pdf), str(ROOT / "output" / ("Cover_Wrap_Preview.png" if PAPER == "premium" else ".cover_std_preview.png")), f"{W}", f"{H}"], check=True)
+    subprocess.run(["node", str(js), str(out), str(pdf), str(ROOT / "output" / ((("Practice_Exams_" if EXAMS else "") + "Cover_Wrap_Preview.png") if PAPER == "premium" else ".cover_std_preview.png")), f"{W}", f"{H}"], check=True)
     print(f"pages {PAGES}, spine {SPINE} in, sheet {W:.3f} x {H:.3f} in -> {pdf}")
 
 if __name__ == "__main__":
