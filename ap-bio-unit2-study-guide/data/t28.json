@@ -1,0 +1,399 @@
+{
+ "id": "t28",
+ "title": "Topic 2.8 Mechanisms of Transport",
+ "topic": "2.8",
+ "mcq": [
+  {
+   "n": 1,
+   "intro": "",
+   "stem": "Which statement best distinguishes primary active transport from facilitated diffusion?",
+   "ch": [
+    "Primary active transport couples ion movement to a source of metabolic energy; facilitated diffusion does not.",
+    "Primary active transport necessarily moves ions into cells, whereas facilitated diffusion necessarily moves them out.",
+    "Primary active transport requires a larger membrane surface area, whereas facilitated diffusion does not.",
+    "Primary active transport uses membrane proteins, whereas facilitated diffusion cannot use proteins."
+   ],
+   "key": "A",
+   "why": "<p>Both processes can use transport proteins. Primary active transport couples transport to energy input and can move a solute against its electrochemical gradient.</p>"
+  },
+  {
+   "n": 2,
+   "intro": "",
+   "stem": "In a typical animal cell, one completed Na⁺/K⁺-ATPase cycle directly transports which combination of ions?",
+   "ch": [
+    "Three Na⁺ in and two K⁺ out.",
+    "Two Na⁺ in and two K⁺ out.",
+    "Three Na⁺ out and two K⁺ in.",
+    "Two Na⁺ out and three K⁺ in."
+   ],
+   "key": "C",
+   "why": "<p>The sodium–potassium pump exports three Na⁺ and imports two K⁺ per ATP-hydrolyzing cycle.</p>"
+  },
+  {
+   "n": 3,
+   "intro": "",
+   "stem": "Which observation would provide the strongest evidence that an ion transport process requires ATP?",
+   "ch": [
+    "The ion moves more rapidly when the membrane becomes warmer.",
+    "The ion flux declines after ATP is depleted and is restored when ATP availability is restored.",
+    "The ion crosses the membrane through a selective protein.",
+    "The ion flux changes when the extracellular ion concentration changes."
+   ],
+   "key": "B",
+   "why": "<p>A reversible ATP-dependence experiment supports a requirement for metabolic energy; the other observations do not distinguish active from passive transport.</p>"
+  },
+  {
+   "n": 4,
+   "intro": "",
+   "stem": "Why are membrane proteins required for primary active transport of charged ions across the plasma membrane?",
+   "ch": [
+    "The proteins remove the electrical charge from the ions before transport.",
+    "The proteins permanently convert ions into nonpolar molecules.",
+    "The proteins make the phospholipid bilayer uniformly permeable to all ions.",
+    "The proteins provide a selective pathway and couple ion movement to the energy source."
+   ],
+   "key": "D",
+   "why": "<p>The hydrophobic interior of the bilayer restricts passage of ions; an ATP-driven protein permits selective and directional ion movement.</p>"
+  },
+  {
+   "n": 5,
+   "intro": "",
+   "stem": "What does the term membrane potential describe?",
+   "ch": [
+    "The difference in water concentration between two compartments.",
+    "An electrical potential difference between the two sides of a membrane.",
+    "The total concentration of all dissolved substances inside the cell.",
+    "The total number of ATP molecules inside a cell."
+   ],
+   "key": "B",
+   "why": "<p>Membrane potential is a voltage across the membrane caused by separation of electric charge.</p>"
+  },
+  {
+   "n": 6,
+   "intro": "",
+   "stem": "Which statement correctly describes an electrochemical gradient for an ion?",
+   "ch": [
+    "It reflects both the ion concentration difference and the electrical potential difference across the membrane.",
+    "It reflects the ion concentration difference but is independent of electrical charge.",
+    "It is identical to the total osmotic pressure of all solutes.",
+    "It is present only when ATP is being hydrolyzed at that moment."
+   ],
+   "key": "A",
+   "why": "<p>The ion’s net driving force depends on its chemical gradient and on the effect of voltage on the charged ion.</p>"
+  },
+  {
+   "n": 7,
+   "intro": "",
+   "stem": "How does one normal Na⁺/K⁺-ATPase cycle directly contribute to charge separation?",
+   "ch": [
+    "It moves a net three negative charges outward.",
+    "It transfers equal positive charge in both directions.",
+    "It moves a net one positive charge inward.",
+    "It moves a net one positive charge outward."
+   ],
+   "key": "D",
+   "why": "<p>Export of 3 Na⁺ and import of 2 K⁺ moves one more positive charge out than in; the pump is electrogenic.</p>"
+  },
+  {
+   "n": 8,
+   "intro": "",
+   "stem": "Which process can continue immediately after ATP synthesis is experimentally blocked, provided its electrochemical gradient and channel remain intact?",
+   "ch": [
+    "ATP-hydrolysis-driven transport when no ATP is available.",
+    "Uphill pumping of ions by ATPase without another energy source.",
+    "Passive movement of ions through an open channel.",
+    "Sustained transport by a Na⁺/K⁺ pump at its previous maximal rate."
+   ],
+   "key": "C",
+   "why": "<p>Channel-mediated diffusion is passive. A pre-existing gradient can drive it transiently even if ATP-dependent pumps are inhibited.</p>"
+  },
+  {
+   "n": 9,
+   "intro": "",
+   "stem": "A cell has high K⁺ concentration inside and low K⁺ concentration outside. Which statement about K⁺ movement is justified from these data alone?",
+   "ch": [
+    "K⁺ must move inward because the pump normally imports K⁺.",
+    "The chemical gradient favors inward K⁺ movement.",
+    "The chemical gradient favors outward K⁺ movement, but the net electrochemical driving force cannot be determined without voltage information.",
+    "K⁺ must move outward even if the electrical gradient strongly opposes it."
+   ],
+   "key": "C",
+   "why": "<p>Concentration alone predicts the chemical component; electrical forces may reinforce or oppose it.</p>"
+  },
+  {
+   "n": 10,
+   "intro": "",
+   "stem": "A mutation eliminates ATP binding to a plasma-membrane ion pump but does not remove the protein from the membrane. What is the most defensible prediction?",
+   "ch": [
+    "The pump will perform normal primary active transport because its shape is unchanged.",
+    "The pump will fail to carry out normal ATP-coupled ion transport despite remaining in the membrane.",
+    "The phospholipid bilayer will no longer restrict ion passage.",
+    "The pump will necessarily become a high-conductance passive ion channel."
+   ],
+   "key": "B",
+   "why": "<p>ATP binding and energy coupling are necessary for normal pump cycling; mere membrane localization is insufficient.</p>"
+  },
+  {
+   "n": 11,
+   "intro": "<h4>Section B | Stimulus Set A — ATP availability and ion transport</h4><p>Researchers measure outward Na⁺ transport in cultured animal cells. External Na⁺ concentration, temperature, and the initial number of cells are matched among treatment groups. The transport rate is reported in nmol Na⁺ per minute per 10⁶ cells. Cell viability during the 10-minute measurement interval has not yet been assessed.</p><table>\n\n<thead>\n<tr>\n<th>Treatment</th>\n<th>Relative cellular ATP (%)</th>\n<th>Outward Na⁺ flux (nmol/min/10⁶ cells)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Untreated control</td>\n<td>100</td>\n<td>12.0</td>\n</tr>\n<tr>\n<td>ATP-depleted</td>\n<td>15</td>\n<td>3.0</td>\n</tr>\n<tr>\n<td>ATP-depleted + ATP restored</td>\n<td>90</td>\n<td>10.8</td>\n</tr>\n<tr>\n<td>Pump inhibitor, ATP normal</td>\n<td>100</td>\n<td>2.4</td>\n</tr>\n</tbody>\n</table>",
+   "stem": "Which comparison best supports the claim that a substantial part of the observed Na⁺ flux depends on ATP availability?",
+   "ch": [
+    "The ATP-depleted and pump-inhibitor treatments both retain nonzero flux.",
+    "The untreated control and pump-inhibitor treatments have similar ATP concentrations.",
+    "The ATP-depleted cells are measured at the same temperature as untreated cells.",
+    "The ATP-depleted and ATP-restored treatments differ in both ATP availability and Na⁺ flux."
+   ],
+   "key": "D",
+   "why": "<p>Restoration of ATP together with recovery of outward flux is evidence consistent with ATP-dependent transport.</p>"
+  },
+  {
+   "n": 12,
+   "intro": "",
+   "stem": "By what percentage is Na⁺ flux reduced in ATP-depleted cells compared with the untreated control?",
+   "ch": [
+    "75%",
+    "80%",
+    "25%",
+    "300%"
+   ],
+   "key": "A",
+   "why": "<p>[(12.0 − 3.0) / 12.0] × 100 = 75%.</p>"
+  },
+  {
+   "n": 13,
+   "intro": "",
+   "stem": "What is the most defensible interpretation of the remaining flux in cells treated with the pump inhibitor?",
+   "ch": [
+    "All membrane transport must be independent of ATP.",
+    "The measured flux may include other transport pathways or residual transport activity.",
+    "The Na⁺/K⁺ pump is proven to operate normally despite complete inhibition.",
+    "Na⁺ moves only by direct diffusion through the lipid bilayer."
+   ],
+   "key": "B",
+   "why": "<p>A nonzero measured flux does not establish which alternative pathway accounts for it; additional experiments would be needed.</p>"
+  },
+  {
+   "n": 14,
+   "intro": "",
+   "stem": "Which additional control would best test whether the pump inhibitor altered Na⁺ flux mainly by killing cells?",
+   "ch": [
+    "Add a different ion to only the inhibitor group without a corresponding control.",
+    "Double the experimental duration without checking viability.",
+    "Measure cell viability in pump-inhibitor and vehicle-only groups during the same interval.",
+    "Measure Na⁺ flux again only in cells that were not exposed to inhibitor."
+   ],
+   "key": "C",
+   "why": "<p>Paired viability measures help separate specific transport effects from loss of living cells.</p>"
+  },
+  {
+   "n": 15,
+   "intro": "",
+   "stem": "Which claim is supported, but not conclusively proven, by the results?",
+   "ch": [
+    "ATP availability and pump activity both contribute to outward Na⁺ transport in these cells.",
+    "All observed outward Na⁺ flux is directly driven by ATP hydrolysis.",
+    "ATP depletion cannot change any process besides the Na⁺ pump.",
+    "The Na⁺/K⁺ pump is the only protein in the membrane."
+   ],
+   "key": "A",
+   "why": "<p>The interventions show associations consistent with ATP and pump involvement but cannot establish absolute exclusivity or rule out indirect effects.</p>"
+  },
+  {
+   "n": 16,
+   "intro": "<h4>Section C | Stimulus Set B — Reconstituted transport protein</h4><p>Scientists insert purified Na⁺/K⁺-ATPase into sealed artificial vesicles. The orientation of the transport protein is standardized so that the side normally facing the cytosol faces the vesicle interior. In the experimental setup, ATP is available inside vesicles and external ion concentrations are controlled. Researchers count completed pump cycles.</p><table>\n\n<thead>\n<tr>\n<th>Condition</th>\n<th>Completed cycles per min (thousands)</th>\n<th>ATP molecules hydrolyzed per min (thousands)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>ATP and ions present</td>\n<td>8.0</td>\n<td>8.0</td>\n</tr>\n<tr>\n<td>No ATP</td>\n<td>0.0</td>\n<td>0.0</td>\n</tr>\n<tr>\n<td>ATPase-defective protein</td>\n<td>0.0</td>\n<td>0.0</td>\n</tr>\n</tbody>\n</table>",
+   "stem": "For the normal vesicles, how many Na⁺ ions are transported outward in 8,000 completed pump cycles?",
+   "ch": [
+    "40,000",
+    "8,000",
+    "16,000",
+    "24,000"
+   ],
+   "key": "D",
+   "why": "<p>Each completed cycle transports 3 Na⁺ outward, giving 3 × 8,000 = 24,000.</p>"
+  },
+  {
+   "n": 17,
+   "intro": "",
+   "stem": "For the normal vesicles, how many K⁺ ions are transported inward in 8,000 completed cycles?",
+   "ch": [
+    "16,000",
+    "32,000",
+    "24,000",
+    "8,000"
+   ],
+   "key": "A",
+   "why": "<p>Two K⁺ are imported per completed pump cycle: 2 × 8,000 = 16,000.</p>"
+  },
+  {
+   "n": 18,
+   "intro": "",
+   "stem": "Which observation best links ATP hydrolysis to normal pump cycling?",
+   "ch": [
+    "The ATPase-defective vesicles contain phospholipids.",
+    "Normal vesicles show approximately one ATP hydrolyzed per completed transport cycle.",
+    "Normal vesicles contain more ions than an unspecified reference vesicle.",
+    "Vesicle membranes are composed of phospholipids."
+   ],
+   "key": "B",
+   "why": "<p>The one-to-one ATP-hydrolysis-to-cycle correspondence supports direct energy coupling in functional vesicles.</p>"
+  },
+  {
+   "n": 19,
+   "intro": "",
+   "stem": "If the normal vesicle experiment continued at the measured rate for five minutes, what net number of positive charges would be transferred outward by the pump?",
+   "ch": [
+    "200,000 elementary positive charges",
+    "8,000 elementary positive charges",
+    "80,000 elementary positive charges",
+    "40,000 elementary positive charges"
+   ],
+   "key": "D",
+   "why": "<p>The pump is electrogenic by one net positive charge outward per cycle. 8,000 cycles/min × 5 min = 40,000 cycles.</p>"
+  },
+  {
+   "n": 20,
+   "intro": "",
+   "stem": "Which additional experiment would most directly test whether the protein, rather than ATP alone, causes the measured directional transport?",
+   "ch": [
+    "Compare normal vesicles exposed to ATP with different vesicle sizes but no size control.",
+    "Measure only the ATP concentration of one vesicle preparation.",
+    "Compare vesicles with functional pumps to otherwise matched vesicles lacking the pump, both supplied with ATP.",
+    "Compare vesicles with functional pumps supplied with unequal external temperatures."
+   ],
+   "key": "C",
+   "why": "<p>Removing only the protein while controlling ATP and other conditions isolates the role of the transport protein.</p>"
+  },
+  {
+   "n": 21,
+   "intro": "<h4>Section D | Stimulus Set C — Chemical and electrical components of an ion gradient</h4><p>Two cell types have the ion concentrations below. The inside of both cells is electrically negative relative to the outside. Concentrations are approximate experimental values; the magnitude of the membrane voltage is not provided. Assume selective K⁺ and Na⁺ channels are present.</p><table>\n\n<thead>\n<tr>\n<th>Cell</th>\n<th>[Na⁺] in (mM)</th>\n<th>[Na⁺] out (mM)</th>\n<th>[K⁺] in (mM)</th>\n<th>[K⁺] out (mM)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cell R</td>\n<td>15</td>\n<td>145</td>\n<td>140</td>\n<td>5</td>\n</tr>\n<tr>\n<td>Cell S</td>\n<td>65</td>\n<td>95</td>\n<td>70</td>\n<td>35</td>\n</tr>\n</tbody>\n</table>",
+   "stem": "For Na⁺ in Cell R, which direction is favored by its concentration gradient?",
+   "ch": [
+    "Its direction cannot be predicted without ATP levels",
+    "Into Cell R",
+    "Neither direction, because Na⁺ is charged",
+    "Out of Cell R"
+   ],
+   "key": "B",
+   "why": "<p>Na⁺ concentration is 145 mM outside and 15 mM inside, so chemical diffusion is inward.</p>"
+  },
+  {
+   "n": 22,
+   "intro": "",
+   "stem": "For K⁺ in Cell R, which direction is favored by its concentration gradient?",
+   "ch": [
+    "Its chemical gradient changes direction when voltage is negative inside",
+    "Neither direction because K⁺ is transported by pumps",
+    "Into Cell R",
+    "Out of Cell R"
+   ],
+   "key": "D",
+   "why": "<p>K⁺ concentration is higher inside (140 mM) than outside (5 mM), favoring outward movement.</p>"
+  },
+  {
+   "n": 23,
+   "intro": "",
+   "stem": "Why is the net passive direction of K⁺ through a channel not determined for Cell R from the table alone?",
+   "ch": [
+    "All K⁺ transport must consume ATP directly.",
+    "K⁺ is electrically neutral in solution.",
+    "The magnitude of the electrical force opposing or reinforcing its chemical gradient is not given.",
+    "K⁺ cannot pass through ion channels."
+   ],
+   "key": "C",
+   "why": "<p>The inside-negative voltage attracts positive K⁺ inward; without quantitative voltage information the opposing chemical and electrical forces cannot be summed.</p>"
+  },
+  {
+   "n": 24,
+   "intro": "",
+   "stem": "Which cell has the larger Na⁺ concentration ratio of outside to inside?",
+   "ch": [
+    "Cell R",
+    "Cell S",
+    "Both are equal",
+    "A comparison is impossible because the inside is negative"
+   ],
+   "key": "A",
+   "why": "<p>For Cell R, 145/15 ≈ 9.7; for Cell S, 95/65 ≈ 1.46.</p>"
+  },
+  {
+   "n": 25,
+   "intro": "",
+   "stem": "A toxin prevents ATP hydrolysis by the Na⁺/K⁺ pumps in both cells, but their passive channels remain open. Which prediction is best justified over time?",
+   "ch": [
+    "Both ion gradients will vanish at the exact moment the toxin is applied.",
+    "Na⁺ and K⁺ will stop moving through passive channels.",
+    "The active maintenance of Na⁺ and K⁺ gradients will weaken as passive fluxes continue.",
+    "The negative-inside voltage must immediately increase in magnitude."
+   ],
+   "key": "C",
+   "why": "<p>Blocking ATP-coupled pumping does not instantaneously erase gradients, but persistent leakage tends to dissipate gradients if they are not maintained.</p>"
+  },
+  {
+   "n": 26,
+   "intro": "<h4>Section E | Stimulus Set D — Inhibiting an ion pump over time</h4><p>Researchers inhibit Na⁺/K⁺-ATPase in cultured cells while monitoring concentrations. The cells retain passive ion channels. All listed values are mean intracellular concentrations (mM) from replicate cell samples. Values are illustrative experimental data, not universal values for all cell types.</p><table>\n\n<thead>\n<tr>\n<th>Time after inhibition</th>\n<th>Intracellular Na⁺ (mM)</th>\n<th>Intracellular K⁺ (mM)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>0 min</td>\n<td>12</td>\n<td>145</td>\n</tr>\n<tr>\n<td>10 min</td>\n<td>20</td>\n<td>137</td>\n</tr>\n<tr>\n<td>20 min</td>\n<td>30</td>\n<td>126</td>\n</tr>\n<tr>\n<td>30 min</td>\n<td>42</td>\n<td>115</td>\n</tr>\n</tbody>\n</table>",
+   "stem": "Which observed change is consistent with pump inhibition while passive ion movement continues?",
+   "ch": [
+    "Intracellular Na⁺ falls as intracellular K⁺ rises.",
+    "Intracellular Na⁺ falls while K⁺ also falls.",
+    "Both intracellular ion concentrations remain constant.",
+    "Intracellular Na⁺ rises as intracellular K⁺ falls."
+   ],
+   "key": "D",
+   "why": "<p>Without sustained Na⁺ export/K⁺ import, pre-existing gradients can weaken through passive movement.</p>"
+  },
+  {
+   "n": 27,
+   "intro": "",
+   "stem": "What is the average increase in intracellular Na⁺ concentration between 0 and 30 minutes?",
+   "ch": [
+    "3.5 mM/min",
+    "1.0 mM/min",
+    "1.4 mM/min",
+    "0.4 mM/min"
+   ],
+   "key": "B",
+   "why": "<p>(42 − 12) mM ÷ 30 min = 1.0 mM/min.</p>"
+  },
+  {
+   "n": 28,
+   "intro": "",
+   "stem": "Which measurement would most directly establish whether pump inhibition altered the membrane voltage?",
+   "ch": [
+    "Record the electrical potential difference between the cytosol and extracellular fluid.",
+    "Measure the pH of the surrounding solution only.",
+    "Measure total cell mass without measuring electrical properties.",
+    "Count the total number of ribosomes per cell."
+   ],
+   "key": "A",
+   "why": "<p>Membrane potential is an electrical potential difference across the membrane, measured directly with suitable voltage-sensitive techniques.</p>"
+  },
+  {
+   "n": 29,
+   "intro": "",
+   "stem": "Which conclusion would overstate the evidence in the table?",
+   "ch": [
+    "The mean intracellular Na⁺ concentration increased during the interval.",
+    "The mean intracellular K⁺ concentration decreased during the interval.",
+    "The Na⁺/K⁺ pump is solely responsible for every change in intracellular ion concentration.",
+    "The measured changes are consistent with weaker maintenance of ion gradients."
+   ],
+   "key": "C",
+   "why": "<p>The data show correlated changes after inhibition but do not isolate all possible mechanisms or prove exclusive pump causation.</p>"
+  },
+  {
+   "n": 30,
+   "intro": "",
+   "stem": "Which follow-up comparison would best distinguish effects of pump inhibition from unrelated changes during the 30-minute experiment?",
+   "ch": [
+    "Exclude measurements of all uninhibited cells.",
+    "Use only one measurement at 30 minutes for pump-inhibited cells.",
+    "Increase the external Na⁺ concentration only in the inhibited group.",
+    "Track Na⁺ and K⁺ concentrations in vehicle-treated controls measured at matching times."
+   ],
+   "key": "D",
+   "why": "<p>A parallel vehicle-treated time course controls for changes that occur independently of the intervention.</p>"
+  }
+ ],
+ "frq": "<h3>FRQ 1 — Maintaining ion gradients in cultured animal cells (9 points)</h3>\n<p>Long • Experimental Results</p>\n<p>Researchers expose cultured animal cells to either a vehicle control or an inhibitor of Na⁺/K⁺-ATPase. The inhibitor does not measurably affect cell viability during the experiment. The same extracellular ion concentrations are maintained for both groups. Mean intracellular ion concentrations (mM) are shown below.</p>\n<table>\n\n<thead>\n<tr>\n<th>Group</th>\n<th>Na⁺ at 0 min</th>\n<th>Na⁺ at 20 min</th>\n<th>K⁺ at 0 min</th>\n<th>K⁺ at 20 min</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Vehicle control</td>\n<td>12</td>\n<td>13</td>\n<td>145</td>\n<td>143</td>\n</tr>\n<tr>\n<td>Pump inhibitor</td>\n<td>12</td>\n<td>30</td>\n<td>145</td>\n<td>124</td>\n</tr>\n</tbody>\n</table>\n<p><strong>(a) [1 pt]</strong> Identify the energy source that directly powers the Na⁺/K⁺-ATPase during normal operation.</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(b) [2 pts]</strong> Describe the normal direction and stoichiometry of Na⁺ and K⁺ movement during one completed pump cycle.</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(c) [2 pts]</strong> Calculate the percentage increase in intracellular Na⁺ concentration for inhibitor-treated cells over 20 minutes. Show your work.</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(d) [2 pts]</strong> Explain how the observed changes in ion concentrations support the claim that the pump helps maintain gradients.</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(e) [1 pt]</strong> Predict the long-term consequence for maintenance of the Na⁺ gradient if inhibition continues and passive Na⁺ permeability remains.</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(f) [1 pt]</strong> Propose one control that would help establish that the inhibitor effect is due to pump inhibition rather than a solvent effect.</p>\n<p>________________________________________________________________________________</p>\n<h3>FRQ 2 — ATP dependence of purified transport proteins (9 points)</h3>\n<p>Long • Graphing and Analysis</p>\n<p>Scientists insert the same density of functional Na⁺/K⁺ pumps into artificial vesicles and measure the rate of completed transport cycles while changing ATP concentration. The control vesicles contain no functional pump protein. The values represent means ± standard error (SE), n = 6 vesicle preparations per treatment.</p>\n<table>\n\n<thead>\n<tr>\n<th>ATP (mM)</th>\n<th>Functional pumps (cycles/s; mean ± SE)</th>\n<th>Control vesicles (cycles/s; mean ± SE)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>0.00</td>\n<td>0.0 ± 0.0</td>\n<td>0.0 ± 0.0</td>\n</tr>\n<tr>\n<td>0.25</td>\n<td>3.0 ± 0.3</td>\n<td>0.0 ± 0.0</td>\n</tr>\n<tr>\n<td>0.50</td>\n<td>5.1 ± 0.4</td>\n<td>0.0 ± 0.0</td>\n</tr>\n<tr>\n<td>1.00</td>\n<td>7.5 ± 0.4</td>\n<td>0.0 ± 0.0</td>\n</tr>\n<tr>\n<td>2.00</td>\n<td>8.0 ± 0.5</td>\n<td>0.0 ± 0.0</td>\n</tr>\n</tbody>\n</table>\n<p><strong>(a) [2 pts]</strong> Identify the independent variable and the measured dependent variable.</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(b) [3 pts]</strong> Construct an appropriately scaled graph of transport rate versus ATP concentration for both groups, with axes, units, a legend, and SE error bars.</p>\n<p>Graph workspace: ATP concentration (mM) on x-axis; pump cycles per second on y-axis. Plot both series with ±SE.</p>\n<p><img alt=\"Blank graph axes; ATP concentration in millimolar on horizontal axis and completed pump cycles per second on vertical axis.\" src=\"assets/img/t28/790a73c692.png\"/></p>\n<p><strong>(c) [2 pts]</strong> Calculate the percentage increase in transport rate of the functional-pump group from 0.25 mM to 0.50 mM ATP. Show your work.</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(d) [1 pt]</strong> Using the results, explain why ATP concentration is unlikely to be the only variable limiting the pump rate at concentrations above 1.00 mM.</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(e) [1 pt]</strong> State one limitation of using this artificial vesicle system to predict transport in an intact cell.</p>\n<p>________________________________________________________________________________</p>\n<h3>FRQ 3 — Electrochemical driving forces (4 points)</h3>\n<p>Short • Model Interpretation</p>\n<p>A cell has an intracellular K⁺ concentration of 140 mM, an extracellular K⁺ concentration of 5 mM, and a membrane potential that is negative inside relative to outside. A passive K⁺ channel opens. The magnitude of the membrane potential is not provided.</p>\n<p><strong>(a) [1 pt]</strong> Identify the direction of the K⁺ chemical concentration gradient.</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(b) [1 pt]</strong> Describe the direction of the electrical force acting on K⁺ under these conditions.</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(c) [1 pt]</strong> Explain why these facts are insufficient to determine the net K⁺ flux.</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(d) [1 pt]</strong> Predict one effect of prolonged ATP depletion on the cell’s ability to maintain K⁺ gradients, assuming passive ion movement continues.</p>\n<p>________________________________________________________________________________</p>\n<h3>FRQ 4 — Electrogenic transport and experimental design (4 points)</h3>\n<p>Short • Quantitative Reasoning</p>\n<p>A preparation of functional Na⁺/K⁺-ATPase completes 12,000 pump cycles per minute. Assume all cycles have normal stoichiometry and no back-transport is counted in this pump-specific assay.</p>\n<p><strong>(a) [1 pt]</strong> Calculate the number of Na⁺ ions exported by these pumps in one minute.</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(b) [1 pt]</strong> Calculate the number of K⁺ ions imported by these pumps in one minute.</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(c) [1 pt]</strong> State the net direction and number of elementary positive charges transferred by the pumps in one minute.</p>\n<p>________________________________________________________________________________</p>\n<p><strong>(d) [1 pt]</strong> Explain why the net charge transfer alone is insufficient to calculate the membrane potential of a living cell.</p>\n<p>________________________________________________________________________________</p>",
+ "scoring": "<h3>FRQ 1 — Maintaining ion gradients in cultured animal cells — 9 points</h3>\n<table>\n\n<thead>\n<tr>\n<th>Part</th>\n<th>Point</th>\n<th>Criterion</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>1</td>\n<td>ATP hydrolysis (metabolic energy from ATP).</td>\n</tr>\n<tr>\n<td>b</td>\n<td>1</td>\n<td>Exports three Na⁺ from the cytosol to the extracellular fluid per completed cycle.</td>\n</tr>\n<tr>\n<td>b</td>\n<td>1</td>\n<td>Imports two K⁺ from extracellular fluid to the cytosol per completed cycle.</td>\n</tr>\n<tr>\n<td>c</td>\n<td>1</td>\n<td>Correct setup: (30 − 12) / 12 × 100.</td>\n</tr>\n<tr>\n<td>c</td>\n<td>1</td>\n<td>Correct result: 150% increase, with work consistent with the data.</td>\n</tr>\n<tr>\n<td>d</td>\n<td>1</td>\n<td>Inhibitor-treated cells accumulate more Na⁺ inside than the vehicle controls.</td>\n</tr>\n<tr>\n<td>d</td>\n<td>1</td>\n<td>K⁺ decreases in inhibitor-treated cells; both outcomes are consistent with impaired active Na⁺ export and K⁺ import as leakage continues.</td>\n</tr>\n<tr>\n<td>e</td>\n<td>1</td>\n<td>The Na⁺ gradient will tend to dissipate/weaken over time, not necessarily disappear immediately.</td>\n</tr>\n<tr>\n<td>f</td>\n<td>1</td>\n<td>A vehicle-only group matched for solvent concentration, timing, cell number, and measurements.</td>\n</tr>\n</tbody>\n</table>\n<p>Why these responses earn credit: Percent increase is (30 − 12)/12 × 100 = 150%. The vehicle control shows minimal drift, whereas both ion concentrations change appreciably in the inhibitor group. This is consistent with a role for ATP-dependent pumping; the experiment does not establish that every observed ion movement occurs through the pump.</p>\n<p>Common error to avoid: A single inhibited-group change does not prove that the pump is the only transporter involved.</p>\n<h3>FRQ 2 — ATP dependence of purified transport proteins — 9 points</h3>\n<table>\n\n<thead>\n<tr>\n<th>Part</th>\n<th>Point</th>\n<th>Criterion</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>1</td>\n<td>Independent variable: ATP concentration (mM).</td>\n</tr>\n<tr>\n<td>a</td>\n<td>1</td>\n<td>Dependent variable: completed transport cycles per second.</td>\n</tr>\n<tr>\n<td>b</td>\n<td>1</td>\n<td>Appropriate x and y axes with labels, units, and numerical scales encompassing all values.</td>\n</tr>\n<tr>\n<td>b</td>\n<td>1</td>\n<td>Both data series accurately plotted and distinguished with a legend.</td>\n</tr>\n<tr>\n<td>b</td>\n<td>1</td>\n<td>SE error bars plotted appropriately for both series.</td>\n</tr>\n<tr>\n<td>c</td>\n<td>1</td>\n<td>Correct setup: (5.1 − 3.0)/3.0 × 100.</td>\n</tr>\n<tr>\n<td>c</td>\n<td>1</td>\n<td>Correct result: 70% increase.</td>\n</tr>\n<tr>\n<td>d</td>\n<td>1</td>\n<td>The rate approaches a plateau near 8 cycles/s despite additional ATP, consistent with pump turnover/availability becoming limiting.</td>\n</tr>\n<tr>\n<td>e</td>\n<td>1</td>\n<td>A valid difference from intact cells (for example, native membrane composition, ion gradients, accessory proteins, or regulation).</td>\n</tr>\n</tbody>\n</table>\n<p>Why these responses earn credit: A response earns graphing credit by representing both full datasets accurately, identifying units, and displaying uncertainty using the provided ±SE values. The approximate plateau is evidence of another rate limit, not proof of a particular molecular cause.</p>\n<p><img alt=\"Answer graph with standard error bars; functional sodium-potassium pumps approach 8 cycles per second as ATP increases, while no-pump controls remain at zero.\" src=\"assets/img/t28/4e1d7dac0f.png\"/></p>\n<p>Common error to avoid: A plateau is consistent with saturation but does not identify the unique molecular cause of that plateau.</p>\n<h3>FRQ 3 — Electrochemical driving forces — 4 points</h3>\n<table>\n\n<thead>\n<tr>\n<th>Part</th>\n<th>Point</th>\n<th>Criterion</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>1</td>\n<td>Chemical gradient favors outward K⁺ movement.</td>\n</tr>\n<tr>\n<td>b</td>\n<td>1</td>\n<td>Negative-inside voltage attracts K⁺ inward.</td>\n</tr>\n<tr>\n<td>c</td>\n<td>1</td>\n<td>Opposing forces require quantitative voltage / equilibrium information to predict net passive flux.</td>\n</tr>\n<tr>\n<td>d</td>\n<td>1</td>\n<td>Without normal ATP-driven pumping, the K⁺ concentration gradient tends to weaken over time as passive movement proceeds.</td>\n</tr>\n</tbody>\n</table>\n<p>Why these responses earn credit: A concentration gradient and an electrical gradient can oppose each other. The phrase “negative inside” does not provide enough quantitative information to establish the net flux direction.</p>\n<p>Common error to avoid: Concentration differences alone do not determine the net electrochemical flux.</p>\n<h3>FRQ 4 — Electrogenic transport and experimental design — 4 points</h3>\n<table>\n\n<thead>\n<tr>\n<th>Part</th>\n<th>Point</th>\n<th>Criterion</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>1</td>\n<td>36,000 Na⁺ exported = 3 × 12,000.</td>\n</tr>\n<tr>\n<td>b</td>\n<td>1</td>\n<td>24,000 K⁺ imported = 2 × 12,000.</td>\n</tr>\n<tr>\n<td>c</td>\n<td>1</td>\n<td>Net 12,000 positive elementary charges outward = 1 × 12,000.</td>\n</tr>\n<tr>\n<td>d</td>\n<td>1</td>\n<td>Membrane potential also depends on membrane capacitance, other ion movements/permeabilities, gradients, and geometry; charge count alone is insufficient.</td>\n</tr>\n</tbody>\n</table>\n<p>Why these responses earn credit: Each completed pump cycle has a 3:2 Na⁺-to-K⁺ stoichiometry, yielding a net outward movement of one positive charge. It is invalid to convert the number of charges into a definite membrane voltage without additional information.</p>\n<p>Common error to avoid: A net outward movement of charges is not numerically equivalent to a measured membrane voltage.</p>\n<h3>Scoring totals and consistency</h3>\n<p>FRQ 1: 9 points; FRQ 2: 9 points; FRQ 3: 4 points; FRQ 4: 4 points. Overall: 26 points.</p>\n<p>Source scope: AP Biology Course and Exam Description (Fall 2025), Topic 2.8, LO 2.8.A, EK 2.8.A.1. These are original topic-practice rubrics, not College Board-issued rubrics.</p>"
+}

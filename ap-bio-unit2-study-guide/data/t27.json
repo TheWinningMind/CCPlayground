@@ -1,0 +1,789 @@
+{
+ "id": "t27",
+ "title": "Topic 2.7 Tonicity and Osmoregulation",
+ "topic": "2.7",
+ "mcq": [
+  {
+   "n": 1,
+   "intro": "",
+   "stem": "A freshwater protist has a cytosol with a greater concentration of dissolved solutes than the surrounding pond water. What is the net movement of water?",
+   "ch": [
+    "Out of the protist",
+    "Into the protist",
+    "No water molecules move",
+    "Equal net movement of solutes into the protist"
+   ],
+   "key": "B",
+   "why": "<p>Water moves toward the compartment with lower water potential; the pond water is hypotonic to the cytosol.</p>"
+  },
+  {
+   "n": 2,
+   "intro": "",
+   "stem": "Which comparison correctly describes an isotonic solution relative to a cell?",
+   "ch": [
+    "It contains no dissolved solutes",
+    "It has the same effective osmotic concentration as the cell",
+    "It must have the same ionic composition as the cell",
+    "It prevents all water exchange"
+   ],
+   "key": "B",
+   "why": "<p>Isotonicity means no net water movement; individual water molecules still cross in both directions.</p>"
+  },
+  {
+   "n": 3,
+   "intro": "",
+   "stem": "A plant cell placed in a strongly hypertonic solution becomes plasmolyzed. Which event most directly accounts for the observation?",
+   "ch": [
+    "Water moves into the central vacuole",
+    "Solutes leave through the cell wall exclusively",
+    "Water exits the cell, reducing the volume of the protoplast",
+    "The cell wall dissolves"
+   ],
+   "key": "C",
+   "why": "<p>Osmotic water loss reduces vacuole and protoplast volume; the plasma membrane pulls away from the cell wall.</p>"
+  },
+  {
+   "n": 4,
+   "intro": "",
+   "stem": "Which quantity is equal to the sum of pressure potential and solute potential?",
+   "ch": [
+    "Osmolarity",
+    "Water potential",
+    "Percentage mass change",
+    "Membrane permeability coefficient"
+   ],
+   "key": "B",
+   "why": "<p>The AP Biology relationship is Ψ = Ψp + Ψs.</p>"
+  },
+  {
+   "n": 5,
+   "intro": "",
+   "stem": "In the expression Ψs = −iCRT, what does T represent?",
+   "ch": [
+    "Temperature in degrees Celsius",
+    "Time in seconds",
+    "Absolute temperature in kelvin",
+    "Total solute mass in grams"
+   ],
+   "key": "C",
+   "why": "<p>Use absolute temperature, approximately °C + 273.</p>"
+  },
+  {
+   "n": 6,
+   "intro": "",
+   "stem": "In the absence of pressure potential, which solution has the lowest water potential at the same temperature?",
+   "ch": [
+    "0.10 M sucrose",
+    "0.20 M sucrose",
+    "0.30 M sucrose",
+    "Pure water"
+   ],
+   "key": "C",
+   "why": "<p>For the same nonelectrolyte, larger molarity yields a more negative solute potential.</p>"
+  },
+  {
+   "n": 7,
+   "intro": "",
+   "stem": "Which condition most directly produces positive pressure potential in an expanding plant cell?",
+   "ch": [
+    "Water loss into a hypertonic environment",
+    "Turgor exerted by the cell contents against the wall",
+    "A decrease in the concentration of the external solution without water entry",
+    "Hydrolysis of ATP by a transport protein"
+   ],
+   "key": "B",
+   "why": "<p>Turgor creates a positive hydrostatic pressure inside the cell.</p>"
+  },
+  {
+   "n": 8,
+   "intro": "",
+   "stem": "A red blood cell is moved from isotonic saline to distilled water. Which change is most likely?",
+   "ch": [
+    "It shrinks",
+    "It loses its cell membrane",
+    "It swells because water enters",
+    "It develops a cell wall"
+   ],
+   "key": "C",
+   "why": "<p>Distilled water is hypotonic relative to the cytoplasm, driving net water entry.</p>"
+  },
+  {
+   "n": 9,
+   "intro": "",
+   "stem": "Which cell structure plays a direct role in removing excess water from many freshwater protists?",
+   "ch": [
+    "Central vacuole of a mature plant cell",
+    "Contractile vacuole",
+    "Golgi apparatus",
+    "Mitochondrial matrix"
+   ],
+   "key": "B",
+   "why": "<p>A contractile vacuole periodically expels accumulated water.</p>"
+  },
+  {
+   "n": 10,
+   "intro": "",
+   "stem": "Which description is consistent with osmosis?",
+   "ch": [
+    "Net diffusion of water across a selectively permeable membrane down a water-potential gradient",
+    "ATP-driven pumping of water against its gradient",
+    "Movement of solutes from low to high concentration through any wall",
+    "Equal movement of all ions through the plasma membrane"
+   ],
+   "key": "A",
+   "why": "<p>Osmosis involves net water movement from higher to lower water potential.</p>"
+  },
+  {
+   "n": 11,
+   "intro": "",
+   "stem": "Which statement about an animal cell in a hypertonic solution is best supported?",
+   "ch": [
+    "It becomes turgid",
+    "It tends to lose water and decrease in volume",
+    "It necessarily bursts",
+    "Its water potential remains fixed"
+   ],
+   "key": "B",
+   "why": "<p>A relatively lower external water potential drives net water loss.</p>"
+  },
+  {
+   "n": 12,
+   "intro": "",
+   "stem": "Which is the correct SI-compatible unit used in the provided AP Biology solute-potential constant R = 0.0831?",
+   "ch": [
+    "L·bar/(mol·K)",
+    "g/(L·min)",
+    "mol/(L·K)",
+    "bar·K/(L·mol)"
+   ],
+   "key": "A",
+   "why": "<p>The stated R constant gives pressure in bars if concentration is mol/L and T is K.</p>"
+  },
+  {
+   "n": 13,
+   "intro": "",
+   "stem": "If a plant cell is initially flaccid and enters a hypotonic environment, which outcome is expected first?",
+   "ch": [
+    "Net loss of water",
+    "Net gain of water",
+    "Immediate disappearance of the cell wall",
+    "No movement of water"
+   ],
+   "key": "B",
+   "why": "<p>Water entry increases cell volume until pressure potential counters the solute-potential difference.</p>"
+  },
+  {
+   "n": 14,
+   "intro": "",
+   "stem": "Which statement distinguishes tonicity from the mere presence of dissolved particles?",
+   "ch": [
+    "Tonicity depends on the effective osmotic influence of solutes relative to a membrane",
+    "Tonicity is equal to temperature in kelvin",
+    "Tonicity is based only on solute color",
+    "Tonicity does not depend on membrane selectivity"
+   ],
+   "key": "A",
+   "why": "<p>Tonicity depends on the ability of solutes to drive persistent net water movement across the membrane.</p>"
+  },
+  {
+   "n": 15,
+   "intro": "",
+   "stem": "What is the solute potential of pure water at atmospheric pressure under the simplified AP model?",
+   "ch": [
+    "Positive",
+    "Zero",
+    "Always −1 bar",
+    "Equal to temperature"
+   ],
+   "key": "B",
+   "why": "<p>With no solute, Ψs = 0; pressure potential also equals zero for an open beaker.</p>"
+  },
+  {
+   "n": 16,
+   "intro": "",
+   "stem": "Which combination correctly identifies two components of water potential?",
+   "ch": [
+    "Pressure potential and solute potential",
+    "Temperature and salinity",
+    "Surface area and cell volume",
+    "ATP and membrane proteins"
+   ],
+   "key": "A",
+   "why": "<p>Ψ = Ψp + Ψs.</p>"
+  },
+  {
+   "n": 17,
+   "intro": "",
+   "stem": "What happens to net osmosis when two compartments have equal water potential and are connected by a water-permeable membrane?",
+   "ch": [
+    "Water molecules stop moving",
+    "No net movement of water occurs",
+    "All dissolved solutes become permeable",
+    "The compartment with more water gains more"
+   ],
+   "key": "B",
+   "why": "<p>Dynamic exchange continues but net movement is zero.</p>"
+  },
+  {
+   "n": 18,
+   "intro": "",
+   "stem": "A solution is described as hypertonic to a cell. Which meaning is correct?",
+   "ch": [
+    "It has a lower effective concentration of impermeant solute than the cell",
+    "It has the same effective osmotic concentration as the cell",
+    "It has a greater effective osmotic concentration than the cell",
+    "It has no effect on water movement"
+   ],
+   "key": "C",
+   "why": "<p>Hypertonic extracellular fluid promotes net water loss from the cell.</p>"
+  },
+  {
+   "n": 19,
+   "intro": "",
+   "stem": "An animal cell becomes crenated after a treatment. What change is most consistent with the observation?",
+   "ch": [
+    "Net water loss",
+    "Positive pressure potential from a cell wall",
+    "Production of a central vacuole",
+    "Net water gain"
+   ],
+   "key": "A",
+   "why": "<p>Crenation describes shrinkage after water loss.</p>"
+  },
+  {
+   "n": 20,
+   "intro": "",
+   "stem": "Which cell component helps plants resist lysis during net water entry?",
+   "ch": [
+    "Ribosome",
+    "Cell wall",
+    "Lysosome",
+    "Nucleolus"
+   ],
+   "key": "B",
+   "why": "<p>The relatively rigid cell wall resists excessive expansion and allows pressure potential to rise.</p>"
+  },
+  {
+   "n": 21,
+   "intro": "<h4>Questions 21–25: Shared Stimulus A</h4><p>STIMULUS A — Potato cylinders (hypothetical data). Equal-size cylinders were placed for 40 minutes in sucrose solutions. Means of percentage mass change (n = 5) were: 0.00 M, +18%; 0.10 M, +10%; 0.20 M, +3%; 0.30 M, −4%; 0.40 M, −11%. Assume negligible sucrose entry into cells during the trial.</p>",
+   "stem": "Which sucrose concentration is closest to the isotonic concentration of the potato tissue?",
+   "ch": [
+    "0.00 M",
+    "0.10 M",
+    "0.24 M",
+    "0.40 M"
+   ],
+   "key": "C",
+   "why": "<p>The zero crossing lies between 0.20 M (+3%) and 0.30 M (−4%), at approximately 0.243 M.</p>"
+  },
+  {
+   "n": 22,
+   "intro": "",
+   "stem": "Which variable is the independent variable in this investigation?",
+   "ch": [
+    "Initial cylinder length",
+    "Solution sucrose concentration",
+    "Percentage change in mass",
+    "Number of cells per cylinder"
+   ],
+   "key": "B",
+   "why": "<p>Students varied external sucrose molarity.</p>"
+  },
+  {
+   "n": 23,
+   "intro": "",
+   "stem": "Which prediction is most consistent with the results for a cylinder placed in 0.50 M sucrose for the same duration?",
+   "ch": [
+    "A positive mass change larger than +18%",
+    "A mass change close to +10%",
+    "A negative mass change",
+    "Exactly zero mass change"
+   ],
+   "key": "C",
+   "why": "<p>The trend shows increasingly negative mass changes as concentration increases beyond isotonicity.</p>"
+  },
+  {
+   "n": 24,
+   "intro": "",
+   "stem": "What additional measurement would most directly improve confidence in the reported mean mass change at each concentration?",
+   "ch": [
+    "Cell wall thickness in a different species",
+    "Mass change for additional replicate cylinders",
+    "Color of each sucrose solution",
+    "Ambient light intensity"
+   ],
+   "key": "B",
+   "why": "<p>Additional replicates quantify variability and improve estimates of the mean.</p>"
+  },
+  {
+   "n": 25,
+   "intro": "",
+   "stem": "Which graph most appropriately represents the results if the aim is to estimate the isotonic concentration?",
+   "ch": [
+    "Scatter plot with molarity on x-axis and mean percentage mass change on y-axis",
+    "Pie chart of all five molarities",
+    "Bar graph with no numerical x-axis",
+    "Histogram of the concentration labels"
+   ],
+   "key": "A",
+   "why": "<p>A scatter plot with numerical axes and an estimated fitted trend supports interpolation.</p>"
+  },
+  {
+   "n": 26,
+   "intro": "<h4>Questions 26–30: Shared Stimulus B</h4><p>STIMULUS B — Two open beakers at 25°C (298 K). Beaker X contains 0.20 M sucrose (i = 1); beaker Y contains 0.10 M NaCl, assumed completely dissociated (i = 2). Both are at atmospheric pressure, so Ψp = 0. Use R = 0.0831 L·bar·mol⁻¹·K⁻¹.</p>",
+   "stem": "Which conclusion about the solute potentials of X and Y is correct?",
+   "ch": [
+    "X is less negative than Y",
+    "X and Y have the same solute potential",
+    "Y is exactly twice as negative as X",
+    "Neither solution has a negative solute potential"
+   ],
+   "key": "B",
+   "why": "<p>iC = 0.20 M for both, so each Ψs = −4.95 bars (rounded).</p>"
+  },
+  {
+   "n": 27,
+   "intro": "",
+   "stem": "Approximately what is Ψs of beaker X?",
+   "ch": [
+    "+4.95 bars",
+    "−0.50 bars",
+    "−4.95 bars",
+    "−49.5 bars"
+   ],
+   "key": "C",
+   "why": "<p>−(1)(0.20)(0.0831)(298) = −4.95276 bars.</p>"
+  },
+  {
+   "n": 28,
+   "intro": "",
+   "stem": "If a water-permeable membrane connects the solutions and both assumptions remain valid, what is the initial net water movement?",
+   "ch": [
+    "From X to Y",
+    "From Y to X",
+    "No net water movement",
+    "Water moves only if ATP is supplied"
+   ],
+   "key": "C",
+   "why": "<p>Equal water potentials imply no net directional movement despite molecular exchange.</p>"
+  },
+  {
+   "n": 29,
+   "intro": "",
+   "stem": "If Y is diluted to 0.05 M NaCl while X is unchanged, which direction of initial net water movement is predicted?",
+   "ch": [
+    "From Y to X",
+    "From X to Y",
+    "Neither direction because both contain solute",
+    "Toward Y because it contains ions"
+   ],
+   "key": "A",
+   "why": "<p>Y becomes less negative (approximately −2.48 bars) than X (−4.95 bars); water moves from Y to X.</p>"
+  },
+  {
+   "n": 30,
+   "intro": "",
+   "stem": "Which limitation is especially important when interpreting the calculated equivalence of beakers X and Y?",
+   "ch": [
+    "The formula cannot involve absolute temperature",
+    "NaCl dissociation and activity may not behave ideally",
+    "Sucrose always crosses all lipid bilayers rapidly",
+    "The two beakers must have unequal atmospheric pressure"
+   ],
+   "key": "B",
+   "why": "<p>Complete dissociation and ideal behavior are simplifications; actual effective osmotic effects can deviate.</p>"
+  },
+  {
+   "n": 31,
+   "intro": "<h4>Questions 31–35: Shared Stimulus C</h4><p>STIMULUS C — Freshwater protists (hypothetical data). Investigators measured mean contractile-vacuole discharge frequency in identical cells: freshwater, 12 discharges/min; moderately concentrated medium, 7/min; concentrated medium, 2/min. Temperature and observation time were controlled.</p>",
+   "stem": "Which hypothesis best explains the observed pattern?",
+   "ch": [
+    "Water influx falls as the external medium becomes less hypotonic",
+    "Concentrated solutions increase water influx",
+    "Discharge frequency is independent of osmotic conditions",
+    "All vacuoles are involved primarily in photosynthesis"
+   ],
+   "key": "A",
+   "why": "<p>More external solute typically decreases the water-potential gradient driving influx.</p>"
+  },
+  {
+   "n": 32,
+   "intro": "",
+   "stem": "If the contractile vacuole is inhibited in freshwater, what is the most likely immediate result?",
+   "ch": [
+    "Reduced water accumulation in the cell",
+    "Greater risk of cell swelling",
+    "Rapid production of a cell wall",
+    "Active export of more water"
+   ],
+   "key": "B",
+   "why": "<p>Excess incoming water is not removed efficiently.</p>"
+  },
+  {
+   "n": 33,
+   "intro": "",
+   "stem": "Which comparison best isolates the effect of external osmolarity?",
+   "ch": [
+    "Different protist species in different temperatures",
+    "Same species at constant temperature and observation duration",
+    "Cells observed at different times with unknown media",
+    "Only one cell in only one condition"
+   ],
+   "key": "B",
+   "why": "<p>Holding cell type, time, and temperature constant reduces confounding factors.</p>"
+  },
+  {
+   "n": 34,
+   "intro": "",
+   "stem": "What is the percent decrease in discharge frequency from freshwater to the concentrated medium?",
+   "ch": [
+    "17%",
+    "60%",
+    "83%",
+    "500%"
+   ],
+   "key": "C",
+   "why": "<p>(12−2)/12 ×100 = 83.3%.</p>"
+  },
+  {
+   "n": 35,
+   "intro": "",
+   "stem": "Which result would most directly weaken the hypothesis that vacuole discharge responds to water influx?",
+   "ch": [
+    "Cells in the most dilute medium show the highest discharge frequency",
+    "Discharge frequency consistently remains unchanged across large osmolarity differences",
+    "Cells retain intact membranes",
+    "Temperature is held constant"
+   ],
+   "key": "B",
+   "why": "<p>A flat frequency response would undermine the proposed relationship.</p>"
+  },
+  {
+   "n": 36,
+   "intro": "<h4>Questions 36–40: Shared Stimulus D</h4><p>STIMULUS D — Plant cells (hypothetical data). Researchers record Ψs = −7 bars and Ψp = +3 bars in cell P; Ψs = −6 bars and Ψp = +1 bar in cell Q. The cells share a water-permeable boundary and the measurements are simultaneous.</p>",
+   "stem": "What is the water potential of cell P?",
+   "ch": [
+    "−10 bars",
+    "−4 bars",
+    "+4 bars",
+    "+10 bars"
+   ],
+   "key": "B",
+   "why": "<p>ΨP = +3 + (−7) = −4 bars.</p>"
+  },
+  {
+   "n": 37,
+   "intro": "",
+   "stem": "What is the water potential of cell Q?",
+   "ch": [
+    "−7 bars",
+    "−6 bars",
+    "−5 bars",
+    "+5 bars"
+   ],
+   "key": "C",
+   "why": "<p>ΨQ = +1 + (−6) = −5 bars.</p>"
+  },
+  {
+   "n": 38,
+   "intro": "",
+   "stem": "In which direction does water initially move overall?",
+   "ch": [
+    "From P to Q",
+    "From Q to P",
+    "Neither direction because P has more solute",
+    "Into both cells from the cell wall"
+   ],
+   "key": "A",
+   "why": "<p>P has the higher water potential (−4 > −5), so net movement is P to Q.</p>"
+  },
+  {
+   "n": 39,
+   "intro": "",
+   "stem": "Why is comparing solute potentials alone insufficient for predicting net flow in this scenario?",
+   "ch": [
+    "Water moves only according to cell size",
+    "Pressure potential changes the total water potential",
+    "Solute potential is always positive",
+    "Membranes prevent all water flow"
+   ],
+   "key": "B",
+   "why": "<p>Positive pressure can offset negative solute potential and change net Ψ.</p>"
+  },
+  {
+   "n": 40,
+   "intro": "",
+   "stem": "If Q acquires an additional +2 bars of pressure while its solute potential remains unchanged, what is the best prediction?",
+   "ch": [
+    "Q reaches −3 bars and net water movement reverses",
+    "Q reaches −8 bars and draws in more water",
+    "Q remains at −5 bars",
+    "P and Q must become isotonic"
+   ],
+   "key": "A",
+   "why": "<p>New ΨQ = −6 + 3 = −3 bars; water now initially moves from Q (−3) to P (−4).</p>"
+  },
+  {
+   "n": 41,
+   "intro": "",
+   "stem": "A dialysis bag contains 0.50 M sucrose and is submerged in 0.10 M sucrose. The membrane allows water but not sucrose to pass. Which outcome is predicted?",
+   "ch": [
+    "Bag gains mass",
+    "Bag loses mass",
+    "No net water movement",
+    "Sucrose moves from the bag to the bath"
+   ],
+   "key": "A",
+   "why": "<p>Water moves into the hypertonic bag.</p>"
+  },
+  {
+   "n": 42,
+   "intro": "",
+   "stem": "A cell has Ψs = −9 bars and Ψp = +5 bars; the surrounding medium has Ψ = −2 bars. Which direction does water initially move?",
+   "ch": [
+    "Into the cell",
+    "Out of the cell",
+    "No net movement",
+    "Movement cannot be predicted because Ψp is positive"
+   ],
+   "key": "A",
+   "why": "<p>Cell Ψ = −9 + 5 = −4 bars. Outside Ψ = −2 bars (higher), so water enters the cell.</p>"
+  },
+  {
+   "n": 43,
+   "intro": "",
+   "stem": "A student uses 25 instead of 298 for T in kelvin when calculating Ψs. What is the consequence?",
+   "ch": [
+    "Calculated Ψs has too small a magnitude",
+    "Calculated Ψs becomes more negative than expected",
+    "There is no effect",
+    "The pressure potential is doubled"
+   ],
+   "key": "A",
+   "why": "<p>Using 25 produces a much less negative value than the correct absolute temperature.</p>"
+  },
+  {
+   "n": 44,
+   "intro": "",
+   "stem": "A 0.40 M sucrose solution at 300 K has Ψp = 0. Approximately what is Ψ?",
+   "ch": [
+    "−9.97 bars",
+    "+9.97 bars",
+    "−0.010 bars",
+    "−99.7 bars"
+   ],
+   "key": "A",
+   "why": "<p>−(1)(0.40)(0.0831)(300) = −9.972 bars.</p>"
+  },
+  {
+   "n": 45,
+   "intro": "",
+   "stem": "Which practice best prevents surface water from distorting potato-mass measurements?",
+   "ch": [
+    "Blot each sample using the same brief procedure before weighing",
+    "Leave different volumes of solution on samples",
+    "Use different balances for each condition",
+    "Measure only the final masses"
+   ],
+   "key": "A",
+   "why": "<p>Consistent blotting minimizes variable surface-water contamination.</p>"
+  },
+  {
+   "n": 46,
+   "intro": "",
+   "stem": "In a potato experiment, a cylinder changes from 2.00 g to 2.30 g. What is its percentage mass change?",
+   "ch": [
+    "+13%",
+    "+15%",
+    "+30%",
+    "−15%"
+   ],
+   "key": "B",
+   "why": "<p>(2.30−2.00)/2.00 ×100 = +15%.</p>"
+  },
+  {
+   "n": 47,
+   "intro": "",
+   "stem": "In a potato experiment, a cylinder changes from 2.50 g to 2.00 g. What is its percentage mass change?",
+   "ch": [
+    "−20%",
+    "−25%",
+    "+20%",
+    "+25%"
+   ],
+   "key": "A",
+   "why": "<p>(2.00−2.50)/2.50 ×100 = −20%.</p>"
+  },
+  {
+   "n": 48,
+   "intro": "",
+   "stem": "An osmosis graph shows the mean and standard error at each sucrose concentration. What do error bars display?",
+   "ch": [
+    "A measure of sampling uncertainty around the means",
+    "The maximum possible cell size",
+    "Proof that all differences are significant",
+    "The exact water potential of every cell"
+   ],
+   "key": "A",
+   "why": "<p>Standard-error bars indicate precision of estimated sample means; overlap alone does not prove a statistical outcome.</p>"
+  },
+  {
+   "n": 49,
+   "intro": "",
+   "stem": "A student claims that water cannot move through an isotonic membrane. Which correction is strongest?",
+   "ch": [
+    "Water molecules move both ways while net movement is zero",
+    "Water always moves in a single direction",
+    "Only solutes can move in isotonic conditions",
+    "Cell walls are necessary for water diffusion"
+   ],
+   "key": "A",
+   "why": "<p>Isotonic equilibrium is dynamic, not absence of molecular motion.</p>"
+  },
+  {
+   "n": 50,
+   "intro": "",
+   "stem": "A cell has Ψs = −8 bars. What pressure potential would make its total Ψ equal to −3 bars?",
+   "ch": [
+    "−11 bars",
+    "+5 bars",
+    "−5 bars",
+    "+11 bars"
+   ],
+   "key": "B",
+   "why": "<p>Solve −3 = Ψp − 8; Ψp = +5 bars.</p>"
+  },
+  {
+   "n": 51,
+   "intro": "",
+   "stem": "A plant cell is exposed to a solution with lower water potential than the cell. Which change most likely occurs initially?",
+   "ch": [
+    "Turgor pressure increases",
+    "Water exits and turgor pressure decreases",
+    "Solute potential instantly becomes zero",
+    "A contractile vacuole expels water"
+   ],
+   "key": "B",
+   "why": "<p>Water loss reduces turgor and may lead to plasmolysis.</p>"
+  },
+  {
+   "n": 52,
+   "intro": "",
+   "stem": "A freshwater protist with a nonfunctional contractile vacuole is transferred to a medium isotonic to its cytosol. How should its swelling risk change?",
+   "ch": [
+    "Decrease because net osmotic influx is reduced",
+    "Increase because all water is pumped inward",
+    "Stay maximal because tonicity cannot affect water",
+    "Decrease because it develops a rigid wall"
+   ],
+   "key": "A",
+   "why": "<p>An isotonic medium minimizes net water influx.</p>"
+  },
+  {
+   "n": 53,
+   "intro": "",
+   "stem": "A solution contains 0.15 M CaCl₂ and is assumed fully dissociated. What effective solute-particle concentration should be used in an ideal Ψs calculation?",
+   "ch": [
+    "0.05 M",
+    "0.15 M",
+    "0.30 M",
+    "0.45 M"
+   ],
+   "key": "D",
+   "why": "<p>CaCl₂ produces 3 ideal dissolved particles per formula unit: iC = 3 × 0.15 = 0.45 M.</p>"
+  },
+  {
+   "n": 54,
+   "intro": "",
+   "stem": "At the same temperature and pressure, which comparison gives a more negative solute potential?",
+   "ch": [
+    "0.20 M glucose compared with 0.20 M NaCl (ideal dissociation)",
+    "0.20 M NaCl compared with 0.20 M glucose (ideal dissociation)",
+    "Both must be exactly equal",
+    "Pure water compared with either solution"
+   ],
+   "key": "B",
+   "why": "<p>Ideal 0.20 M NaCl has an effective concentration ~0.40 M, versus 0.20 M for glucose.</p>"
+  },
+  {
+   "n": 55,
+   "intro": "",
+   "stem": "What is the best way to estimate the isotonic concentration from a plotted potato-mass graph?",
+   "ch": [
+    "Find the external concentration at which the fitted curve crosses 0% mass change",
+    "Choose the largest positive mass change",
+    "Find the greatest sucrose concentration measured",
+    "Average all x-axis tick labels"
+   ],
+   "key": "A",
+   "why": "<p>Zero mass change indicates no net water exchange under the investigation assumptions.</p>"
+  },
+  {
+   "n": 56,
+   "intro": "",
+   "stem": "A student observes that plant cells become turgid in a hypotonic environment but animal cells may lyse. What best explains the difference?",
+   "ch": [
+    "Plant cells have a supportive cell wall that permits positive turgor pressure",
+    "Animal cells lack phospholipid membranes",
+    "Plant cells cannot take up water",
+    "Animal cells always have lower solute concentration"
+   ],
+   "key": "A",
+   "why": "<p>The cell wall resists expansion and makes positive hydrostatic pressure possible.</p>"
+  },
+  {
+   "n": 57,
+   "intro": "",
+   "stem": "A laboratory measures mass gain in potato samples of different starting masses. Which dependent variable most fairly compares treatments?",
+   "ch": [
+    "Final mass alone",
+    "Initial mass alone",
+    "Percent change in mass",
+    "Solution volume only"
+   ],
+   "key": "C",
+   "why": "<p>Percent mass change normalizes for unequal starting masses.</p>"
+  },
+  {
+   "n": 58,
+   "intro": "",
+   "stem": "A student plots sucrose concentration on the y-axis and percentage mass change on the x-axis. Which change most improves standard presentation of the manipulation and response?",
+   "ch": [
+    "Swap axes so molarity is on x-axis and percent mass change is on y-axis",
+    "Remove both units",
+    "Replace the plot with a pie chart",
+    "Use unconnected categories rather than numerical values"
+   ],
+   "key": "A",
+   "why": "<p>The independent concentration variable belongs on the x-axis.</p>"
+  },
+  {
+   "n": 59,
+   "intro": "",
+   "stem": "Two water-permeable compartments begin at Ψ = −6 bars and Ψ = −3 bars. Which claim is supported?",
+   "ch": [
+    "Water moves from −6 toward −3",
+    "Water moves from −3 toward −6",
+    "Water cannot move without ATP",
+    "Solute concentration alone dictates direction regardless of pressure"
+   ],
+   "key": "B",
+   "why": "<p>Net osmosis proceeds from higher (less negative) to lower (more negative) Ψ.</p>"
+  },
+  {
+   "n": 60,
+   "intro": "",
+   "stem": "Which experimental result would most directly support the role of a contractile vacuole in freshwater survival?",
+   "ch": [
+    "Disabling the vacuole causes greater swelling in fresh water than in isotonic medium",
+    "Cells lacking vacuoles always produce more ATP",
+    "Freshwater cells stop all membrane diffusion",
+    "Cells grow walls when vacuoles stop functioning"
+   ],
+   "key": "A",
+   "why": "<p>The predicted interaction of vacuole function and extracellular tonicity supports osmoregulation.</p>"
+  }
+ ],
+ "frq": "<h3>Question 1. Long FRQ 1: Potato osmosis investigation (9 points)</h3>\n<p>Five groups of identical potato cores (n = 6 per group) were submerged in different sucrose solutions for 50 min. Mean percentage changes were +16.0, +8.0, +1.5, −5.5, and −12.5 at 0.00, 0.10, 0.20, 0.30, and 0.40 M, respectively. Assume sucrose does not enter the cores appreciably.</p>\n<table>\n\n<thead>\n<tr>\n<th>Sucrose (M)</th>\n<th>Mean mass change (%)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>0.00</td>\n<td>+16.0</td>\n</tr>\n<tr>\n<td>0.10</td>\n<td>+8.0</td>\n</tr>\n<tr>\n<td>0.20</td>\n<td>+1.5</td>\n</tr>\n<tr>\n<td>0.30</td>\n<td>−5.5</td>\n</tr>\n<tr>\n<td>0.40</td>\n<td>−12.5</td>\n</tr>\n</tbody>\n</table>\n<p>(a) Identify the independent and dependent variables (2 points).</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<p>(b) Calculate the percentage mass change if one sample changed from 2.00 g to 2.16 g; show your work (2 points).</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<p>(c) Construct an appropriately labeled graph of mean percentage mass change versus molarity; plot all five data points (2 points).</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<p>(d) Estimate the isotonic concentration and explain your reasoning (2 points).</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<p>(e) Propose one improvement that would reduce measurement variation (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<p>Graphing space: use the blank area on the following page or separate graph paper.</p>\n<h3>Question 1 — Graphing Workspace</h3>\n<p>│ │</p>\n<p>│ │</p>\n<p>│ │</p>\n<p>│ │</p>\n<p>│ │</p>\n<p>│ │</p>\n<p>│ │</p>\n<p>│ │</p>\n<p>│ │</p>\n<p>│ │</p>\n<p>│ │</p>\n<p>│ │</p>\n<p>│ │</p>\n<p>│ │</p>\n<h3>Question 2. Long FRQ 2: Water potential across neighboring cells (9 points)</h3>\n<p>Two living plant cells are separated by a water-permeable interface. Cell A: Ψs = −8.0 bars, Ψp = +2.0 bars. Cell B: Ψs = −5.0 bars, Ψp = +1.0 bar. Values are instantaneous; assume solute values initially remain unchanged.</p>\n<p>(a) Calculate the water potential of each cell and state the appropriate units (3 points).</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<p>(b) Predict the initial net direction of water movement and justify the prediction (2 points).</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<p>(c) Predict how the pressure potential of cell A would initially change as water enters and explain why (2 points).</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<p>(d) If cell A pressure potential increases to +5 bars with Ψs constant, calculate its new Ψ and predict whether the original direction remains the same (2 points).</p>\n<p>________________________________________________________________________________</p>\n<p>________________________________________________________________________________</p>\n<h3>Question 3. Short FRQ 3: Contractile vacuoles (4 points)</h3>\n<p>Researchers count vacuole discharges in freshwater protists. Control cells show 10 discharges/min. After a pharmacological treatment, cells show 2 discharges/min and begin swelling. Temperature and external solution composition remain unchanged.</p>\n<p>(a) Describe the role of the contractile vacuole in freshwater protists (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(b) Calculate percentage reduction in discharge frequency (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(c) Explain why treated cells swell (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(d) Propose an appropriate control to determine whether the treatment itself affects cell health (1 point).</p>\n<p>________________________________________________________________________________</p>\n<h3>Question 4. Short FRQ 4: Comparing extracellular solutions (4 points)</h3>\n<p>At 27°C (300 K), an open beaker contains 0.15 M sucrose and another contains 0.10 M ideal, fully dissociated NaCl. Assume both have zero pressure potential and R = 0.0831 L·bar/(mol·K).</p>\n<p>(a) Calculate the solute potential of the sucrose solution (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(b) Calculate the solute potential of NaCl (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(c) Predict initial net water movement across a water-only membrane separating the beakers (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(d) Justify the prediction using water potential (1 point).</p>\n<p>________________________________________________________________________________</p>\n<h3>Question 5. Short FRQ 5: Animal cells and tonicity (4 points)</h3>\n<p>Equal volumes of an erythrocyte suspension were exposed for 10 minutes to isotonic saline, diluted saline, or concentrated saline. The cells remained viable for observation.</p>\n<p>(a) Predict the volume change in diluted saline (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(b) Predict the volume change in concentrated saline (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(c) Explain why diluted saline could cause hemolysis (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(d) Identify the purpose of isotonic saline in this design (1 point).</p>\n<p>________________________________________________________________________________</p>\n<h3>Question 6. Short FRQ 6: Plasmolysis model (4 points)</h3>\n<p>Students observe onion epidermal cells in a hypotonic solution and then in a hypertonic solution. The cell wall remains visibly intact, but the membrane retracts away from the wall in the second condition.</p>\n<p>(a) Identify the observed process in the second condition (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(b) Explain the direction of osmosis (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(c) Predict the initial change in turgor pressure (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(d) Describe an outcome if cells are returned to suitably hypotonic medium while still viable (1 point).</p>\n<p>________________________________________________________________________________</p>\n<h3>Question 7. Short FRQ 7: Evaluating a graph (4 points)</h3>\n<p>A student constructs a graph of mean percentage change in potato mass against sucrose molarity, but omits numerical units and plots a single sample at each concentration.</p>\n<p>(a) Identify one necessary addition to the graph’s axes (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(b) Explain why replication improves the investigation (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(c) Describe where the isotonic point is located on the graph (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(d) Propose how to communicate uncertainty around each plotted mean (1 point).</p>\n<p>________________________________________________________________________________</p>\n<h3>Question 8. Short FRQ 8: Osmoregulation across environments (4 points)</h3>\n<p>A freshwater protist population is transferred to a moderately hypertonic medium for a brief observation period. Investigators monitor cell volume and contractile-vacuole frequency.</p>\n<p>(a) Predict the initial net direction of water movement (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(b) Predict how contractile-vacuole discharge frequency could change (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(c) Explain why continuous water regulation contributes to homeostasis (1 point).</p>\n<p>________________________________________________________________________________</p>\n<p>(d) Identify one variable to hold constant across experimental groups (1 point).</p>\n<p>________________________________________________________________________________</p>",
+ "scoring": "<h3>FRQ 1: Long FRQ 1: Potato osmosis investigation — 9 points</h3>\n<table>\n\n<thead>\n<tr>\n<th>Part</th>\n<th>Acceptable response / scoring criterion</th>\n<th>Points</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>Independent variable: sucrose molarity.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>a</td>\n<td>Dependent variable: percentage change in potato mass.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>Formula: [(final−initial)/initial]×100.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>Correct computation: +8.0%.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>Appropriate x-/y-axis labels with units and meaningful scale.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>All five points correctly plotted; reasonable trend/line if shown.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>An estimate of approximately 0.22 M (between 0.20 and 0.30 M).</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>Uses the x-intercept/zero percentage change to justify estimate.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>e</td>\n<td>Consistent blotting, balanced replicate handling, or a justified relevant control.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<p>Scoring reminder: Award points independently, as long as the student’s reasoning is scientifically consistent. Do not give a point for a contradictory explanation.</p>\n<h3>FRQ 2: Long FRQ 2: Water potential across neighboring cells — 9 points</h3>\n<table>\n\n<thead>\n<tr>\n<th>Part</th>\n<th>Acceptable response / scoring criterion</th>\n<th>Points</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>ΨA = −8 + 2 = −6 bars.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>a</td>\n<td>ΨB = −5 + 1 = −4 bars.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>a</td>\n<td>Identifies bars as the units for both results.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>Water moves from B to A.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>B has higher Ψ (−4) than A (−6).</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>Pressure potential of A increases.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>Water entry increases hydrostatic pressure against the cell wall.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>ΨA becomes −3 bars.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>Net movement reverses to A→B because −3 is greater than −4.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<p>Scoring reminder: Award points independently, as long as the student’s reasoning is scientifically consistent. Do not give a point for a contradictory explanation.</p>\n<h3>FRQ 3: Short FRQ 3: Contractile vacuoles — 4 points</h3>\n<table>\n\n<thead>\n<tr>\n<th>Part</th>\n<th>Acceptable response / scoring criterion</th>\n<th>Points</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>Expels excess water that enters osmotically.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>(10−2)/10 ×100 = 80%.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>Water enters from the hypotonic medium but removal is impaired.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>Sham/vehicle-treated cells under identical conditions; appropriate rationale.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<p>Scoring reminder: Award points independently, as long as the student’s reasoning is scientifically consistent. Do not give a point for a contradictory explanation.</p>\n<h3>FRQ 4: Short FRQ 4: Comparing extracellular solutions — 4 points</h3>\n<table>\n\n<thead>\n<tr>\n<th>Part</th>\n<th>Acceptable response / scoring criterion</th>\n<th>Points</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>−(1)(0.15)(0.0831)(300) ≈ −3.74 bars.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>−(2)(0.10)(0.0831)(300) ≈ −4.99 bars.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>From sucrose to NaCl.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>Sucrose Ψ ≈ −3.74 is higher than NaCl Ψ ≈ −4.99.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<p>Scoring reminder: Award points independently, as long as the student’s reasoning is scientifically consistent. Do not give a point for a contradictory explanation.</p>\n<h3>FRQ 5: Short FRQ 5: Animal cells and tonicity — 4 points</h3>\n<table>\n\n<thead>\n<tr>\n<th>Part</th>\n<th>Acceptable response / scoring criterion</th>\n<th>Points</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>Cell volume increases as water enters.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>Cell volume decreases as water exits.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>Water influx may exceed the plasma membrane’s capacity to resist expansion; animal cells lack a rigid wall.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>Reference/control condition with minimal net osmotic volume change.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<p>Scoring reminder: Award points independently, as long as the student’s reasoning is scientifically consistent. Do not give a point for a contradictory explanation.</p>\n<h3>FRQ 6: Short FRQ 6: Plasmolysis model — 4 points</h3>\n<table>\n\n<thead>\n<tr>\n<th>Part</th>\n<th>Acceptable response / scoring criterion</th>\n<th>Points</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>Plasmolysis.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>Water moves out because the external environment has lower Ψ.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>Turgor pressure falls.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>Water reenters and the protoplast expands/deplasmolysis occurs.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<p>Scoring reminder: Award points independently, as long as the student’s reasoning is scientifically consistent. Do not give a point for a contradictory explanation.</p>\n<h3>FRQ 7: Short FRQ 7: Evaluating a graph — 4 points</h3>\n<table>\n\n<thead>\n<tr>\n<th>Part</th>\n<th>Acceptable response / scoring criterion</th>\n<th>Points</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>Molarity (mol/L) on x-axis and/or percentage mass change (%) on y-axis.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>Allows estimation of variation and more robust means.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>At the curve’s intersection with 0% mass change.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>Add appropriate error bars such as ±SE/SD and identify their meaning.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<p>Scoring reminder: Award points independently, as long as the student’s reasoning is scientifically consistent. Do not give a point for a contradictory explanation.</p>\n<h3>FRQ 8: Short FRQ 8: Osmoregulation across environments — 4 points</h3>\n<table>\n\n<thead>\n<tr>\n<th>Part</th>\n<th>Acceptable response / scoring criterion</th>\n<th>Points</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>Water exits the cells.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>Decrease as osmotic water influx declines.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>Prevents harmful shifts in cellular volume or internal solute balance.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>Protist species, temperature, observation duration, or a justified experimental variable.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<p>Scoring reminder: Award points independently, as long as the student’s reasoning is scientifically consistent. Do not give a point for a contradictory explanation.</p>"
+}

@@ -1,0 +1,282 @@
+{
+ "id": "u21",
+ "title": "Unit 2 Practice Set B",
+ "topic": "2.3–2.8",
+ "mcq": [
+  {
+   "n": 1,
+   "intro": "",
+   "stem": "Scientists construct spherical vesicles from phospholipids alone and measure the movement of two substances into the vesicles over five minutes. Oxygen enters readily, but magnesium ions (Mg²⁺) enter at a negligible rate. When a magnesium-selective channel protein is inserted into the vesicle membrane, Mg²⁺ enters much more rapidly. Which explanation best accounts for these observations?",
+   "ch": [
+    "The channel supplies a water-filled route that allows Mg²⁺ to avoid the nonpolar interior of the bilayer.",
+    "The channel converts Mg²⁺ into an uncharged molecule before it crosses the bilayer.",
+    "The channel causes the phospholipids to lose their hydrophobic fatty acid tails.",
+    "The channel enables the vesicle to engulf extracellular Mg²⁺ by endocytosis."
+   ],
+   "key": "A",
+   "why": "<p><strong>Why this is correct:</strong> Ions are strongly hydrated and charged, so they cross the nonpolar core of a phospholipid bilayer poorly. Selective channels provide a hydrophilic pathway for ion movement. Oxygen is small and nonpolar and therefore diffuses through the bilayer without a transport protein.</p><p><strong>Why the alternatives are incorrect:</strong> B: Channel proteins do not chemically neutralize Mg²⁺. C: Inserting a channel does not remove lipid tails. D: The synthetic vesicles are not performing endocytosis.</p>"
+  },
+  {
+   "n": 2,
+   "intro": "",
+   "stem": "A mutation replaces six nonpolar amino acids within the membrane-spanning region of an integral membrane protein with positively charged amino acids. The protein is synthesized normally. Which outcome is most likely?",
+   "ch": [
+    "The protein will become more stable because charged residues bind strongly to phospholipid tails.",
+    "The protein will become less stable within the membrane because charged residues interact unfavorably with its hydrophobic interior.",
+    "The protein will dissolve the membrane by converting phospholipids into carbohydrates.",
+    "The protein will be transported through the phospholipid bilayer without interacting with lipids."
+   ],
+   "key": "B",
+   "why": "<p><strong>Why this is correct:</strong> The core of the plasma membrane consists mainly of nonpolar hydrocarbon tails. Membrane-spanning surfaces of many integral proteins therefore contain nonpolar amino acid side chains. Introducing multiple charged residues into this environment can destabilize membrane insertion or folding.</p><p><strong>Why the alternatives are incorrect:</strong> A: Hydrocarbon tails are nonpolar. C: Amino acid substitutions do not convert lipids to carbohydrates. D: Integral proteins interact with surrounding membrane lipids.</p>"
+  },
+  {
+   "n": 3,
+   "intro": "",
+   "stem": "<p>Researchers compare the mobility of fluorescently tagged phospholipids in artificial membranes with and without cholesterol. Greater fluorescence recovery after photobleaching indicates greater lateral movement of lipids. The results are shown below. Which claim is best supported by the data?</p><table>\n\n<thead>\n<tr>\n<th><strong>Temperature</strong></th>\n<th><strong>With cholesterol: recovery (%)</strong></th>\n<th><strong>Without cholesterol: recovery (%)</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>10°C</td>\n<td>52</td>\n<td>21</td>\n</tr>\n<tr>\n<td>40°C</td>\n<td>68</td>\n<td>88</td>\n</tr>\n</tbody>\n</table><p>Data are hypothetical and created for this original practice question.</p>",
+   "ch": [
+    "Cholesterol makes the membrane completely rigid at every temperature.",
+    "Cholesterol increases membrane permeability to all dissolved substances.",
+    "Cholesterol moderates lipid mobility, limiting tight packing at low temperatures and excessive movement at high temperatures.",
+    "Cholesterol is found only on the outer surface of artificial membranes."
+   ],
+   "key": "C",
+   "why": "<p><strong>Why this is correct:</strong> At 10°C, cholesterol-containing membranes show more lipid movement than cholesterol-free membranes, consistent with cholesterol preventing tight phospholipid packing. At 40°C, cholesterol-containing membranes show less movement than cholesterol-free membranes, consistent with cholesterol restricting excessive motion. The data support a buffering effect on fluidity.</p><p><strong>Why the alternatives are incorrect:</strong> A: Both membranes show measurable recovery. B: Permeability was not measured. D: Neither the data nor cholesterol structure supports that claim.</p>"
+  },
+  {
+   "n": 4,
+   "intro": "",
+   "stem": "A researcher uses an enzyme to remove the cell walls from living leaf cells while preserving the plasma membranes. The resulting protoplasts continue to exclude a large, membrane-impermeant fluorescent dye added to the surrounding solution. Which conclusion is best supported?",
+   "ch": [
+    "Cell walls are the only structures that prevent dye molecules from entering plant cells.",
+    "Plant protoplasts must have synthesized new cell walls during the experiment.",
+    "The dye is necessarily toxic to all plant cells.",
+    "The plasma membrane provides the selective barrier that excludes this dye even after the cell wall is removed."
+   ],
+   "key": "D",
+   "why": "<p><strong>Why this is correct:</strong> Removal of the cell wall leaves the selectively permeable plasma membrane intact. If the dye remains outside viable protoplasts, the cell wall is not required for the observed exclusion. The result directly supports a membrane-based permeability barrier.</p><p><strong>Why the alternatives are incorrect:</strong> A: Wall removal did not permit entry. B: No new wall formation is indicated. C: Dye toxicity was not investigated.</p>"
+  },
+  {
+   "n": 5,
+   "intro": "",
+   "stem": "Two experimental compounds have the same approximate molecular mass. Compound P is uncharged and nonpolar; compound Q carries a permanent negative charge. Both are added at equal concentrations to opposite sides of identical protein-free phospholipid bilayers. Which prediction is most consistent with membrane structure?",
+   "ch": [
+    "Compound P will cross the bilayer more rapidly than compound Q.",
+    "Compound Q will cross more rapidly because the phospholipid heads are polar.",
+    "Both compounds must be actively pumped across the bilayer.",
+    "Neither compound can move across the bilayer unless vesicles form."
+   ],
+   "key": "A",
+   "why": "<p><strong>Why this is correct:</strong> Nonpolar molecules can partition into and diffuse across the hydrophobic bilayer core more readily than charged molecules of similar size. A charged compound encounters a substantial energetic barrier in the hydrocarbon region.</p><p><strong>Why the alternatives are incorrect:</strong> B: Polar heads do not eliminate the hydrophobic barrier. C: Passive transport of P does not require ATP. D: Vesicle formation is not necessary for simple diffusion.</p>"
+  },
+  {
+   "n": 6,
+   "intro": "",
+   "stem": "Cells contain a membrane protein that transports an uncharged solute, T. The concentration of T is 18 mM outside the cells and 3 mM inside. The inward transport rate is nearly unchanged when cellular ATP production is temporarily inhibited, but falls to nearly zero when the membrane protein is blocked. Which mechanism best explains the inward movement?",
+   "ch": [
+    "ATP-driven primary active transport",
+    "Facilitated diffusion through a membrane protein",
+    "Simple diffusion directly through phospholipids without protein participation",
+    "Exocytosis of solute T"
+   ],
+   "key": "B",
+   "why": "<p><strong>Why this is correct:</strong> The solute moves down its concentration gradient, transport depends on a membrane protein, and ATP inhibition does not substantially affect the rate. These observations identify facilitated diffusion. The protein is necessary but does not need to hydrolyze ATP.</p><p><strong>Why the alternatives are incorrect:</strong> A: ATP-dependent transport should be sensitive to energy inhibition. C: Blocking the protein stops the movement. D: Exocytosis moves material out of cells in vesicles.</p>"
+  },
+  {
+   "n": 7,
+   "intro": "",
+   "stem": "An algal cell accumulates a neutral nutrient to an internal concentration of 36 mM even though the surrounding water contains only 2 mM. After researchers inhibit ATP production, further net accumulation stops. Which interpretation is best supported?",
+   "ch": [
+    "The nutrient entered only by osmosis.",
+    "The nutrient moved into the cell down its concentration gradient.",
+    "Accumulation requires an energy-dependent transport process that can move nutrient against its concentration gradient.",
+    "The nutrient entered by simple diffusion and became concentrated because the plasma membrane disappeared."
+   ],
+   "key": "C",
+   "why": "<p><strong>Why this is correct:</strong> Concentrating a solute inside a cell above its external concentration requires transport against its concentration gradient, directly or indirectly powered by cellular energy. The loss of accumulation following ATP inhibition supports an energy-dependent mechanism.</p><p><strong>Why the alternatives are incorrect:</strong> A: Osmosis refers to net water movement. B: Inward accumulation occurs against the concentration gradient. D: Membrane loss is not indicated and would not sustain selective concentration.</p>"
+  },
+  {
+   "n": 8,
+   "intro": "",
+   "stem": "A cultured animal cell maintains a low cytosolic Na⁺ concentration and a high cytosolic K⁺ concentration using an ATP-dependent membrane pump. A drug selectively blocks the pump while existing ion leak channels remain open. Which short-term change is most likely?",
+   "ch": [
+    "Cytosolic Na⁺ decreases and cytosolic K⁺ increases.",
+    "Both cytosolic Na⁺ and K⁺ immediately become zero.",
+    "The plasma membrane becomes freely permeable to proteins.",
+    "Cytosolic Na⁺ increases and cytosolic K⁺ decreases as the maintained gradients dissipate."
+   ],
+   "key": "D",
+   "why": "<p><strong>Why this is correct:</strong> The sodium-potassium pump normally exports Na⁺ and imports K⁺ using ATP. When pumping stops but leak pathways remain, Na⁺ tends to enter and K⁺ tends to leave down their respective electrochemical gradients. As a result, the concentration differences gradually diminish.</p><p><strong>Why the alternatives are incorrect:</strong> A: This is opposite to the expected change. B: Ion concentrations do not instantly vanish. C: Pump inhibition does not make membranes freely permeable to proteins.</p>"
+  },
+  {
+   "n": 9,
+   "intro": "",
+   "stem": "<p>Researchers insert a glucose carrier into artificial membranes and measure glucose influx at several external glucose concentrations. The internal glucose concentration is kept very low. Which explanation best accounts for the trend?</p><table>\n\n<thead>\n<tr>\n<th><strong>External glucose (mM)</strong></th>\n<th><strong>Influx rate (arbitrary units)</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>0.5</td>\n<td>1.9</td>\n</tr>\n<tr>\n<td>1.0</td>\n<td>3.4</td>\n</tr>\n<tr>\n<td>2.0</td>\n<td>5.1</td>\n</tr>\n<tr>\n<td>4.0</td>\n<td>5.8</td>\n</tr>\n<tr>\n<td>8.0</td>\n<td>6.0</td>\n</tr>\n</tbody>\n</table><p>Data are hypothetical and created for this original practice question.</p>",
+   "ch": [
+    "The carrier molecules are destroyed whenever glucose concentration exceeds 2 mM.",
+    "Every glucose molecule crosses the membrane by endocytosis.",
+    "The number of available carrier proteins limits the rate as more binding sites become occupied.",
+    "Glucose influx must increase linearly forever because membrane proteins cannot become saturated."
+   ],
+   "key": "C",
+   "why": "<p><strong>Why this is correct:</strong> Influx rises quickly at low external glucose concentrations but approaches a maximum near 6 units as the concentration increases. This plateau is characteristic of a limited number of transport proteins cycling at a maximum rate. It is consistent with carrier-mediated facilitated diffusion.</p><p><strong>Why the alternatives are incorrect:</strong> A: There is no evidence that carriers are destroyed. B: A saturating carrier assay does not imply endocytosis. D: The measured rate clearly deviates from indefinite linear increase.</p>"
+  },
+  {
+   "n": 10,
+   "intro": "",
+   "stem": "A scientist proposes that a new hydrophobic signaling molecule requires a transport protein to enter cells. In an experiment, the molecule readily moves into artificial phospholipid vesicles that contain no proteins. Which conclusion most directly follows?",
+   "ch": [
+    "The observation challenges the claim that a membrane protein is required for entry.",
+    "The molecule must have been carried into the vesicles by ATP-dependent pumps.",
+    "The vesicles must have synthesized transport proteins during the experiment.",
+    "Hydrophobic molecules cannot interact with the nonpolar part of a membrane."
+   ],
+   "key": "A",
+   "why": "<p><strong>Why this is correct:</strong> Movement across a protein-free phospholipid bilayer demonstrates that this molecule can cross without a transport protein under the experimental conditions. Hydrophobic substances often dissolve in the bilayer and diffuse passively.</p><p><strong>Why the alternatives are incorrect:</strong> B and C: Protein-free artificial vesicles lack the described pumps and synthetic machinery. D: Hydrophobic molecules interact favorably with the nonpolar bilayer interior.</p>"
+  },
+  {
+   "n": 11,
+   "intro": "",
+   "stem": "A permeable membrane separates two compartments containing the same concentration of a small uncharged solute. Scientists add a tiny quantity of radioactive solute to the left compartment without measurably changing its total solute concentration. Radioactivity subsequently appears on both sides. Which statement best describes what happens at equilibrium?",
+   "ch": [
+    "All solute movement stops once the concentrations are equal.",
+    "Individual solute molecules continue to move in both directions, but there is no net movement of solute.",
+    "Only the labeled solute molecules move through the membrane.",
+    "ATP is required to keep the concentration of solute equal on both sides."
+   ],
+   "key": "B",
+   "why": "<p><strong>Why this is correct:</strong> Diffusion is driven by the random thermal movement of particles. When concentrations are equal, molecules continue crossing the membrane in both directions at equal average rates, producing no net flux. A radioactive tracer can reveal this ongoing exchange.</p><p><strong>Why the alternatives are incorrect:</strong> A: Equal concentrations do not mean molecules stop moving. C: Labeling does not give solute a unique transport mechanism. D: Equal concentrations do not require ATP in this passive model.</p>"
+  },
+  {
+   "n": 12,
+   "intro": "",
+   "stem": "Healthy plant epidermal cells are transferred from a dilute sucrose solution to a concentrated sucrose solution whose solutes do not readily cross the plasma membrane. After several minutes, the cell membrane pulls away from parts of the cell wall. Which process most directly causes this observation?",
+   "ch": [
+    "Net entry of water causes greater turgor pressure.",
+    "Active transport moves cellulose molecules out of the cell.",
+    "Osmosis causes a net loss of water from the cells into the hypertonic surrounding solution.",
+    "The cell wall contracts because it has dissolved into the sucrose solution."
+   ],
+   "key": "C",
+   "why": "<p><strong>Why this is correct:</strong> A hypertonic external solution has lower water potential than the cell contents. Water leaves through the selectively permeable membrane, reducing cell volume and turgor. The plasma membrane can separate from the relatively rigid cell wall, a phenomenon known as plasmolysis.</p><p><strong>Why the alternatives are incorrect:</strong> A: Net water entry would increase turgor, not cause plasmolysis. B: Cellulose export is not responsible. D: An intact cell wall does not need to dissolve for plasmolysis to occur.</p>"
+  },
+  {
+   "n": 13,
+   "intro": "",
+   "stem": "A mammalian red blood cell has an intracellular osmolarity of approximately 300 mOsm/L. It is placed in a 150 mOsm/L solution containing a solute that cannot readily cross its membrane. Assume that water can cross the membrane. What is the most likely initial response?",
+   "ch": [
+    "The cell loses water and becomes crenated.",
+    "The cell remains unchanged because both environments contain water.",
+    "The cell actively transports all intracellular solutes outside.",
+    "The cell gains water and swells because the surrounding solution is hypotonic."
+   ],
+   "key": "D",
+   "why": "<p><strong>Why this is correct:</strong> The extracellular solution contains fewer osmotically effective solute particles and therefore has higher water potential. Water moves into the red blood cell by osmosis. Without a rigid cell wall, the cell may swell and could eventually lyse if the osmotic gradient is sufficiently strong.</p><p><strong>Why the alternatives are incorrect:</strong> A: Water loss would occur in a hypertonic solution. B: Equal presence of water does not mean equal water potential. C: There is no evidence of bulk active solute export.</p>"
+  },
+  {
+   "n": 14,
+   "intro": "",
+   "stem": "Three identical artificial cells contain 0.20 M sucrose. Their membranes allow water, but not sucrose, to pass. They are placed separately into solutions containing 0.10 M, 0.20 M, or 0.40 M sucrose. Which prediction correctly describes the initial net movement of water?",
+   "ch": [
+    "The cell in 0.10 M gains water; the cell in 0.20 M has no net water movement; the cell in 0.40 M loses water.",
+    "All three cells gain water because sucrose does not cross the membrane.",
+    "The cell in 0.10 M loses water, while the cell in 0.40 M gains water.",
+    "All three cells have no net water movement because water diffuses equally in every solution."
+   ],
+   "key": "A",
+   "why": "<p><strong>Why this is correct:</strong> Water moves toward the compartment with the higher concentration of nonpenetrating solute (lower water potential). The artificial cell gains water in 0.10 M sucrose, experiences no net water movement in 0.20 M, and loses water in 0.40 M.</p><p><strong>Why the alternatives are incorrect:</strong> B: Sucrose impermeability establishes, rather than removes, osmotic differences. C: The predicted directions are reversed. D: Only the isotonic treatment has no net osmotic flux initially.</p>"
+  },
+  {
+   "n": 15,
+   "intro": "",
+   "stem": "<p>A freshwater protist uses a contractile vacuole to expel excess water. Researchers measure average vacuole contractions per minute under three external osmolarities. Which explanation best accounts for the pattern?</p><table>\n\n<thead>\n<tr>\n<th><strong>External osmolarity (mOsm/L)</strong></th>\n<th><strong>Mean contractions per minute</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>10</td>\n<td>12</td>\n</tr>\n<tr>\n<td>60</td>\n<td>7</td>\n</tr>\n<tr>\n<td>180</td>\n<td>2</td>\n</tr>\n</tbody>\n</table><p>Data are hypothetical and created for this original practice question.</p>",
+   "ch": [
+    "As the external osmolarity increases, water must enter more rapidly by osmosis.",
+    "The protist uses its contractile vacuole to pump sucrose molecules out of the cytoplasm.",
+    "As the external solution becomes less hypotonic, the rate of osmotic water entry decreases.",
+    "The data show that water crosses the protist membrane only by active transport."
+   ],
+   "key": "C",
+   "why": "<p><strong>Why this is correct:</strong> The most dilute environment produces the largest inward osmotic water gradient and therefore the highest need to expel excess water. As external osmolarity increases, the osmotic gradient becomes smaller, and the contractile vacuole contracts less frequently.</p><p><strong>Why the alternatives are incorrect:</strong> A: The trend predicts less, not more, net water entry. B: Contractile vacuoles primarily expel water. D: Osmosis is passive even though vacuole function uses energy.</p>"
+  },
+  {
+   "n": 16,
+   "intro": "",
+   "stem": "Two open vertical tubes are connected at the bottom by a membrane permeable to water but impermeable to sucrose. Initially, both tubes have the same liquid height. The left tube contains 0.05 M sucrose and the right tube contains 0.20 M sucrose. Which change is expected before hydrostatic pressure balances the osmotic driving force?",
+   "ch": [
+    "The liquid level on the left rises because sucrose diffuses into the left tube.",
+    "The liquid level on the right rises because water initially moves toward the side with higher sucrose concentration.",
+    "Both liquid levels immediately become identical because the membrane is impermeable to sucrose.",
+    "Water moves from the right tube to the left tube because the right solution has lower water potential."
+   ],
+   "key": "B",
+   "why": "<p><strong>Why this is correct:</strong> Water has a net tendency to move from the dilute sucrose solution (higher water potential) into the concentrated sucrose solution (lower water potential). The right-hand fluid level initially increases. The movement eventually slows as the resulting pressure difference opposes the osmotic gradient.</p><p><strong>Why the alternatives are incorrect:</strong> A: Sucrose is not membrane-permeable. C: An osmotic gradient exists at the start. D: The stated direction is opposite the water-potential gradient.</p>"
+  },
+  {
+   "n": 17,
+   "intro": "",
+   "stem": "At a particular moment, a plant cell has a solute potential (Ψs) of −6.0 bar and a pressure potential (Ψp) of +2.0 bar. The surrounding soil solution has a water potential of −2.0 bar. Use Ψ = Ψs + Ψp. Which statement correctly predicts the initial net movement of water?",
+   "ch": [
+    "The cell has Ψ = −8.0 bar, so water leaves the cell.",
+    "The cell has Ψ = +4.0 bar, so water leaves the cell.",
+    "The cell has Ψ = −4.0 bar, so water leaves the cell.",
+    "The cell has Ψ = −4.0 bar, so water enters the cell."
+   ],
+   "key": "D",
+   "why": "<p><strong>Why this is correct:</strong> The cell water potential is Ψ = −6.0 + 2.0 = −4.0 bar. Water moves from higher water potential (soil: −2.0 bar) to lower water potential (cell: −4.0 bar), so the initial net flow is into the cell.</p><p><strong>Why the alternatives are incorrect:</strong> A: Pressure potential is added, not subtracted. B: −6 + 2 is not +4. C: The water-potential gradient is toward, not away from, the cell.</p>"
+  },
+  {
+   "n": 18,
+   "intro": "",
+   "stem": "<p>Four equal-sized plant tissue cylinders are placed for the same amount of time into different sucrose solutions. The percentage change in their masses is shown below. Assuming the trend is approximately linear near the isotonic point, which sucrose concentration is the best estimate of the tissue’s isotonic concentration?</p><table>\n\n<thead>\n<tr>\n<th><strong>Sucrose concentration (M)</strong></th>\n<th><strong>Mean change in mass (%)</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>0.15</td>\n<td>+5.0</td>\n</tr>\n<tr>\n<td>0.25</td>\n<td>+2.0</td>\n</tr>\n<tr>\n<td>0.35</td>\n<td>−2.0</td>\n</tr>\n<tr>\n<td>0.45</td>\n<td>−5.0</td>\n</tr>\n</tbody>\n</table><p>Data are hypothetical and created for this original practice question.</p>",
+   "ch": [
+    "0.15 M",
+    "0.25 M",
+    "0.30 M",
+    "0.45 M"
+   ],
+   "key": "C",
+   "why": "<p><strong>Why this is correct:</strong> At the isotonic concentration, the mean percentage mass change is approximately zero. The mass change changes from +2.0% at 0.25 M to −2.0% at 0.35 M. Linear interpolation places the zero crossing halfway between, at 0.30 M.</p><p><strong>Why the alternatives are incorrect:</strong> A and B: Both tested solutions caused mass gain. D: This solution caused a substantial mass loss.</p>"
+  },
+  {
+   "n": 19,
+   "intro": "",
+   "stem": "Researchers fluorescently label a population of membrane proteins in a living cell, then briefly bleach a small circular region of its plasma membrane. Over the next minute, fluorescence returns to the bleached region even when new protein synthesis is blocked. Which conclusion is best supported?",
+   "ch": [
+    "Existing membrane proteins can move laterally within the plane of the membrane.",
+    "Plasma membrane proteins are fixed permanently to individual phospholipids.",
+    "The plasma membrane is composed exclusively of proteins and contains no lipids.",
+    "The cell replaces the entire plasma membrane during each minute."
+   ],
+   "key": "A",
+   "why": "<p><strong>Why this is correct:</strong> Recovery of fluorescence in a bleached membrane region while new protein synthesis is inhibited is consistent with previously labeled proteins moving laterally into that region. The result supports the fluid mosaic model of cell membranes.</p><p><strong>Why the alternatives are incorrect:</strong> B: Immobile proteins could not explain recovery by lateral movement. C: Phospholipids remain a major membrane component. D: Whole-membrane replacement is not supported.</p>"
+  },
+  {
+   "n": 20,
+   "intro": "",
+   "stem": "Cells are incubated with a large protein that binds a specific surface receptor. Microscopy reveals many protein–receptor complexes inside membrane-bound vesicles. A treatment that prevents vesicle formation leaves receptor binding unchanged but greatly reduces protein internalization. Which transport process is most directly affected?",
+   "ch": [
+    "Simple diffusion through the phospholipid bilayer",
+    "Receptor-mediated endocytosis",
+    "Osmosis through aquaporins",
+    "Facilitated diffusion through an ion channel"
+   ],
+   "key": "B",
+   "why": "<p><strong>Why this is correct:</strong> Large extracellular proteins bound to receptors can be internalized when the membrane invaginates and forms vesicles. Unchanged receptor binding with decreased internalization after inhibiting vesicle formation specifically implicates receptor-mediated endocytosis.</p><p><strong>Why the alternatives are incorrect:</strong> A: Large proteins do not generally cross directly through the lipid core. C: Osmosis moves water, not protein cargo. D: Ion channels do not transport large proteins in vesicles.</p>"
+  },
+  {
+   "n": 21,
+   "intro": "",
+   "stem": "A student prepares a 0.20 M sucrose solution at 25°C in an open beaker. For sucrose, i = 1.0. Using Ψs = −iCRT and R = 0.0831 L·bar·mol⁻¹·K⁻¹, what is the approximate water potential of the solution? Assume Ψp = 0 and T = 298 K.",
+   "ch": [
+    "+5.0 bar",
+    "−0.05 bar",
+    "−50 bar",
+    "−5.0 bar"
+   ],
+   "key": "D",
+   "why": "<p><strong>Why this is correct:</strong> Because the solution is in an open beaker, Ψp = 0 and Ψ = Ψs. Substituting gives Ψ = −(1.0)(0.20 mol/L)(0.0831 L·bar·mol⁻¹·K⁻¹)(298 K) = −4.95 bar, approximately −5.0 bar.</p><p><strong>Why the alternatives are incorrect:</strong> A: Solute potential of a solution is negative. B: This is off by a factor of approximately 100. C: This is off by a factor of approximately 10.</p>"
+  }
+ ],
+ "frq": "",
+ "scoring": ""
+}

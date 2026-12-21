@@ -1,0 +1,451 @@
+{
+ "id": "u34",
+ "title": "Unit 2 Practice Set C",
+ "topic": "Unit 2",
+ "mcq": [
+  {
+   "n": 1,
+   "intro": "",
+   "stem": "A genetically modified root cell releases unusually large amounts of a protein that binds iron ions in the soil. Researchers observe an expansion of flattened, ribosome-studded membranes and stacks of processing sacs. Which change would most directly reduce release of this protein?",
+   "ch": [
+    "Inhibition of vesicle movement from the Golgi apparatus to the cell surface",
+    "Disruption of the mitochondrial matrix enzymes involved in respiration",
+    "Removal of starch grains from the amyloplasts",
+    "An increase in the production of phospholipids by smooth ER"
+   ],
+   "key": "A",
+   "why": "<p>Exported proteins are synthesized on ribosomes associated with the rough ER, processed in the Golgi, and secreted by vesicle fusion. Blocking the final vesicular transport step directly impedes release.</p>"
+  },
+  {
+   "n": 2,
+   "intro": "",
+   "stem": "A photosynthetic alga is exposed to an inhibitor that selectively blocks an enzyme in the chloroplast stroma but leaves the thylakoid membranes intact. Which process will be affected most directly?",
+   "ch": [
+    "Light absorption by chlorophyll pigments",
+    "Carbon fixation into organic molecules",
+    "Diffusion of oxygen out of the cytoplasm",
+    "Synthesis of phospholipids in the smooth ER"
+   ],
+   "key": "B",
+   "why": "<p>The Calvin cycle, including carbon fixation, occurs in the stroma. Thylakoids house the light reactions, which may initially remain functional.</p>"
+  },
+  {
+   "n": 3,
+   "intro": "",
+   "stem": "Two cultures of yeast cells have equal amounts of mitochondrial electron-transport proteins. In culture X, these proteins are distributed over a reduced area of inner mitochondrial membrane. Which prediction best follows?",
+   "ch": [
+    "Culture X will synthesize more ATP because fewer cristae reduce resistance to diffusion.",
+    "Culture X will fix more carbon because the mitochondrial matrix is larger.",
+    "Culture X may have lower aerobic ATP-producing capacity because less inner membrane is available for oxidative phosphorylation.",
+    "Culture X will lose the ability to synthesize proteins because it has fewer nuclear ribosomes."
+   ],
+   "key": "C",
+   "why": "<p>Electron-transport complexes and ATP synthase are embedded in the inner mitochondrial membrane. Reduced membrane area can limit the capacity for oxidative phosphorylation when other factors are held constant.</p>"
+  },
+  {
+   "n": 4,
+   "intro": "",
+   "stem": "Investigators isolate a bacterium that exports a small toxic compound through a membrane transporter. The transporter is encoded by a gene on its chromosome. Where must the functional transporter ultimately be located?",
+   "ch": [
+    "Within a membrane-bound nucleus",
+    "In the Golgi apparatus",
+    "In a mitochondrial crista",
+    "In the bacterial plasma membrane"
+   ],
+   "key": "D",
+   "why": "<p>Bacteria possess a plasma membrane containing transport proteins, but do not have a membrane-bound nucleus, Golgi complex, or mitochondria.</p>"
+  },
+  {
+   "n": 5,
+   "intro": "",
+   "stem": "An intracellular photosynthetic organelle contains its own DNA. Sequence comparisons show that several of its genes group more closely with cyanobacterial genes than with genes in the host nucleus. Which conclusion is best supported?",
+   "ch": [
+    "The organelle likely shares an evolutionary ancestor with cyanobacteria.",
+    "The organelle formed spontaneously from the host cell wall.",
+    "All proteins in the organelle are synthesized by host-cell ribosomes.",
+    "The organelle can function independently of the host under all conditions."
+   ],
+   "key": "A",
+   "why": "<p>Molecular similarity and phylogenetic relationships provide specific evidence for the cyanobacterial ancestry of plastids; the data do not imply complete independence.</p>"
+  },
+  {
+   "n": 6,
+   "intro": "",
+   "stem": "A secretory cell continues to synthesize acidic digestive enzymes, but a treatment blocks their sorting into functional lysosomes. The enzymes are still modified in the Golgi apparatus. In which compartment would a buildup be most likely early in the treatment?",
+   "ch": [
+    "Nucleolus",
+    "Golgi-derived transport compartments",
+    "Mitochondrial matrix",
+    "Chloroplast thylakoid space"
+   ],
+   "key": "B",
+   "why": "<p>Lysosomal hydrolases pass through the ER and Golgi and must be sorted into lysosome-bound compartments. Disrupted sorting can cause accumulation along this route.</p>"
+  },
+  {
+   "n": 7,
+   "intro": "",
+   "stem": "Researchers briefly label newly made hydrolase proteins and then measure fluorescence in subcellular fractions. At 6 minutes, most label is in the rough ER; at 18 minutes, most is in the Golgi; at 55 minutes, most is in a digestive compartment. Which interpretation is most consistent with the pattern?",
+   "ch": [
+    "The hydrolases are translated exclusively by free ribosomes and remain in the cytosol.",
+    "The hydrolases are converted into lipids during Golgi processing.",
+    "The hydrolases move through the endomembrane pathway to lysosomes.",
+    "The nucleus transports these proteins directly across the plasma membrane."
+   ],
+   "key": "C",
+   "why": "<p>Sequential changes in the location of labeled protein support passage through rough ER, Golgi, and lysosomes.</p>"
+  },
+  {
+   "n": 8,
+   "intro": "",
+   "stem": "A scientist compares two otherwise similar mammalian cells. Cell A produces large quantities of an extracellular peptide signal; cell B produces a lipid-derived hormone. Which difference is most likely?",
+   "ch": [
+    "Cell A lacks a Golgi apparatus, whereas cell B has one.",
+    "Cell B has a cell wall, whereas cell A has none.",
+    "Cell A has no mitochondria because protein production is anaerobic.",
+    "Cell A has more rough ER, whereas cell B has more smooth ER."
+   ],
+   "key": "D",
+   "why": "<p>Rough ER participates in synthesis of secreted proteins; smooth ER has a prominent role in lipid and steroid synthesis.</p>"
+  },
+  {
+   "n": 9,
+   "intro": "",
+   "stem": "A cell releases an extracellular matrix protein. A mutation prevents newly formed transport vesicles from budding from the rough ER. Which observation would most directly support the proposed defect?",
+   "ch": [
+    "The protein accumulates within the rough ER rather than appearing in the Golgi apparatus.",
+    "The protein accumulates in the extracellular fluid immediately after translation.",
+    "The protein is synthesized exclusively in the mitochondrion.",
+    "The number of phospholipids in the plasma membrane immediately doubles."
+   ],
+   "key": "A",
+   "why": "<p>If ER-to-Golgi export is interrupted, newly synthesized cargo is retained within the ER rather than progressing into Golgi cisternae.</p>"
+  },
+  {
+   "n": 10,
+   "intro": "",
+   "stem": "Microscopy reveals that a single-celled organism has a plasma membrane, a peptidoglycan-containing wall, ribosomes, and DNA in a nucleoid region. Which additional observation is most consistent with the organism being bacterial?",
+   "ch": [
+    "A nucleus bounded by two membranes",
+    "Translation occurring in the cytoplasm",
+    "Chloroplasts inherited from an endosymbiont",
+    "A Golgi apparatus that modifies proteins"
+   ],
+   "key": "B",
+   "why": "<p>Bacterial ribosomes synthesize proteins in the cytoplasm and bacteria lack the membrane-bound organelles listed in the distractors.</p>"
+  },
+  {
+   "n": 11,
+   "intro": "",
+   "stem": "Three artificial membrane vesicles contain the same concentration of a nondiffusible protein. Each is immersed in a solution with different concentrations of the same impermeant sugar: 0.10 M, 0.30 M, and 0.50 M. Which measurement would best reveal the effect of external solute concentration on water movement?",
+   "ch": [
+    "Number of ribosomes per vesicle",
+    "DNA content of the external solution",
+    "Change in vesicle volume over a fixed interval",
+    "Rate of electron transport in the vesicle"
+   ],
+   "key": "C",
+   "why": "<p>Water movement through a semipermeable membrane changes vesicle volume. External impermeant solute concentration is the independent variable.</p>"
+  },
+  {
+   "n": 12,
+   "intro": "",
+   "stem": "Two spherical cells have identical membrane composition. Cell P has a radius of 3 µm and cell Q has a radius of 6 µm. Which statement correctly compares their surface-area-to-volume ratios?",
+   "ch": [
+    "Cell Q has twice the ratio of cell P.",
+    "The two cells have identical ratios.",
+    "Cell Q has four times the ratio of cell P.",
+    "Cell P has twice the ratio of cell Q."
+   ],
+   "key": "D",
+   "why": "<p>For a sphere, SA:V = 3/r. Cell P has 1 µm⁻¹ and cell Q has 0.5 µm⁻¹, so P has twice the ratio.</p>"
+  },
+  {
+   "n": 13,
+   "intro": "",
+   "stem": "Researchers compare equal-sized animal cells with and without a functional aquaporin gene. Both groups are placed in the same moderately hypotonic solution. The membranes remain intact. Which observation would most directly demonstrate the effect of aquaporin loss?",
+   "ch": [
+    "The mutant cells swell more slowly than control cells.",
+    "The mutant cells show net movement of water from low solute to high solute concentration in the opposite direction.",
+    "The mutant cells can no longer undergo passive diffusion of oxygen.",
+    "The control cells must hydrolyze ATP each time a water molecule enters."
+   ],
+   "key": "A",
+   "why": "<p>Aquaporins increase membrane permeability to water, altering the rate of osmosis but not the direction imposed by a water-potential gradient.</p>"
+  },
+  {
+   "n": 14,
+   "intro": "",
+   "stem": "A membrane permits water movement but not the dissolved sucrose. Compartment M contains 0.20 M sucrose and compartment N contains 0.80 M sucrose at the same temperature and pressure. What is the predicted initial net movement?",
+   "ch": [
+    "Water from N to M because N contains more dissolved particles",
+    "Water from M to N because N has a lower solute potential",
+    "Sucrose from N to M through the membrane",
+    "No net water movement because sucrose cannot cross"
+   ],
+   "key": "B",
+   "why": "<p>At equal pressure, the higher sucrose concentration has the more negative solute potential; water moves from M to N.</p>"
+  },
+  {
+   "n": 15,
+   "intro": "",
+   "stem": "Identical plant-tissue cylinders are immersed in a series of nonpenetrating solute solutions. Mean percent mass changes are +8% at 0.20 M, +2% at 0.35 M, −2% at 0.45 M, and −7% at 0.60 M. Which concentration is the best estimate of the isotonic point?",
+   "ch": [
+    "0.20 M",
+    "0.35 M",
+    "0.40 M",
+    "0.60 M"
+   ],
+   "key": "C",
+   "why": "<p>The sign of mass change switches between 0.35 M and 0.45 M. Linear interpolation between +2% and −2% gives about 0.40 M.</p>"
+  },
+  {
+   "n": 16,
+   "intro": "",
+   "stem": "A researcher predicts that a commercial fruit drink is hypertonic to living berry cells. When 12 berry slices are placed in the drink for 40 minutes, the mean mass increases by 5.5%. Assuming little solute enters the cells, how should the researcher evaluate the prediction?",
+   "ch": [
+    "The data support it, because a hypertonic solution always increases cell mass.",
+    "The data cannot be considered because any change in mass is random.",
+    "The data show that water must have been actively pumped into the cells.",
+    "The result does not support the prediction, because net water entered the tissue."
+   ],
+   "key": "D",
+   "why": "<p>A net gain in tissue mass is consistent with water entering cells, indicating that the external drink has higher water potential than the tissue under the assumptions given.</p>"
+  },
+  {
+   "n": 17,
+   "intro": "",
+   "stem": "Two solutes are added separately to the exterior of identical cells at the same osmolarity. Solute U crosses the plasma membrane rapidly, whereas solute V cannot cross. What difference is most likely after enough time for U to equilibrate?",
+   "ch": [
+    "V can sustain a greater osmotic effect than U because V remains excluded from the cells.",
+    "U necessarily causes more permanent cell shrinkage because it is permeant.",
+    "U prevents any water movement across the membrane.",
+    "V diffuses into the cells faster than U."
+   ],
+   "key": "A",
+   "why": "<p>A permeant solute can equilibrate across the membrane, reducing its sustained osmotic gradient, whereas an impermeant solute maintains a tonicity difference.</p>"
+  },
+  {
+   "n": 18,
+   "intro": "",
+   "stem": "A disease reduces the density of microvilli on the apical surface of intestinal epithelial cells but does not alter the transport proteins per unit membrane area. Which immediate effect is most likely?",
+   "ch": [
+    "A higher absorptive membrane area per cell",
+    "A lower maximum rate of nutrient exchange because less membrane area is available",
+    "A larger nucleus because the cytoplasm expands",
+    "Conversion of facilitated diffusion into simple diffusion"
+   ],
+   "key": "B",
+   "why": "<p>Microvilli provide extra surface area for transporters and exchange; loss of that area can reduce transport capacity.</p>"
+  },
+  {
+   "n": 19,
+   "intro": "",
+   "stem": "A synthetic phospholipid bilayer is formed in a water-filled chamber. The hydrophobic tails become oriented toward the bilayer interior. Which physical property explains this arrangement?",
+   "ch": [
+    "Hydrophobic tails form covalent bonds with surrounding water.",
+    "Hydrophilic heads are excluded from aqueous solutions.",
+    "Nonpolar tails avoid contact with water, while polar heads interact with it.",
+    "Phosphate groups are attracted preferentially to the nonpolar tails."
+   ],
+   "key": "C",
+   "why": "<p>The amphipathic structure of phospholipids leads to aqueous-facing polar heads and a nonpolar bilayer interior.</p>"
+  },
+  {
+   "n": 20,
+   "intro": "",
+   "stem": "A membrane protein contains a 22-amino-acid helix that spans the middle of a phospholipid bilayer. Which substitution is most likely to interfere with stable insertion of that helix?",
+   "ch": [
+    "A leucine residue replaced by isoleucine",
+    "A valine residue replaced by leucine",
+    "A phenylalanine residue replaced by methionine",
+    "Several nonpolar residues replaced by charged residues"
+   ],
+   "key": "D",
+   "why": "<p>A membrane-spanning helix usually presents hydrophobic residues to the lipid interior; adding charged side chains there is energetically unfavorable.</p>"
+  },
+  {
+   "n": 21,
+   "intro": "",
+   "stem": "Cultured cells are exposed to dissolved CO₂. Researchers selectively inhibit all known plasma-membrane carrier proteins without damaging the phospholipid bilayer. Which result is expected if CO₂ enters mainly by simple diffusion?",
+   "ch": [
+    "CO₂ still enters down its concentration gradient.",
+    "CO₂ can enter only if ATP hydrolysis increases.",
+    "CO₂ uptake ceases because all small molecules need carriers.",
+    "CO₂ accumulates only in the Golgi apparatus."
+   ],
+   "key": "A",
+   "why": "<p>CO₂ is small and nonpolar and can diffuse directly through the lipid bilayer down its concentration gradient.</p>"
+  },
+  {
+   "n": 22,
+   "intro": "",
+   "stem": "Four solutes are added to one side of a protein-free lipid bilayer at equal concentrations. Which solute would be expected to cross the bilayer most rapidly under otherwise identical conditions?",
+   "ch": [
+    "Ca²⁺",
+    "N₂",
+    "Sucrose",
+    "A small peptide carrying three charged residues"
+   ],
+   "key": "B",
+   "why": "<p>Molecular nitrogen is small and nonpolar; ions and larger polar compounds cross the hydrophobic interior much less readily.</p>"
+  },
+  {
+   "n": 23,
+   "intro": "",
+   "stem": "Epithelial cells absorb a nutrient using a cotransporter that imports both Na⁺ and the nutrient. The nutrient moves into the cell against its concentration gradient, but Na⁺ moves into the cell down its electrochemical gradient. What directly powers nutrient uptake through this cotransporter?",
+   "ch": [
+    "ATP binding to the nutrient molecule",
+    "Diffusion of the nutrient back into the intestinal lumen",
+    "The stored energy of the Na⁺ electrochemical gradient",
+    "Exocytosis of nutrient-filled vesicles"
+   ],
+   "key": "C",
+   "why": "<p>Secondary active transport couples uphill nutrient movement to downhill Na⁺ movement; ATP-driven pumps maintain the Na⁺ gradient indirectly.</p>"
+  },
+  {
+   "n": 24,
+   "intro": "",
+   "stem": "Uptake of a hydrophilic solute through a carrier increases from 4 to 17 arbitrary units as its external concentration rises from 1 to 5 mM. At 20 and 40 mM, uptake rates are 24 and 25 units. What best explains the plateau?",
+   "ch": [
+    "The solute has become nonpolar at high concentration.",
+    "The membrane has become completely impermeable to water.",
+    "Diffusion no longer depends on concentration at any time.",
+    "Most carrier binding sites are occupied at the higher concentrations."
+   ],
+   "key": "D",
+   "why": "<p>Carrier-mediated transport exhibits a finite maximum rate as transport proteins approach saturation.</p>"
+  },
+  {
+   "n": 25,
+   "intro": "",
+   "stem": "A toxin inhibits the Na⁺/K⁺ ATPase in animal cells without blocking passive ion channels. Which change is most likely over time?",
+   "ch": [
+    "The Na⁺ and K⁺ gradients gradually dissipate as passive ion movements continue.",
+    "The gradients become steeper because channel diffusion uses ATP.",
+    "The membrane becomes impermeable to every small nonpolar molecule.",
+    "The Na⁺/K⁺ ATPase reverses direction without using energy."
+   ],
+   "key": "A",
+   "why": "<p>The pump normally uses ATP to maintain ion gradients; leak pathways continue to allow passive movement when the pump is blocked.</p>"
+  },
+  {
+   "n": 26,
+   "intro": "",
+   "stem": "An antibody-producing cell packages immunoglobulins into secretory vesicles. Which property of these vesicles most directly allows the protein cargo to be released without crossing a phospholipid bilayer as an individual molecule?",
+   "ch": [
+    "The vesicles carry their cargo in their hydrocarbon tails.",
+    "The vesicle membrane can fuse with the plasma membrane.",
+    "The vesicles consist entirely of ribosomal RNA.",
+    "The vesicles are permanently attached to nuclear DNA."
+   ],
+   "key": "B",
+   "why": "<p>Exocytosis releases lumenal cargo by fusion of a secretory vesicle with the plasma membrane.</p>"
+  },
+  {
+   "n": 27,
+   "intro": "",
+   "stem": "Cells placed in an oxygen-free solution lose most of their ATP supply but retain intact aquaporins. The solution outside remains hypotonic. Which process could still continue initially?",
+   "ch": [
+    "ATP-driven export of calcium against its electrochemical gradient",
+    "ATP-dependent assembly of microtubules",
+    "Net influx of water through aquaporins",
+    "Transport of glucose from low to high concentration by a primary active pump"
+   ],
+   "key": "C",
+   "why": "<p>Osmosis through aquaporins is passive and can continue as long as a water-potential gradient exists and the membrane is intact.</p>"
+  },
+  {
+   "n": 28,
+   "intro": "",
+   "stem": "A dialysis bag contains 10 mL of 0.60 M sucrose and is immersed in 0.20 M sucrose. Its membrane is permeable to water but not sucrose. Which initial prediction is most reasonable?",
+   "ch": [
+    "The bag will lose water because internal sucrose is more concentrated.",
+    "Sucrose will diffuse outward until both concentrations are equal.",
+    "The bag will gain water only if ATP is supplied.",
+    "The bag will gain water because its interior has lower water potential."
+   ],
+   "key": "D",
+   "why": "<p>The bag is hypertonic to its surroundings, so water moves inward through osmosis in the absence of opposing pressure.</p>"
+  },
+  {
+   "n": 29,
+   "intro": "",
+   "stem": "A kidney epithelial cell absorbs glucose using a Na⁺-dependent apical cotransporter. A drug blocks the basolateral Na⁺/K⁺ ATPase. The apical cotransporter itself remains intact. What is the most likely longer-term effect on glucose uptake from the filtrate?",
+   "ch": [
+    "Glucose uptake decreases as the Na⁺ gradient supplying cotransport diminishes.",
+    "Glucose uptake increases without limit because extracellular Na⁺ builds up.",
+    "Glucose is synthesized directly by the cotransporter instead of transported.",
+    "Glucose transport becomes independent of its concentration and the Na⁺ gradient."
+   ],
+   "key": "A",
+   "why": "<p>Inhibiting the Na⁺/K⁺ pump reduces the Na⁺ electrochemical gradient that normally drives secondary active glucose uptake.</p>"
+  },
+  {
+   "n": 30,
+   "intro": "",
+   "stem": "A human red blood cell is transferred from an isotonic saline solution to a much more dilute saline solution. The membrane is permeable to water but not significantly to the dissolved salt during the observation. What is the most likely outcome?",
+   "ch": [
+    "The red blood cell loses water and becomes crenated.",
+    "The cell gains water and may rupture if swelling is extensive.",
+    "The cell wall prevents any change in cell volume.",
+    "The cell stops water movement because its mitochondria are inhibited."
+   ],
+   "key": "B",
+   "why": "<p>A dilute external solution is hypotonic to the cell; water enters by osmosis, and animal red blood cells lack a rigid wall to prevent hemolysis.</p>"
+  },
+  {
+   "n": 31,
+   "intro": "",
+   "stem": "A laboratory observes that a large increase in extracellular Mg²⁺ does not increase its movement through a protein-free artificial bilayer. Inserting a specific Mg²⁺ transporter greatly increases movement. Which conclusion is best supported?",
+   "ch": [
+    "Mg²⁺ is a nonpolar substance that readily dissolves in phospholipids.",
+    "All transport proteins move every solute by hydrolyzing ATP.",
+    "The hydrophobic core strongly restricts Mg²⁺ passage, and a protein pathway can facilitate transport.",
+    "The bilayer has no hydrophilic regions."
+   ],
+   "key": "C",
+   "why": "<p>Charged ions are poorly permeable to lipid bilayers; a specific transporter can provide a pathway through the membrane.</p>"
+  },
+  {
+   "n": 32,
+   "intro": "",
+   "stem": "A microscopic cell has one circular chromosome in a nucleoid region and its ribosomes are dispersed through the cytosol. A student claims the cell must contain a nucleus because it has DNA. What evidence most directly contradicts the claim?",
+   "ch": [
+    "The cell contains a plasma membrane.",
+    "The cell synthesizes proteins.",
+    "The cell has a cytosol.",
+    "The DNA is not enclosed by a nuclear envelope."
+   ],
+   "key": "D",
+   "why": "<p>A nucleus is defined by its membrane-bound envelope; prokaryotic DNA in a nucleoid region is not enclosed in a nucleus.</p>"
+  },
+  {
+   "n": 33,
+   "intro": "",
+   "stem": "An antibiotic specifically inhibits the bacterial-like translation machinery inside chloroplasts without inhibiting cytosolic eukaryotic ribosomes. What observation would most strongly support the bacterial ancestry of chloroplasts?",
+   "ch": [
+    "Chloroplast-specific protein synthesis falls while synthesis on cytosolic ribosomes remains relatively unchanged.",
+    "The host plasma membrane becomes impermeable to oxygen.",
+    "The cell develops a new peptidoglycan wall around its nucleus.",
+    "Nuclear DNA is converted into a circular chromosome."
+   ],
+   "key": "A",
+   "why": "<p>Chloroplasts retain bacterial-related ribosomes and genomes; differential sensitivity to a ribosome-specific drug supports this evolutionary relationship.</p>"
+  },
+  {
+   "n": 34,
+   "intro": "",
+   "stem": "Researchers use time-lapse microscopy to follow mitochondria through multiple rounds of growth and division in a nondividing eukaryotic cell. Which observation would be most consistent with their evolutionary origin?",
+   "ch": [
+    "Mitochondria appear de novo from Golgi cisternae whenever ATP is needed.",
+    "Existing mitochondria grow and divide by a process resembling bacterial fission.",
+    "Mitochondria are produced exclusively by nuclear budding.",
+    "The cell exports all mitochondrial DNA before any organelle division."
+   ],
+   "key": "B",
+   "why": "<p>Division of preexisting mitochondria by fission is consistent with the endosymbiotic origin from a prokaryotic ancestor.</p>"
+  }
+ ],
+ "frq": "",
+ "scoring": ""
+}

@@ -1,0 +1,464 @@
+{
+ "id": "t210",
+ "title": "Topics 2.9 and 2.10 Compartmentalization and Its Origins",
+ "topic": "2.9–2.10",
+ "mcq": [
+  {
+   "n": 1,
+   "intro": "<h4>Set 1 — Membrane integrity and enzyme output</h4><p>A researcher measures the rate of formation of a useful cellular product in identical samples of a eukaryotic cell extract. All measurements are made at the same temperature and substrate concentration. Enzyme abundance and intrinsic catalytic competence (measured under standard assay conditions) are matched; compartment integrity and the stated rescue conditions differ.</p><p>\nIntact compartments: 10.0 µmol/min; selectively disrupted internal membranes: 5.5 µmol/min; disrupted membranes + buffer restoring the local pH of the key enzyme: 7.5 µmol/min; disrupted membranes + inhibitor of a competing reaction: 8.0 µmol/min.</p>",
+   "stem": "Which conclusion is most directly supported by comparing the intact and selectively disrupted samples?",
+   "ch": [
+    "Compartment integrity is associated with higher product formation under the tested conditions.",
+    "Selective membrane disruption necessarily decreased the total amount of enzyme in each sample.",
+    "The measured difference establishes which membrane protein directly catalyzes the reaction.",
+    "The comparison demonstrates that pH is the only cause of reduced product formation."
+   ],
+   "key": "A",
+   "why": "<p>The intact preparation produced 10.0 rather than 5.5 µmol/min while the stated variables were controlled.</p><p>Why the alternatives are not best: The controls do not establish enzyme loss, identify the catalytic protein, or isolate pH as the sole explanation.</p>"
+  },
+  {
+   "n": 2,
+   "intro": "",
+   "stem": "What fraction of the intact-sample rate is retained after selective membrane disruption?",
+   "ch": [
+    "45%",
+    "55%",
+    "70%",
+    "82%"
+   ],
+   "key": "B",
+   "why": "<p>5.5 ÷ 10.0 × 100 = 55%.</p><p>Why the alternatives are not best: A is the percentage decrease; C and D are not supported by the rates.</p>"
+  },
+  {
+   "n": 3,
+   "intro": "",
+   "stem": "Which hypothesis is most directly supported by the pH-buffer treatment?",
+   "ch": [
+    "Restoring the local pH completely replaces the original compartment boundary.",
+    "The buffer result rules out any contribution from competing reactions.",
+    "Local chemical conditions contribute to the effect of membrane disruption.",
+    "The buffer directly increases the amount of enzyme present in the disrupted sample."
+   ],
+   "key": "C",
+   "why": "<p>Restoring local pH partially increases activity from 5.5 to 7.5 µmol/min.</p><p>Why the alternatives are not best: The partial pH rescue supports a chemical contribution; it does not demonstrate complete structural restoration, exclude competition, or show enzyme abundance changes.</p>"
+  },
+  {
+   "n": 4,
+   "intro": "",
+   "stem": "Which additional treatment would best test whether competition between reactions explains some of the decrease?",
+   "ch": [
+    "Compare intact and disrupted samples while simultaneously doubling the enzyme concentration.",
+    "Compare two disrupted samples at different pH values without altering the competing reaction.",
+    "Compare disrupted samples treated with an inhibitor of a different, unrelated pathway.",
+    "Compare disrupted samples with and without a selective inhibitor of the competing reaction."
+   ],
+   "key": "D",
+   "why": "<p>The contrast isolates competing-reaction activity while holding disruption constant.</p><p>Why the alternatives are not best: Only the selective inhibitor of the putative competing reaction tests the proposed mechanism while holding other relevant conditions constant.</p>"
+  },
+  {
+   "n": 5,
+   "intro": "",
+   "stem": "Which interpretation best accounts for the inhibitor treatment producing 8.0 µmol/min but not the intact rate?",
+   "ch": [
+    "Reducing competition partly restores output, while other effects of lost compartment integrity may remain.",
+    "Competition must account for the entire reduction, so local pH cannot contribute.",
+    "The incomplete rescue demonstrates that the inhibitor cannot act on the target pathway.",
+    "The inhibitor treatment must restore the original membrane structure."
+   ],
+   "key": "A",
+   "why": "<p>Partial rescue is consistent with competition being one of multiple contributors.</p><p>Why the alternatives are not best: A partial rescue does not make competition the sole explanation, prove the inhibitor ineffective, or imply membrane reassembly.</p>"
+  },
+  {
+   "n": 6,
+   "intro": "<h4>Set 2 — Conserved rRNA sequence comparisons</h4><p>Researchers compare hypothetical sequence similarity in a conserved ribosomal RNA region. Values are percentages of identical aligned positions and are shown only as practice data.</p><p>\nMitochondrial rRNA vs alphaproteobacterial rRNA: 84%; vs cyanobacterial rRNA: 55%; chloroplast rRNA vs cyanobacterial rRNA: 89%; vs alphaproteobacterial rRNA: 53%. All comparisons use the same aligned length and analysis method.</p><p><img alt=\"Schematic comparative ancestry model; use the passage data to answer the questions.\" src=\"assets/img/t210/29b585924c.png\"/></p><p>Schematic comparative ancestry model; use the passage data to answer the questions.</p>",
+   "stem": "Which claim is most strongly supported by the mitochondrial comparisons?",
+   "ch": [
+    "The sampled alphaproteobacterium was the exact individual ancestor of all current mitochondria.",
+    "Mitochondria share a closer ancestry with the sampled alphaproteobacteria than with the sampled cyanobacteria.",
+    "The percentage similarities establish that mitochondria and alphaproteobacteria are the same species.",
+    "The results demonstrate that bacterial ancestry also explains the origin of the entire endomembrane system."
+   ],
+   "key": "B",
+   "why": "<p>A higher similarity across the matched region supports closer relationship among the sampled lineages.</p><p>Why the alternatives are not best: Sequence similarity supports a lineage relationship, not an exact ancestral specimen, same-species identity, or an origin for all compartments.</p>"
+  },
+  {
+   "n": 7,
+   "intro": "",
+   "stem": "Which comparison most directly supports a cyanobacterial relationship for chloroplasts?",
+   "ch": [
+    "Mitochondrion versus cyanobacterial rRNA at 55% identity",
+    "Mitochondrion versus alphaproteobacterial rRNA at 84% identity",
+    "Chloroplast versus cyanobacterial rRNA at 89% identity",
+    "Chloroplast versus alphaproteobacterial rRNA at 53% identity"
+   ],
+   "key": "C",
+   "why": "<p>The highest relevant chloroplast sequence similarity is with cyanobacteria.</p><p>Why the alternatives are not best: B and C evaluate mitochondrial lineage; D is lower than the cyanobacterial comparison.</p>"
+  },
+  {
+   "n": 8,
+   "intro": "",
+   "stem": "Why is it insufficient to infer evolutionary ancestry from this single gene region alone?",
+   "ch": [
+    "A conserved gene region can reveal evolutionary relatedness only if its nucleotide sequence is completely identical.",
+    "The percentages directly establish the exact date on which the host–endosymbiont association began.",
+    "High similarity in one region excludes all possible effects of selection and gene-specific evolutionary rates.",
+    "Other independent molecular and structural evidence should be evaluated."
+   ],
+   "key": "D",
+   "why": "<p>A single marker provides partial evidence; congruent independent lines strengthen the inference.</p><p>Why the alternatives are not best: An individual gene provides useful but incomplete history; percent identity does not supply exact timing or remove the need for independent data.</p>"
+  },
+  {
+   "n": 9,
+   "intro": "",
+   "stem": "What is the percentage-point difference between the two chloroplast comparisons?",
+   "ch": [
+    "36 percentage points",
+    "28 percentage points",
+    "42 percentage points",
+    "53 percentage points"
+   ],
+   "key": "A",
+   "why": "<p>89 − 53 = 36 percentage points.</p><p>Why the alternatives are not best: The other figures do not equal the subtraction.</p>"
+  },
+  {
+   "n": 10,
+   "intro": "",
+   "stem": "Which additional observation would most directly reinforce the proposed endosymbiotic origin of both organelles?",
+   "ch": [
+    "Both organelles produce or use ATP during some cellular processes.",
+    "Their DNA contains gene families whose phylogenetic relationships agree with bacterial-lineage affiliations.",
+    "Both organelles are enclosed by membranes, a feature also seen in several other cellular structures.",
+    "Both organelles fall within the size range of some free-living bacterial cells."
+   ],
+   "key": "B",
+   "why": "<p>Independent genes showing concordant phylogenies support the ancestry claim.</p><p>Why the alternatives are not best: Functional resemblance, membrane structure, and size are less specific ancestry evidence than concordant phylogenetic relationships.</p>"
+  },
+  {
+   "n": 11,
+   "intro": "<h4>Set 3 — Host-encoded mitochondrial protein import</h4><p>A eukaryotic cell synthesizes a mitochondrial enzyme from a gene located in the nucleus. In control cells, a fluorescently tagged enzyme accumulates in mitochondria. In mutant cells, the same enzyme is synthesized in the cytosol but fails to accumulate in mitochondria. The mutant enzyme is the same length as the control enzyme except for a short targeting-region change; cell viability is measured over the same interval.</p>",
+   "stem": "Where is the enzyme most directly expected to be translated in the described system?",
+   "ch": [
+    "On ribosomes associated with the rough ER before the mature enzyme is shipped through the Golgi apparatus.",
+    "On ribosomes inside mitochondria after the nuclear transcript enters the mitochondrial matrix.",
+    "On cytosolic ribosomes before import into mitochondria",
+    "On ribosomes within the nucleus immediately after transcription is complete."
+   ],
+   "key": "C",
+   "why": "<p>Nuclear-encoded mitochondrial proteins are generally translated on cytosolic ribosomes and then imported.</p><p>Why the alternatives are not best: Nuclear-encoded mitochondrial proteins are generally synthesized by cytosolic ribosomes, rather than obligatorily through ER/Golgi trafficking or inside the nucleus.</p>"
+  },
+  {
+   "n": 12,
+   "intro": "",
+   "stem": "Which result best supports the claim that the mutated targeting region affects localization rather than synthesis?",
+   "ch": [
+    "The mutant has both lower total protein abundance and lower mitochondrial fluorescence.",
+    "Both groups show the same mitochondrial fluorescence even though the mutant protein is present in the cytosol.",
+    "The mutant shows lower cytosolic fluorescence, but total enzyme amounts were not measured.",
+    "Similar total enzyme abundance in the two samples but reduced mitochondrial fluorescence in mutants"
+   ],
+   "key": "D",
+   "why": "<p>Comparable synthesis with altered localization isolates targeting as the likely change.</p><p>Why the alternatives are not best: Only comparable total synthesis with selectively reduced mitochondrial localization distinguishes targeting from changes in production or detection.</p>"
+  },
+  {
+   "n": 13,
+   "intro": "",
+   "stem": "Which conclusion about modern mitochondria is supported by the need for host-encoded enzyme import?",
+   "ch": [
+    "Mitochondrial function depends partly on genes expressed outside the organelle.",
+    "Mitochondrial DNA is unnecessary in every eukaryotic lineage because all mitochondrial genes are nuclear.",
+    "Nuclear-encoded organelle proteins demonstrate that mitochondria always reproduce independently of the host.",
+    "Protein import establishes that the nuclear genome evolved entirely from mitochondrial DNA."
+   ],
+   "key": "A",
+   "why": "<p>Host nuclear genes supply many mitochondrial proteins.</p><p>Why the alternatives are not best: Host dependence does not imply complete loss of organellar DNA, autonomous reproduction, or that the full nuclear genome is mitochondrial in origin.</p>"
+  },
+  {
+   "n": 14,
+   "intro": "",
+   "stem": "Which experimental control would best identify whether the fluorescent tag itself affects localization?",
+   "ch": [
+    "Compare the total abundance of the tagged control and mutant proteins without testing localization.",
+    "Test an untagged enzyme using an independent mitochondrial fractionation assay.",
+    "Repeat the localization comparison using the same fluorescent tag in both cell types without an untagged control.",
+    "Measure the amount of nuclear transcript for each tagged enzyme as the only new measurement."
+   ],
+   "key": "B",
+   "why": "<p>A separate localization assay of untagged proteins tests tag-related artifacts.</p><p>Why the alternatives are not best: Only an independent assay with untagged protein can directly assess whether the fluorescent tag perturbs targeting; abundance or transcript levels are insufficient.</p>"
+  },
+  {
+   "n": 15,
+   "intro": "",
+   "stem": "If the targeting mutation does not disrupt enzyme catalytic activity, what is the best prediction for a mitochondrial process requiring that enzyme?",
+   "ch": [
+    "The pathway will be unchanged because intrinsic catalytic activity has been retained.",
+    "The pathway will increase because a larger cytosolic pool of the enzyme improves mitochondrial reactions.",
+    "The process could decline because less enzyme reaches the compartment where its substrate is located.",
+    "The mitochondrial pathway can decline only if transcription of the nuclear gene also decreases."
+   ],
+   "key": "C",
+   "why": "<p>Localization can be required even when the enzyme remains catalytically active.</p><p>Why the alternatives are not best: Compartment targeting is mechanistically distinct from catalytic competence and transcription; substrates and partners can be organelle-localized.</p>"
+  },
+  {
+   "n": 16,
+   "intro": "<h4>Set 4 — Organization in three cell types</h4><p>Microscopy and enzyme assays describe three hypothetical cell types. Type P lacks a nucleus but contains a membrane-associated region with concentrated enzyme X. Type E has a nucleus and several internal membrane-bound organelles, including one containing enzyme X. Type R lacks a nucleus and shows enzyme X dispersed in the cytosol. All three types have ribosomes and a plasma membrane.</p><p><img alt=\"Structural comparison model: diagrams are schematic and not to scale.\" src=\"assets/img/t210/337c7d1e6e.png\"/></p><p>Structural comparison model: diagrams are schematic and not to scale.</p>",
+   "stem": "Which observation most directly identifies Type E as eukaryotic?",
+   "ch": [
+    "Presence of ribosomes",
+    "A plasma membrane",
+    "The ability to catalyze a reaction",
+    "A membrane-enclosed nucleus and additional internal organelles"
+   ],
+   "key": "D",
+   "why": "<p>The nucleus is a defining characteristic of eukaryotic organization.</p><p>Why the alternatives are not best: B–D are shared across cell types.</p>"
+  },
+  {
+   "n": 17,
+   "intro": "",
+   "stem": "Why would describing Type P as “without any internal specialization” be inaccurate?",
+   "ch": [
+    "It has a region associated with concentrated enzyme X despite lacking a nucleus.",
+    "Enzyme X is concentrated in a particular region only because Type P has more enzyme overall than Type E.",
+    "The membrane-associated region must be a membrane-bound nucleus that was not visible in the initial images.",
+    "The membrane-associated specialization demonstrates that Type P contains an endosymbiotic mitochondrion."
+   ],
+   "key": "A",
+   "why": "<p>Specialized regions may exist without typical membrane-bound eukaryotic organelles.</p><p>Why the alternatives are not best: A spatially localized reaction region is evidence of specialization without implying more enzyme, a nucleus, or an endosymbiotic organelle.</p>"
+  },
+  {
+   "n": 18,
+   "intro": "",
+   "stem": "Which result would best test whether the membrane-associated region in Type P improves reaction efficiency?",
+   "ch": [
+    "Compare intact Type P with Type E after changing substrate concentration in Type E.",
+    "Compare Type P with a targeted disruption of the region while controlling enzyme X abundance.",
+    "Increase enzyme X expression in Type P and attribute any rate change exclusively to localization.",
+    "Compare intact Type P and Type R without matching their cellular backgrounds or enzyme abundance."
+   ],
+   "key": "B",
+   "why": "<p>Specific disruption and matching enzyme abundance isolate organization as a variable.</p><p>Why the alternatives are not best: The alternative comparisons confound location with species/cell-type background, substrate amount, or protein abundance.</p>"
+  },
+  {
+   "n": 19,
+   "intro": "",
+   "stem": "Which statement most accurately compares Type P and Type E?",
+   "ch": [
+    "Both cell types must have a membrane-enclosed nucleus because their enzymes are localized.",
+    "Only Type E can spatially organize enzymes, since Type P lacks eukaryotic organelles.",
+    "Both show spatial organization, but Type E has a membrane-bound nucleus.",
+    "Cell E must have a higher rate for every enzyme-catalyzed reaction than Cell P."
+   ],
+   "key": "C",
+   "why": "<p>P has a specialized region and E has organelles, but a nucleus distinguishes E.</p><p>Why the alternatives are not best: Spatial organization is possible in both cell types; only E was described as having a nucleus, and no universal efficiency ranking follows.</p>"
+  },
+  {
+   "n": 20,
+   "intro": "",
+   "stem": "Suppose enzyme X is inhibited equally in all three types. Which prediction is most justified?",
+   "ch": [
+    "Only Type E would change, because the inhibitor can act only inside membrane-bound organelles.",
+    "Only Type P would change, because membrane-associated enzymes are most accessible to inhibitors.",
+    "Cell types P and R would not change, because they lack a membrane-enclosed nucleus.",
+    "The reaction catalyzed by enzyme X will tend to decrease in each type if no alternative catalyst compensates."
+   ],
+   "key": "D",
+   "why": "<p>The same catalyzed reaction depends on X in all types.</p><p>Why the alternatives are not best: Inhibition targets enzyme activity rather than nuclear or organelle classification; the effect could occur in all types.</p>"
+  },
+  {
+   "n": 21,
+   "intro": "<h4>Independent Questions — 21–35</h4>",
+   "stem": "What term describes the evolutionary incorporation of a once free-living organism into a lasting association inside another cell?",
+   "ch": [
+    "Endosymbiosis",
+    "Endocytosis",
+    "Horizontal gene transfer",
+    "Intracellular trafficking"
+   ],
+   "key": "A",
+   "why": "<p>Endosymbiosis is the relevant evolutionary process.</p><p>Why the alternatives are not best: Endocytosis can initiate engulfment, but the evolutionary persistence and integration of the partner defines endosymbiosis; gene transfer and trafficking are different processes.</p>"
+  },
+  {
+   "n": 22,
+   "intro": "",
+   "stem": "Which feature is most consistent with a bacterial ancestry of chloroplasts?",
+   "ch": [
+    "A chloroplast’s similarity in size to some bacterial cells",
+    "A distinct genetic system with genes related to cyanobacterial genes",
+    "The presence of a double envelope around a photosynthetic compartment",
+    "The ability to capture light energy using pigments"
+   ],
+   "key": "B",
+   "why": "<p>Plastid genes show bacterial, especially cyanobacterial, evolutionary affinities.</p><p>Why the alternatives are not best: Size, envelopes, and function may be consistent with a hypothesis, but homologous cyanobacterial sequences more directly support ancestry.</p>"
+  },
+  {
+   "n": 23,
+   "intro": "",
+   "stem": "Which explanation is best supported by the extensive transfer of genes from organellar ancestors to host nuclear genomes?",
+   "ch": [
+    "Gene transfer necessarily eliminated every organelle genome in all eukaryotic species.",
+    "Gene transfer made all mitochondrial metabolic reactions independent of organelle localization.",
+    "Long-term host–organelle integration made organelles increasingly dependent on nuclear gene expression.",
+    "Gene transfer indicates that the ancestral mitochondrion was formed by folding the nuclear envelope."
+   ],
+   "key": "C",
+   "why": "<p>Gene transfer provides evidence of integration and explains nuclear-encoded organelle proteins.</p><p>Why the alternatives are not best: Gene transfers do not imply universal genome loss, loss of compartment-specific reactions, or an origin from the nuclear envelope.</p>"
+  },
+  {
+   "n": 24,
+   "intro": "",
+   "stem": "Which distinction between an organelle and a prokaryotic cell is most accurate?",
+   "ch": [
+    "Modern mitochondria typically retain all genes and pathways required for independent growth.",
+    "A mitochondrion requires no host-encoded proteins because it has its own ribosomes.",
+    "A free-living bacterial cell must obtain its functional proteins from a eukaryotic nucleus.",
+    "A modern mitochondrion relies on the host cell for many proteins, whereas a free-living bacterium can sustain its own cellular system."
+   ],
+   "key": "D",
+   "why": "<p>Host dependence is central to modern organelle integration.</p><p>Why the alternatives are not best: Modern mitochondria retain some bacterial-derived functions but depend strongly on host genes; a free-living bacterium is not normally nuclear dependent.</p>"
+  },
+  {
+   "n": 25,
+   "intro": "",
+   "stem": "A researcher finds a double membrane surrounding a newly studied cellular structure. Which conclusion is strongest?",
+   "ch": [
+    "The observation alone is insufficient to demonstrate endosymbiotic origin.",
+    "The double membrane establishes an endosymbiotic origin without molecular comparisons.",
+    "The double membrane rules out endosymbiosis because bacteria have plasma membranes.",
+    "The double membrane demonstrates that the structure is a living bacterial cell rather than an integrated organelle."
+   ],
+   "key": "A",
+   "why": "<p>Double membranes are suggestive in context but not sufficient independent proof.</p><p>Why the alternatives are not best: Membrane count is compatible with several evolutionary scenarios and is not enough to conclude ancestry, exclude endosymbiosis, or diagnose a free-living cell.</p>"
+  },
+  {
+   "n": 26,
+   "intro": "",
+   "stem": "What is the most defensible way to describe an early host that acquired a mitochondrial ancestor?",
+   "ch": [
+    "A mitochondrion originated by simple inward folding of the plasma membrane with no bacterial ancestor.",
+    "An ancestral host lineage incorporated a bacterial endosymbiont, followed by extensive evolutionary integration.",
+    "An ancestral host acquired a bacterium only after it had evolved into a complete modern mitochondrion.",
+    "Gene transfer from mitochondrial ancestor to host nucleus preceded the initial host–partner interaction."
+   ],
+   "key": "B",
+   "why": "<p>The endosymbiotic model explains ancestral acquisition and subsequent integration.</p><p>Why the alternatives are not best: The integration model requires a bacterial partner and subsequent evolutionary change, not an already modern organelle or transfer before association.</p>"
+  },
+  {
+   "n": 27,
+   "intro": "",
+   "stem": "Which cell process is most directly facilitated by separation of enzymes into distinct compartments?",
+   "ch": [
+    "Permanently preventing any transport of substrates or products between compartments",
+    "Ensuring all enzyme-catalyzed reactions operate at the same optimal pH",
+    "Maintaining different local conditions for reactions with different requirements",
+    "Increasing each enzyme’s catalytic rate solely by changing its amino acid sequence"
+   ],
+   "key": "C",
+   "why": "<p>Compartmentalization creates distinct reaction conditions.</p><p>Why the alternatives are not best: Compartment boundaries regulate exchange and distinct conditions; they do not necessarily halt exchange, impose one pH, or directly mutate enzymes.</p>"
+  },
+  {
+   "n": 28,
+   "intro": "",
+   "stem": "A mutation causes lysosomal membranes to lose integrity while lysosomal enzymes remain active. Which outcome is most plausible?",
+   "ch": [
+    "Hydrolytic enzymes must instantly lose all catalytic activity because they are no longer in lysosomes.",
+    "The released enzymes will necessarily maintain the same maximum reaction rates found in the acidic lysosomal lumen.",
+    "Other cellular compartments will automatically restore lysosomal confinement without any transport process.",
+    "The cell may lose spatial control of hydrolytic reactions."
+   ],
+   "key": "D",
+   "why": "<p>Compartment loss can expose other regions to hydrolytic activity, subject to pH/activity.</p><p>Why the alternatives are not best: Loss of a boundary reduces spatial control even though enzyme activity may change with the surrounding pH; restoration is not automatic.</p>"
+  },
+  {
+   "n": 29,
+   "intro": "",
+   "stem": "How does increasing inner-membrane folding most directly help an organelle?",
+   "ch": [
+    "It increases membrane area available for associated proteins and reactions.",
+    "It increases organelle volume without increasing membrane area.",
+    "It makes membrane proteins unnecessary for substrate transport.",
+    "It guarantees a larger concentration gradient across the membrane regardless of other conditions."
+   ],
+   "key": "A",
+   "why": "<p>Folds expand area for membrane-associated function.</p><p>Why the alternatives are not best: The key effect is increased membrane surface area, not necessarily volume, elimination of proteins, or guaranteed gradient strength.</p>"
+  },
+  {
+   "n": 30,
+   "intro": "",
+   "stem": "Which observation would weaken a claim that a particular organelle has bacterial ancestry?",
+   "ch": [
+    "Its DNA shares conserved regions with bacterial DNA.",
+    "Its conserved genes consistently group with eukaryotic nuclear lineages rather than any prokaryotic lineage across independent analyses.",
+    "Its division resembles bacterial binary fission.",
+    "It contains ribosomes with bacterial-like components."
+   ],
+   "key": "B",
+   "why": "<p>Concordant absence of bacterial molecular affinity would weaken the claim.</p><p>Why the alternatives are not best: B–D are supportive rather than weakening observations.</p>"
+  },
+  {
+   "n": 31,
+   "intro": "",
+   "stem": "Which sequence describes the simplest widely accepted model for plastid origin in photosynthetic eukaryotes?",
+   "ch": [
+    "A host cell formed the first plastid by folding its plasma membrane inward without an incorporated bacterium.",
+    "The plastid ancestor was a mitochondrion that acquired photosynthetic enzymes after integration.",
+    "A eukaryotic ancestor engulfed and retained a cyanobacterial endosymbiont that became a plastid.",
+    "A cyanobacterial ancestor formed the host nucleus before photosynthetic organelle acquisition."
+   ],
+   "key": "C",
+   "why": "<p>Primary plastids originated from cyanobacterial endosymbiosis in an ancestral eukaryote.</p><p>Why the alternatives are not best: The established primary-plastid hypothesis involves an incorporated cyanobacterial lineage, not solely host membrane folding or a mitochondrion becoming a plastid.</p>"
+  },
+  {
+   "n": 32,
+   "intro": "",
+   "stem": "A scientist observes an organelle with its own DNA and ribosomes. Why must the scientist still gather additional evidence before concluding endosymbiosis?",
+   "ch": [
+    "The presence of an organelle genome establishes the exact bacterial lineage without sequence comparison.",
+    "A double membrane alone is stronger evidence than molecular phylogenies.",
+    "Independent observations are unnecessary if ribosomes can be detected by microscopy.",
+    "Shared molecular ancestry and organelle evolution require converging lines of evidence."
+   ],
+   "key": "D",
+   "why": "<p>Individual traits alone are not conclusive.</p><p>Why the alternatives are not best: DNA and ribosomes are suggestive features; lineage and historical inference depend on congruent independent evidence.</p>"
+  },
+  {
+   "n": 33,
+   "intro": "",
+   "stem": "Which comparison provides the strongest evidence specifically of evolutionary relationship rather than merely similar function?",
+   "ch": [
+    "Homologous gene sequences that cluster in phylogenetic analyses",
+    "Similar organelle diameters combined with similar membrane thicknesses",
+    "Similar capacity to produce ATP using a membrane-based mechanism",
+    "Similar timing of division in response to host-cell growth"
+   ],
+   "key": "A",
+   "why": "<p>Molecular homology and phylogeny speak directly to ancestry.</p><p>Why the alternatives are not best: Sequence homology and phylogenetic clustering more directly track inherited ancestry than functional or morphological analogies.</p>"
+  },
+  {
+   "n": 34,
+   "intro": "",
+   "stem": "If a host-derived protein required for chloroplast function fails to enter the chloroplast, what is the most likely effect?",
+   "ch": [
+    "Chloroplast genes will necessarily increase their expression enough to replace the missing protein.",
+    "A chloroplast-dependent pathway may decline even if the chloroplast genome is unchanged.",
+    "Chloroplast function will remain unchanged because the chloroplast has an independent genome.",
+    "The defect must affect only cytosolic processes, since the protein was synthesized in the cytosol."
+   ],
+   "key": "B",
+   "why": "<p>Organelle function depends on many nuclear-encoded proteins delivered to the organelle.</p><p>Why the alternatives are not best: An organelle genome cannot always compensate for loss of a needed nuclear-encoded protein, and cytosolic synthesis does not restrict a protein’s function to cytosol.</p>"
+  },
+  {
+   "n": 35,
+   "intro": "",
+   "stem": "Which statement most accurately describes the origin of all eukaryotic internal membranes?",
+   "ch": [
+    "All internal membranes are explained by independent bacterial engulfment events.",
+    "The mitochondrial and chloroplast lineages both descend from the same cyanobacterial endosymbiont.",
+    "Evidence strongly supports endosymbiotic origins for mitochondria and plastids, but this does not establish that every internal membrane arose by endosymbiosis.",
+    "The endomembrane system and mitochondrial envelopes have identical evolutionary origins, demonstrated by shared bilayer structure."
+   ],
+   "key": "C",
+   "why": "<p>Avoid extrapolating the mitochondrial/plastid model to the entire endomembrane system.</p><p>Why the alternatives are not best: The endosymbiotic evidence is specific to mitochondrial and plastid ancestry; common bilayer structure cannot establish a single origin for all compartments.</p><p>Scientific review reminder: synthetic percentage-identity datasets are illustrative; values must not be cited as measurements from a published phylogenetic study.</p>"
+  }
+ ],
+ "frq": "<h3>FRQ 1 — Experimental Evidence for Functional Compartmentalization (9 points)</h3>\n<p>In a controlled experiment, researchers expose a eukaryotic cell preparation to increasing concentrations of a membrane-disrupting treatment. The same enzyme concentration, temperature, assay duration, and substrate concentration are maintained. Mean product formation (µmol min⁻¹) at treatment levels 0, 1, 2, 3, and 4 is 10.4, 8.8, 7.2, 5.5, and 4.0, respectively. Five independent preparations are measured at each level. The data are fictional and constructed for practice.</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>Treatment level</strong></th>\n<th><strong>0</strong></th>\n<th><strong>1</strong></th>\n<th><strong>2</strong></th>\n<th><strong>3</strong></th>\n<th><strong>4</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Mean product rate (µmol/min)</td>\n<td>10.4</td>\n<td>8.8</td>\n<td>7.2</td>\n<td>5.5</td>\n<td>4.0</td>\n</tr>\n</tbody>\n</table>\n<p><img alt=\"Graphing workspace for FRQ 1 part (b).\" src=\"assets/img/t210/de8015a95a.png\"/></p>\n<p>Graphing workspace for FRQ 1 part (b).</p>\n<p><strong>(a) [2 points]</strong> Identify the independent variable and the dependent variable.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(b) [2 points]</strong> Construct a correctly labeled graph showing the mean product formation rate at each treatment level. Plot all five values and connect adjacent points.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(c) [2 points]</strong> Calculate the percent decrease in mean product formation between levels 0 and 4. Show your work.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(d) [2 points]</strong> Predict the effect on enzyme localization if the treatment disrupts the membranes that normally enclose the enzyme. Explain how the prediction could contribute to the observed trend.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(e) [1 point]</strong> Identify one limitation of using only mean values without reporting variation across replicates.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<h3>FRQ 2 — Evaluating the Endosymbiotic Hypothesis (9 points)</h3>\n<p>A research group compares homologous gene sequences from two organelles and multiple bacterial lineages. For a particular conserved gene, a mitochondrial sequence shares 86% identity with sequences from a sampled alphaproteobacterial lineage and 58% with a cyanobacterial lineage. A chloroplast sequence shares 91% identity with sequences from a sampled cyanobacterial lineage and 54% with the alphaproteobacterial lineage. Investigators also observe that both organelles contain ribosomes and divide separately from nuclear division. These are constructed practice data.</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>Comparison</strong></th>\n<th><strong>Sequence identity</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Mitochondrial–alphaproteobacterial</td>\n<td>86%</td>\n</tr>\n<tr>\n<td>Mitochondrial–cyanobacterial</td>\n<td>58%</td>\n</tr>\n<tr>\n<td>Chloroplast–cyanobacterial</td>\n<td>91%</td>\n</tr>\n<tr>\n<td>Chloroplast–alphaproteobacterial</td>\n<td>54%</td>\n</tr>\n</tbody>\n</table>\n<p><strong>(a) [2 points]</strong> Describe the endosymbiotic hypothesis for the origin of mitochondria.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(b) [2 points]</strong> Identify which bacterial lineage is most closely associated with each organelle in the gene data.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(c) [1 point]</strong> Use one quantitative comparison from the data to support the endosymbiotic ancestry of one organelle.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(d) [2 points]</strong> Explain why gene sequence similarities provide more direct evidence of common ancestry than organelle size alone.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(e) [2 points]</strong> Propose one additional independent source of evidence and explain how its result could strengthen the claim.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<h3>FRQ 3 — Specialized Regions in Different Cell Types (4 points)</h3>\n<p>Cell P is identified as prokaryotic because it lacks a membrane-enclosed nucleus. An enzyme is concentrated in a specialized region near its plasma membrane. Cell E is eukaryotic and contains a membrane-bound compartment enriched in the same enzyme.</p>\n<p><strong>(a) [1 point]</strong> Describe one similarity in the spatial organization of enzyme activity in Cells P and E.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(b) [1 point]</strong> Identify one structural difference relevant to compartmentalization.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(c) [1 point]</strong> Predict the effect of dispersing the enzyme in Cell E throughout the cytosol, given that the original compartment has an optimal local pH.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(d) [1 point]</strong> Justify the prediction using the role of local chemical conditions in enzyme function.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<h3>FRQ 4 — Nuclear Control of a Mitochondrial Protein (4 points)</h3>\n<p>A nuclear gene encodes a protein used in a mitochondrial metabolic pathway. In an experimental mutant, the protein is translated at a normal rate but does not reach mitochondria; total mitochondrial DNA content remains unchanged.</p>\n<p><strong>(a) [1 point]</strong> Identify the cellular location where this nuclear-encoded protein is most directly synthesized.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(b) [1 point]</strong> Explain why the observation supports functional integration between mitochondria and the host cell.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(c) [1 point]</strong> Predict the likely effect on the mitochondrial pathway if the protein is essential to it.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(d) [1 point]</strong> Propose a measurement that would distinguish a targeting defect from a change in the amount of protein synthesized.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<h3>FRQ 5 — Ancestral Relationships and Alternative Explanations (4 points)</h3>\n<p>A student claims that because mitochondria have double membranes, every double-membrane structure must have evolved by endosymbiosis. Another student argues that molecular phylogenies, patterns of organelle division, and dependence on nuclear-encoded proteins should also be considered.</p>\n<p><strong>(a) [1 point]</strong> Identify the limitation in the first student’s claim.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(b) [1 point]</strong> Provide one additional observation that supports bacterial ancestry of mitochondria.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(c) [1 point]</strong> Explain how the observation in part (b) supports an evolutionary relationship.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>\n<p><strong>(d) [1 point]</strong> Describe one reason why the endosymbiotic origin of mitochondria does not demonstrate that the entire endomembrane system has the same origin.</p>\n<p>_______________________________________________________________________________</p>\n<p>_______________________________________________________________________________</p>",
+ "scoring": "<h3>FRQ 1 — Experimental Evidence for Functional Compartmentalization (9 points)</h3>\n<table>\n\n<thead>\n<tr>\n<th><strong>Criterion</strong></th>\n<th><strong>One-point scoring standard</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a1</td>\n<td>Independent variable: level/concentration of membrane-disrupting treatment.</td>\n</tr>\n<tr>\n<td>a2</td>\n<td>Dependent variable: mean rate of product formation, in µmol min⁻¹.</td>\n</tr>\n<tr>\n<td>b1</td>\n<td>Correctly labels axes with treatment level on x and mean product formation rate (µmol min⁻¹) on y; appropriate scale.</td>\n</tr>\n<tr>\n<td>b2</td>\n<td>Correctly plots all five points (0,10.4), (1,8.8), (2,7.2), (3,5.5), (4,4.0) and connects adjacent points.</td>\n</tr>\n<tr>\n<td>c1</td>\n<td>Shows calculation: (10.4 − 4.0) ÷ 10.4 × 100.</td>\n</tr>\n<tr>\n<td>c2</td>\n<td>Reports approximately 61.5% reduction (reasonable rounding accepted).</td>\n</tr>\n<tr>\n<td>d1</td>\n<td>Predicts enzyme redistribution / loss of concentration within the specialized compartment.</td>\n</tr>\n<tr>\n<td>d2</td>\n<td>Explains that loss of local optimal conditions or increased competing interactions can decrease effective reaction rate.</td>\n</tr>\n<tr>\n<td>e</td>\n<td>Notes that means alone do not reveal variability, measurement uncertainty, or statistical reliability of differences.</td>\n</tr>\n</tbody>\n</table>\n<p>Calculated percentage decrease: (10.4 − 4.0) ÷ 10.4 × 100 = 61.538…%, approximately 61.5%.</p>\n<p><img alt=\"Acceptable completed graph for FRQ 1; numerical values are constructed practice data.\" src=\"assets/img/t210/aa3a3a5ab0.png\"/></p>\n<p>Acceptable completed graph for FRQ 1; numerical values are constructed practice data.</p>\n<h3>FRQ 2 — Evaluating the Endosymbiotic Hypothesis (9 points)</h3>\n<table>\n\n<thead>\n<tr>\n<th><strong>Criterion</strong></th>\n<th><strong>One-point scoring standard</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a1</td>\n<td>States that an ancestral host cell incorporated a free-living bacterium.</td>\n</tr>\n<tr>\n<td>a2</td>\n<td>States that the retained endosymbiont became integrated as the mitochondrion over evolutionary time.</td>\n</tr>\n<tr>\n<td>b1</td>\n<td>Identifies mitochondria with the sampled alphaproteobacterial lineage.</td>\n</tr>\n<tr>\n<td>b2</td>\n<td>Identifies chloroplasts with the sampled cyanobacterial lineage.</td>\n</tr>\n<tr>\n<td>c</td>\n<td>Uses correct numerical comparison (86% vs 58% for mitochondrion OR 91% vs 54% for chloroplast).</td>\n</tr>\n<tr>\n<td>d1</td>\n<td>Explains that shared homologous sequences reflect inherited genetic information.</td>\n</tr>\n<tr>\n<td>d2</td>\n<td>Explains that similarity in size alone may occur due to functional or physical constraints and does not establish ancestry.</td>\n</tr>\n<tr>\n<td>e1</td>\n<td>Proposes valid independent evidence, such as a second conserved gene phylogeny or organellar ribosomal affinity.</td>\n</tr>\n<tr>\n<td>e2</td>\n<td>Explains that concordance with bacterial relatives strengthens the hypothesis beyond one sequence result.</td>\n</tr>\n</tbody>\n</table>\n<p>Important boundary: the provided percentages are hypothetical classroom examples, not empirical phylogenetic sequence-identity estimates. Evidence from more than one gene and different methods would strengthen inference.</p>\n<h3>FRQ 3 — Specialized Regions in Different Cell Types (4 points)</h3>\n<table>\n\n<thead>\n<tr>\n<th><strong>Criterion</strong></th>\n<th><strong>One-point scoring standard</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>Both cells localize enzyme activity to particular regions rather than distributing it uniformly.</td>\n</tr>\n<tr>\n<td>b</td>\n<td>Cell E has a membrane-bound compartment / nucleus; Cell P typically lacks eukaryotic membrane-bound organelles.</td>\n</tr>\n<tr>\n<td>c</td>\n<td>Predicts reduced catalytic output or loss of efficiency, given the stated dependence on localized optimal pH.</td>\n</tr>\n<tr>\n<td>d</td>\n<td>Explains that redistribution exposes the enzyme to different pH / disrupts an optimal reaction microenvironment.</td>\n</tr>\n</tbody>\n</table>\n<p>Scoring nuance: the prediction is conditional on the stated local-pH dependence and should not be generalized to all enzymes.</p>\n<h3>FRQ 4 — Nuclear Control of a Mitochondrial Protein (4 points)</h3>\n<table>\n\n<thead>\n<tr>\n<th><strong>Criterion</strong></th>\n<th><strong>One-point scoring standard</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>Cytosolic ribosomes.</td>\n</tr>\n<tr>\n<td>b</td>\n<td>Host nuclear DNA encodes a protein required for mitochondrial function, indicating host–organelle interdependence.</td>\n</tr>\n<tr>\n<td>c</td>\n<td>The essential mitochondrial pathway is predicted to decrease or fail.</td>\n</tr>\n<tr>\n<td>d</td>\n<td>Compare total cellular protein abundance and mitochondrial-localized abundance using fractionation/imaging or related assays.</td>\n</tr>\n</tbody>\n</table>\n<p>Scoring nuance: successful protein translation is not identical to successful targeting or import into the organelle.</p>\n<h3>FRQ 5 — Ancestral Relationships and Alternative Explanations (4 points)</h3>\n<table>\n\n<thead>\n<tr>\n<th><strong>Criterion</strong></th>\n<th><strong>One-point scoring standard</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>A double membrane alone does not demonstrate endosymbiosis, and the inference overgeneralizes to all such structures.</td>\n</tr>\n<tr>\n<td>b</td>\n<td>Gives bacterial-like molecular phylogeny / ribosomal characteristics / division resembling binary fission / organelle DNA affinity.</td>\n</tr>\n<tr>\n<td>c</td>\n<td>Connects the feature to shared ancestry, preferably comparing independent evidence or evolutionary homology.</td>\n</tr>\n<tr>\n<td>d</td>\n<td>The mitochondrion is a specialized endosymbiotic organelle, whereas other internal membranes require distinct evidence about their origins.</td>\n</tr>\n</tbody>\n</table>\n<p>Scoring nuance: double membranes can contribute to a convergent argument, but do not independently establish evolutionary ancestry.</p>\n<h3>Scoring summary</h3>\n<table>\n\n<thead>\n<tr>\n<th><strong>Question</strong></th>\n<th><strong>Points</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>FRQ 1</td>\n<td>9</td>\n</tr>\n<tr>\n<td>FRQ 2</td>\n<td>9</td>\n</tr>\n<tr>\n<td>FRQ 3</td>\n<td>4</td>\n</tr>\n<tr>\n<td>FRQ 4</td>\n<td>4</td>\n</tr>\n<tr>\n<td>FRQ 5</td>\n<td>4</td>\n</tr>\n<tr>\n<td>TOTAL</td>\n<td>30</td>\n</tr>\n</tbody>\n</table>"
+}

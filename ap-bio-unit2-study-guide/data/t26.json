@@ -1,0 +1,464 @@
+{
+ "id": "t26",
+ "title": "Topic 2.6 Facilitated Diffusion",
+ "topic": "2.6",
+ "mcq": [
+  {
+   "n": 1,
+   "intro": "",
+   "stem": "Which molecular feature most directly explains why Na⁺ requires a protein pathway to cross the lipid bilayer?",
+   "ch": [
+    "Its charge interacts unfavorably with the nonpolar bilayer interior",
+    "Its small size prevents diffusion through any membrane",
+    "It forms ATP when it contacts phospholipids",
+    "Its charge makes it dissolve in the hydrophobic core"
+   ],
+   "key": "A",
+   "why": "<p>The hydrophobic core strongly disfavors passage of a hydrated charged ion.</p>"
+  },
+  {
+   "n": 2,
+   "intro": "",
+   "stem": "A membrane protein provides a water-filled pore through which K⁺ can pass. Which description best identifies its primary role?",
+   "ch": [
+    "Enzyme that synthesizes membrane lipids",
+    "Ion channel that supports facilitated diffusion",
+    "Pump that necessarily hydrolyzes ATP",
+    "Receptor that breaks down K⁺"
+   ],
+   "key": "B",
+   "why": "<p>An ion channel provides a selective route; passage down the electrochemical gradient need not consume ATP.</p>"
+  },
+  {
+   "n": 3,
+   "intro": "",
+   "stem": "In facilitated diffusion, the net movement of an uncharged solute is generally",
+   "ch": [
+    "from lower to higher concentration with ATP",
+    "independent of any concentration difference",
+    "from higher to lower concentration without direct energy input",
+    "always toward the side with more carrier proteins"
+   ],
+   "key": "C",
+   "why": "<p>Facilitated diffusion is passive and follows the solute concentration gradient.</p>"
+  },
+  {
+   "n": 4,
+   "intro": "",
+   "stem": "Which structure increases the rate of transmembrane water movement in many cells?",
+   "ch": [
+    "Golgi cisternae",
+    "A ribosome",
+    "A sodium-potassium ATPase",
+    "An aquaporin"
+   ],
+   "key": "D",
+   "why": "<p>Aquaporins are membrane channels that permit rapid water transport.</p>"
+  },
+  {
+   "n": 5,
+   "intro": "",
+   "stem": "Which statement distinguishes a carrier protein from a channel protein in a simple transport model?",
+   "ch": [
+    "A carrier changes conformation during transport, whereas a channel provides a passageway",
+    "Only channels can be selective",
+    "Only carriers can transport solutes passively",
+    "Carriers are composed of lipids rather than amino acids"
+   ],
+   "key": "A",
+   "why": "<p>Carriers commonly bind solutes and undergo conformational changes; channels form conduits.</p>"
+  },
+  {
+   "n": 6,
+   "intro": "",
+   "stem": "A nonpolar gas crosses a synthetic phospholipid bilayer without added proteins. Which pathway best explains its movement?",
+   "ch": [
+    "Exocytosis",
+    "Direct diffusion through the lipid bilayer",
+    "Carrier-mediated uptake requiring ATP",
+    "Passage through an aquaporin"
+   ],
+   "key": "B",
+   "why": "<p>Small nonpolar gases dissolve in and diffuse across the bilayer.</p>"
+  },
+  {
+   "n": 7,
+   "intro": "",
+   "stem": "A researcher blocks every available Na⁺ channel but does not damage the bilayer. What is the most likely immediate effect on passive Na⁺ movement?",
+   "ch": [
+    "Net Na⁺ flux must reverse",
+    "Na⁺ begins crossing readily through the hydrophobic core",
+    "Passive Na⁺ movement is strongly reduced",
+    "Na⁺ is transformed into uncharged Na"
+   ],
+   "key": "C",
+   "why": "<p>Charged ions generally need protein routes for appreciable membrane passage.</p>"
+  },
+  {
+   "n": 8,
+   "intro": "",
+   "stem": "Which observation best supports that solute uptake occurs by facilitated diffusion rather than active transport?",
+   "ch": [
+    "Uptake occurs only when ATP is added",
+    "Uptake is faster against the concentration gradient",
+    "Uptake depends on metabolic energy expenditure",
+    "Net uptake follows the concentration gradient without direct ATP use"
+   ],
+   "key": "D",
+   "why": "<p>Direction down gradient and absence of direct ATP use support a passive mechanism.</p>"
+  },
+  {
+   "n": 9,
+   "intro": "",
+   "stem": "At equal water-potential conditions, aquaporins chiefly affect the",
+   "ch": [
+    "rate at which water exchanges across the membrane",
+    "equilibrium direction of net water movement",
+    "chemical identity of water molecules",
+    "number of phospholipids synthesized"
+   ],
+   "key": "A",
+   "why": "<p>Aquaporins alter water permeability and rate, not the equilibrium direction.</p>"
+  },
+  {
+   "n": 10,
+   "intro": "",
+   "stem": "What property of the phospholipid bilayer chiefly limits diffusion of large polar molecules?",
+   "ch": [
+    "Its high concentration of DNA",
+    "The nonpolar interior of the lipid bilayer",
+    "Its ability to replicate independently",
+    "Its permanent positive electrical charge"
+   ],
+   "key": "B",
+   "why": "<p>The nonpolar interior inhibits permeation of large hydrophilic compounds.</p>"
+  },
+  {
+   "n": 11,
+   "intro": "",
+   "stem": "Which change most directly increases the number of available paths for facilitated uptake of a specific solute?",
+   "ch": [
+    "Reducing membrane area while holding all else constant",
+    "Lowering the solute concentration inside and outside equally",
+    "Increasing the density of its functional transport proteins",
+    "Eliminating all solute concentration differences"
+   ],
+   "key": "C",
+   "why": "<p>More functional transporters commonly increase capacity for facilitated uptake.</p>"
+  },
+  {
+   "n": 12,
+   "intro": "",
+   "stem": "Facilitated diffusion differs from ATP-driven transport because the facilitated pathway",
+   "ch": [
+    "always transports materials in vesicles",
+    "requires an organelle interior",
+    "moves every solute across every membrane",
+    "does not directly consume ATP to move solute down its gradient"
+   ],
+   "key": "D",
+   "why": "<p>Passive protein-mediated transport is not directly ATP-powered.</p>"
+  },
+  {
+   "n": 13,
+   "intro": "",
+   "stem": "Which observation is consistent with a selective K⁺ channel?",
+   "ch": [
+    "K⁺ crosses readily but a similarly charged ion is largely excluded",
+    "Every substance crosses at the same rate",
+    "K⁺ is converted to glucose while passing",
+    "Transport occurs only after vesicle fusion"
+   ],
+   "key": "A",
+   "why": "<p>Channel selectivity permits one ion preferentially.</p>"
+  },
+  {
+   "n": 14,
+   "intro": "",
+   "stem": "A mutation prevents an aquaporin from reaching the plasma membrane. Which parameter would most directly decrease?",
+   "ch": [
+    "Membrane cholesterol content",
+    "Water permeability through aquaporin pathways",
+    "ATP synthesis by ribosomes",
+    "Number of solutes dissolved in cytoplasm"
+   ],
+   "key": "B",
+   "why": "<p>Fewer functional aquaporins decrease that channel-mediated component of water permeability.</p>"
+  },
+  {
+   "n": 15,
+   "intro": "",
+   "stem": "In a typical graph of carrier-mediated initial uptake rate against external substrate concentration, leveling off at high concentration most directly indicates",
+   "ch": [
+    "all solutes have stopped moving",
+    "the bilayer has become impermeable to water",
+    "limited transporter availability or turnover",
+    "the external substrate is no longer present"
+   ],
+   "key": "C",
+   "why": "<p>Finite transporters give saturable flux when occupied or cycling near capacity.</p>"
+  },
+  {
+   "n": 16,
+   "intro": "<h4>Stimulus Set 1 — Glucose uptake</h4><p>A cell line has a membrane carrier for glucose. Investigators measure initial inward uptake while intracellular free glucose is held very low. Values below are illustrative experimental results.</p><table>\n\n<thead>\n<tr>\n<th>External glucose (mM)</th>\n<th>1</th>\n<th>2</th>\n<th>4</th>\n<th>8</th>\n<th>16</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Initial uptake rate (units/min)</td>\n<td>12</td>\n<td>20</td>\n<td>30</td>\n<td>40</td>\n<td>46</td>\n</tr>\n</tbody>\n</table>",
+   "stem": "Using Stimulus Set 1, which feature of the data most strongly suggests a finite number of carriers?",
+   "ch": [
+    "A declining increase in uptake rate as external glucose increases",
+    "A negative uptake rate at low glucose",
+    "A complete absence of uptake at all concentrations",
+    "A reversal of transport direction above 8 mM"
+   ],
+   "key": "A",
+   "why": "<p>Rates approach a plateau as carriers become occupied.</p>"
+  },
+  {
+   "n": 17,
+   "intro": "",
+   "stem": "Using Stimulus Set 1, approximately how much does the uptake rate increase when glucose rises from 2 mM to 4 mM?",
+   "ch": [
+    "5 units/min",
+    "10 units/min",
+    "20 units/min",
+    "30 units/min"
+   ],
+   "key": "B",
+   "why": "<p>30 − 20 = 10 units/min.</p>"
+  },
+  {
+   "n": 18,
+   "intro": "",
+   "stem": "Using Stimulus Set 1, what is the best prediction if functional carrier number is halved while substrate concentration remains high?",
+   "ch": [
+    "Uptake becomes active transport",
+    "Uptake must reverse direction",
+    "Maximum uptake rate will decrease",
+    "External glucose becomes nonpolar"
+   ],
+   "key": "C",
+   "why": "<p>A lower number of functional carriers reduces the potential maximum flux.</p>"
+  },
+  {
+   "n": 19,
+   "intro": "",
+   "stem": "Using Stimulus Set 1, which control best isolates carrier-dependent glucose movement?",
+   "ch": [
+    "An unrelated cell line grown at a different temperature",
+    "A trial with glucose but no cells",
+    "An experiment that changes glucose and oxygen simultaneously",
+    "The same vesicles with the carrier selectively inactivated"
+   ],
+   "key": "D",
+   "why": "<p>A selectively inactivated-carrier control tests the contribution of the carrier.</p>"
+  },
+  {
+   "n": 20,
+   "intro": "",
+   "stem": "Using Stimulus Set 1, what evidence would most strongly support passive rather than ATP-coupled inward glucose transport?",
+   "ch": [
+    "When the glucose gradient is reversed, net carrier-mediated flux reverses without direct ATP input",
+    "Uptake remains inward against every imposed concentration gradient",
+    "Carrier activity occurs only with ATP hydrolysis",
+    "Uptake never approaches saturation"
+   ],
+   "key": "A",
+   "why": "<p>Reversal with the gradient and lack of direct ATP dependence support facilitated diffusion.</p>"
+  },
+  {
+   "n": 21,
+   "intro": "<h4>Stimulus Set 2 — Aquaporin experiment</h4><p>Two cell populations are exposed to an identical osmotic driving force. Group A has normal aquaporin expression. Group B has a loss-of-function aquaporin variant. Investigators measure the first 20 seconds of volume change.</p><table>\n\n<thead>\n<tr>\n<th>Group</th>\n<th>Normal A</th>\n<th>Variant B</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Initial volume-change rate (%/s)</td>\n<td>1.8</td>\n<td>0.5</td>\n</tr>\n<tr>\n<td>Final relative volume after equilibrium</td>\n<td>0.85</td>\n<td>0.85</td>\n</tr>\n</tbody>\n</table>",
+   "stem": "Using Stimulus Set 2, which conclusion is best supported?",
+   "ch": [
+    "Water cannot cross the variant membrane",
+    "Aquaporin loss reduces the initial rate of volume change",
+    "Aquaporins directly determine the final osmotic equilibrium",
+    "The variant produces ATP more slowly"
+   ],
+   "key": "B",
+   "why": "<p>A and B reach the same final state at different rates.</p>"
+  },
+  {
+   "n": 22,
+   "intro": "",
+   "stem": "Using Stimulus Set 2, the normal group changes volume at approximately how many times the variant rate?",
+   "ch": [
+    "1.3 times",
+    "2.0 times",
+    "3.6 times",
+    "7.2 times"
+   ],
+   "key": "C",
+   "why": "<p>1.8/0.5 = 3.6.</p>"
+  },
+  {
+   "n": 23,
+   "intro": "",
+   "stem": "Using Stimulus Set 2, which prediction follows if group B expresses additional functional aquaporins?",
+   "ch": [
+    "Its final osmotic equilibrium must reverse",
+    "Its cells would no longer contain water",
+    "The external osmotic condition must change",
+    "Its initial water-transfer rate would likely increase"
+   ],
+   "key": "D",
+   "why": "<p>Adding functional aquaporins increases membrane water permeability under identical driving force.</p>"
+  },
+  {
+   "n": 24,
+   "intro": "",
+   "stem": "Using Stimulus Set 2, why does the equal final relative volume not disprove aquaporin involvement?",
+   "ch": [
+    "Aquaporins alter the kinetics rather than necessarily the equilibrium volume",
+    "Aquaporins chemically destroy water at equilibrium",
+    "The final volume measures ATP synthesis",
+    "Aquaporins transport solutes instead of water"
+   ],
+   "key": "A",
+   "why": "<p>Channel abundance changes transport rate; the final condition depends on osmotic balance.</p>"
+  },
+  {
+   "n": 25,
+   "intro": "",
+   "stem": "Using Stimulus Set 2, which additional measurement would most directly help confirm that the treatment changed channel abundance?",
+   "ch": [
+    "Ribosomal RNA sequence of unrelated cells",
+    "Membrane-localized aquaporin protein abundance",
+    "The number of mitochondria in a leaf cell",
+    "Mass of external solute before dissolving"
+   ],
+   "key": "B",
+   "why": "<p>Membrane-localized channel quantification directly tests the proposed mechanism.</p>"
+  },
+  {
+   "n": 26,
+   "intro": "<h4>Stimulus Set 3 — Ion-channel disruption</h4><p>Inside and outside ion concentrations are controlled. A membrane contains selective K⁺ channels. The external side is defined as 0 mV, and investigators alter channel number without changing the initial K⁺ concentration gradient.</p><table>\n\n<thead>\n<tr>\n<th>Condition</th>\n<th>Control</th>\n<th>50% fewer functional channels</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Initial K⁺ flux (units/min)</td>\n<td>24</td>\n<td>13</td>\n</tr>\n<tr>\n<td>Direction of net K⁺ movement</td>\n<td>Outward</td>\n<td>Outward</td>\n</tr>\n</tbody>\n</table>",
+   "stem": "Using Stimulus Set 3, what most directly explains the lower initial K⁺ flux in the modified condition?",
+   "ch": [
+    "The lipid bilayer became entirely nonpolar",
+    "The number of K⁺ ions was reduced to zero",
+    "There are fewer available K⁺ conduction pathways",
+    "K⁺ acquired a negative charge"
+   ],
+   "key": "C",
+   "why": "<p>Fewer functioning channels mean fewer opportunities for ions to cross.</p>"
+  },
+  {
+   "n": 27,
+   "intro": "",
+   "stem": "Using Stimulus Set 3, which variable should be kept constant to evaluate the effect of channel number alone?",
+   "ch": [
+    "The number of replicate trials must be zero",
+    "Every ion concentration must be unmeasured",
+    "The outcome variable must be renamed",
+    "The initial electrochemical gradient across the membrane"
+   ],
+   "key": "D",
+   "why": "<p>Electrochemical driving force should be controlled when testing channel abundance.</p>"
+  },
+  {
+   "n": 28,
+   "intro": "",
+   "stem": "Using Stimulus Set 3, what prediction is best supported for nearly complete channel blockade?",
+   "ch": [
+    "K⁺ flux through that channel pathway approaches zero",
+    "K⁺ flux necessarily doubles",
+    "Membrane phospholipids become channels",
+    "K⁺ movement changes to exocytosis"
+   ],
+   "key": "A",
+   "why": "<p>Blockade removes the principal K⁺ channel-mediated pathway under the conditions stated.</p>"
+  },
+  {
+   "n": 29,
+   "intro": "",
+   "stem": "Using Stimulus Set 3, why does the direction of K⁺ movement remain outward?",
+   "ch": [
+    "Channel number determines the equilibrium ion concentrations",
+    "Reduced channel number changes rate but not the specified initial driving-force direction",
+    "K⁺ no longer carries positive charge",
+    "All membrane proteins use ATP"
+   ],
+   "key": "B",
+   "why": "<p>Direction is set by the electrochemical gradient, which is held constant.</p>"
+  },
+  {
+   "n": 30,
+   "intro": "",
+   "stem": "Using Stimulus Set 3, which additional measurement would reveal a consequence of ion movement for membrane polarization?",
+   "ch": [
+    "External oxygen mass",
+    "Glucose uptake in a different tissue",
+    "Electrical potential difference across the membrane",
+    "Number of cisternae in Golgi apparatus"
+   ],
+   "key": "C",
+   "why": "<p>A membrane-voltage measurement assesses charge separation and polarization.</p>"
+  },
+  {
+   "n": 31,
+   "intro": "<h4>Stimulus Set 4 — Competing molecules</h4><p>Membrane vesicles contain a carrier that recognizes solute X. Solutes X and Y are similar in size; Y binds the carrier but is not transported. Rates are recorded at constant X and progressively higher Y.</p><table>\n\n<thead>\n<tr>\n<th>Y concentration (mM)</th>\n<th>0</th>\n<th>2</th>\n<th>6</th>\n<th>12</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>X uptake (units/min)</td>\n<td>30</td>\n<td>24</td>\n<td>15</td>\n<td>10</td>\n</tr>\n</tbody>\n</table>",
+   "stem": "Using Stimulus Set 4, what explanation is most consistent with the effect of solute Y?",
+   "ch": [
+    "Y increases the free energy released by glucose breakdown",
+    "Y makes the membrane disappear",
+    "Y opens additional aquaporins",
+    "Y occupies a binding site that otherwise supports uptake of X"
+   ],
+   "key": "D",
+   "why": "<p>Binding without passage can competitively limit access of X to the carrier.</p>"
+  },
+  {
+   "n": 32,
+   "intro": "",
+   "stem": "Using Stimulus Set 4, approximately what percentage decrease in X uptake occurs between 0 and 6 mM Y?",
+   "ch": [
+    "50%",
+    "25%",
+    "15%",
+    "75%"
+   ],
+   "key": "A",
+   "why": "<p>(30−15)/30 × 100 = 50%.</p>"
+  },
+  {
+   "n": 33,
+   "intro": "",
+   "stem": "Using Stimulus Set 4, which further trial best tests whether the effect is due to competition for the carrier?",
+   "ch": [
+    "Remove X in every trial",
+    "Increase X while keeping Y fixed and measure whether X uptake recovers",
+    "Add a new tissue with unknown carrier expression",
+    "Measure only vesicle color"
+   ],
+   "key": "B",
+   "why": "<p>Competitive effects often can be partly overcome with more transported substrate.</p>"
+  },
+  {
+   "n": 34,
+   "intro": "",
+   "stem": "Using Stimulus Set 4, why is the inference that Y is transported not supported?",
+   "ch": [
+    "The data prove that Y is broken down by the carrier",
+    "Y is necessarily nonpolar",
+    "Only uptake of X was measured; Y flux was not measured",
+    "Carrier proteins never bind nontransported molecules"
+   ],
+   "key": "C",
+   "why": "<p>Reduced X uptake is compatible with binding, but Y transport requires direct testing.</p>"
+  },
+  {
+   "n": 35,
+   "intro": "",
+   "stem": "Using Stimulus Set 4, which observation would weaken the hypothesis that Y specifically blocks carrier access?",
+   "ch": [
+    "X uptake decreases with Y addition",
+    "The carrier binds X in a purified assay",
+    "The effects are repeatable in three replicates",
+    "Y similarly reduces passage of a freely diffusing nonpolar tracer"
+   ],
+   "key": "D",
+   "why": "<p>An effect on unrelated passive diffusion suggests nonspecific membrane damage.</p>"
+  }
+ ],
+ "frq": "<h3>1 | Carrier kinetics and experimental design [9 points]</h3>\n<p>A cultured-cell preparation contains a glucose carrier. Intracellular free glucose is maintained near zero during short uptake assays. External glucose (mM): 1, 2, 4, 8, 16; measured initial uptake (units/min): 12, 20, 30, 40, 46. In a second treatment, the carrier is partially blocked.</p>\n<table>\n\n<thead>\n<tr>\n<th>External glucose (mM)</th>\n<th>1</th>\n<th>2</th>\n<th>4</th>\n<th>8</th>\n<th>16</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Initial uptake (units/min)</td>\n<td>12</td>\n<td>20</td>\n<td>30</td>\n<td>40</td>\n<td>46</td>\n</tr>\n</tbody>\n</table>\n<p><strong>(a) [1 point]</strong> Describe the trend in uptake rate as external glucose increases.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(b) [2 points]</strong> Calculate the percentage increase in uptake between 2 mM and 4 mM. Show work.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(c) [2 points]</strong> Explain why the pattern is consistent with a limited number of functional carriers.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(d) [1 point]</strong> Identify an appropriate negative control that isolates carrier-mediated uptake.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(e) [2 points]</strong> Predict the effect of partial carrier blockade on initial uptake rate at 16 mM and justify your prediction.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(f) [1 point]</strong> Explain why the saturating curve alone cannot establish that the uptake is passive.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<h3>2 | Aquaporins and equilibrium [9 points]</h3>\n<p>Investigators compare matched cell populations in a fixed osmotic environment. Control cells show an initial volume-change rate of 1.8% per second and an aquaporin variant shows 0.5% per second. Both reach a relative equilibrium volume of 0.85.</p>\n<p><strong>(a) [1 point]</strong> Identify the membrane protein responsible for rapid water passage.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(b) [2 points]</strong> Calculate the ratio of the control to variant initial rates.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(c) [2 points]</strong> Describe the difference between the initial response and equilibrium response of the two groups.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(d) [2 points]</strong> Explain why lower aquaporin activity changes rate but need not change the final equilibrium volume.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(e) [2 points]</strong> Predict the initial response to adding functional aquaporins to the variant and justify the prediction.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<h3>3 | Ion channels and membrane polarization [4 points]</h3>\n<p>In an artificial membrane, selective K⁺ channels permit outward K⁺ movement under a defined electrochemical gradient. Investigators measure outward flux and membrane voltage before and after a selective channel blocker is added.</p>\n<p><img src=\"assets/img/t26/321aa98fa6.png\"/></p>\n<p><strong>(a) [1 point]</strong> Describe the protein pathway that enables K⁺ movement through the membrane.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(b) [1 point]</strong> Predict how outward K⁺ flux changes immediately following selective channel blockade.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(c) [1 point]</strong> Explain why the K⁺ flux direction does not necessarily reverse when channels are blocked.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(d) [1 point]</strong> Identify a measurement that would detect a change in membrane polarization.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<h3>4 | Carrier specificity and competing ligand [4 points]</h3>\n<p>Artificial vesicles contain a carrier selective for solute X. Y binds the carrier but is not transported. X uptake (units/min) with 0, 2, 6, 12 mM Y is 30, 24, 15, 10 respectively; X concentration is constant.</p>\n<table>\n\n<thead>\n<tr>\n<th>Y (mM)</th>\n<th>0</th>\n<th>2</th>\n<th>6</th>\n<th>12</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>X uptake (units/min)</td>\n<td>30</td>\n<td>24</td>\n<td>15</td>\n<td>10</td>\n</tr>\n</tbody>\n</table>\n<p><strong>(a) [1 point]</strong> Identify the independent variable.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(b) [1 point]</strong> Calculate the percentage reduction in X uptake when Y rises from 0 to 6 mM.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(c) [1 point]</strong> Explain a molecular mechanism consistent with the data.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(d) [1 point]</strong> Justify why the data do not prove Y is itself transported.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<h3>5 | Molecular structure and transport route [4 points]</h3>\n<p>A researcher compares three substances across a pure phospholipid bilayer and a protein-containing membrane: a small nonpolar gas, Na⁺, and a large polar sugar. Temperature and concentration differences are controlled.</p>\n<p><strong>(a) [1 point]</strong> Identify the substance most likely to cross the pure bilayer readily.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(b) [1 point]</strong> Explain why Na⁺ crosses the pure bilayer poorly.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(c) [1 point]</strong> Predict the effect of adding an appropriately selective sugar carrier on the initial inward sugar flux when external sugar concentration is higher.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>\n<p><strong>(d) [1 point]</strong> Explain why the increased inward sugar flux in part (c) need not consume ATP directly.</p>\n<p>____________________________________________________________________________</p>\n<p>____________________________________________________________________________</p>",
+ "scoring": "<h3>1 | Carrier kinetics and experimental design [9 points]</h3>\n<p><strong>(a) 1 pt —</strong> Uptake increases with concentration, but successive gains become smaller or rate approaches a plateau.</p>\n<p><strong>(b) 2 pt —</strong> (30−20)/20 ×100 = 50%; expression and correct result each earn one point.</p>\n<p><strong>(c) 2 pt —</strong> Carrier sites/turnover are finite (1); at elevated substrate concentrations many are occupied, so rate approaches a maximum (1).</p>\n<p><strong>(d) 1 pt —</strong> Matched cells/vesicles with the carrier specifically disabled, keeping other conditions identical.</p>\n<p><strong>(e) 2 pt —</strong> Rate decreases (1); fewer functional carriers are available to transport glucose (1).</p>\n<p><strong>(f) 1 pt —</strong> ATP-dependent transport processes may also exhibit saturable kinetics; energy dependence or flux direction must be assessed.</p>\n<p>Marking note: Answers must respond to the specified command word (identify, describe, explain, predict, calculate or justify).</p>\n<h3>2 | Aquaporins and equilibrium [9 points]</h3>\n<p><strong>(a) 1 pt —</strong> Aquaporin.</p>\n<p><strong>(b) 2 pt —</strong> 1.8/0.5=3.6; correct setup (1) and answer (1).</p>\n<p><strong>(c) 2 pt —</strong> Initial rates differ (control faster) (1); final relative volumes are identical at 0.85 (1).</p>\n<p><strong>(d) 2 pt —</strong> Fewer functional water channels reduce membrane permeability (1); the equilibrium condition is governed by the same external/internal water-potential conditions, not speed (1).</p>\n<p><strong>(e) 2 pt —</strong> Initial rate increases (1) because additional channels permit more rapid passive water movement (1).</p>\n<p>Marking note: Answers must respond to the specified command word (identify, describe, explain, predict, calculate or justify).</p>\n<h3>3 | Ion channels and membrane polarization [4 points]</h3>\n<p><strong>(a) 1 pt —</strong> Selective hydrophilic ion channel.</p>\n<p><strong>(b) 1 pt —</strong> Outward K⁺ flux through the blocked pathway decreases.</p>\n<p><strong>(c) 1 pt —</strong> Blocking pathways changes permeability, not the existing electrochemical driving force.</p>\n<p><strong>(d) 1 pt —</strong> Transmembrane electrical potential difference (membrane voltage).</p>\n<p>Marking note: Answers must respond to the specified command word (identify, describe, explain, predict, calculate or justify).</p>\n<h3>4 | Carrier specificity and competing ligand [4 points]</h3>\n<p><strong>(a) 1 pt —</strong> Concentration of Y.</p>\n<p><strong>(b) 1 pt —</strong> (30−15)/30 ×100 = 50%.</p>\n<p><strong>(c) 1 pt —</strong> Y occupies carrier binding sites, competing with X and reducing its uptake.</p>\n<p><strong>(d) 1 pt —</strong> Only X uptake was measured; there is no direct measurement of Y flux.</p>\n<p>Marking note: Answers must respond to the specified command word (identify, describe, explain, predict, calculate or justify).</p>\n<h3>5 | Molecular structure and transport route [4 points]</h3>\n<p><strong>(a) 1 pt —</strong> Small nonpolar gas.</p>\n<p><strong>(b) 1 pt —</strong> The charged/hydrated ion encounters an unfavorable hydrophobic bilayer core.</p>\n<p><strong>(c) 1 pt —</strong> Inward sugar flux increases.</p>\n<p><strong>(d) 1 pt —</strong> The carrier enables passive movement down the sugar concentration gradient.</p>\n<p>Marking note: Answers must respond to the specified command word (identify, describe, explain, predict, calculate or justify).</p>\n<h3>Mark allocation summary</h3>\n<table>\n\n<thead>\n<tr>\n<th>Question</th>\n<th>Maximum points</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>9</td>\n</tr>\n<tr>\n<td>2</td>\n<td>9</td>\n</tr>\n<tr>\n<td>3</td>\n<td>4</td>\n</tr>\n<tr>\n<td>4</td>\n<td>4</td>\n</tr>\n<tr>\n<td>5</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Total</td>\n<td>30</td>\n</tr>\n</tbody>\n</table>"
+}

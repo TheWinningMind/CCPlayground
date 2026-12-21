@@ -1,0 +1,919 @@
+{
+ "id": "t21",
+ "title": "Topic 2.1 Cell Structure and Function",
+ "topic": "2.1",
+ "mcq": [
+  {
+   "n": 1,
+   "intro": "",
+   "stem": "Which combination of molecules makes up a ribosome?",
+   "ch": [
+    "rRNA and lipids",
+    "rRNA and proteins",
+    "DNA and proteins",
+    "mRNA and proteins"
+   ],
+   "key": "B",
+   "why": "<p>Ribosomes are composed of rRNA and proteins. Although mRNA interacts with ribosomes during translation, mRNA is not a structural component of the ribosome. Genomic DNA also does not form a structural part of a ribosome.</p>"
+  },
+  {
+   "n": 2,
+   "intro": "",
+   "stem": "Which statement correctly describes the membrane organization of a ribosome?",
+   "ch": [
+    "It has no surrounding membrane.",
+    "It is enclosed by a single lipid bilayer.",
+    "It has a double-membrane envelope.",
+    "Its membrane is continuous with rough ER."
+   ],
+   "key": "A",
+   "why": "<p>Ribosomes have no surrounding lipid membrane, whether free in the cytosol or associated with rough ER. A ribosome is not enclosed by either a single bilayer or a double-membrane envelope.</p>"
+  },
+  {
+   "n": 3,
+   "intro": "",
+   "stem": "Ribosomes occur in bacteria, plants, and animals and carry out mRNA-directed protein synthesis in all three groups. Which conclusion is best supported by this observation?",
+   "ch": [
+    "Protein synthesis is a broadly conserved cellular process.",
+    "All ribosomes have identical protein and rRNA sequences.",
+    "Ribosomes originated independently in each lineage.",
+    "Only eukaryotes carry out mRNA-directed protein synthesis."
+   ],
+   "key": "A",
+   "why": "<p>Ribosomes carry out mRNA-directed protein synthesis across bacteria and eukaryotes. This supports conservation of a fundamental biological process and is consistent with common ancestry; conserved function does not require identical molecular sequences.</p>"
+  },
+  {
+   "n": 4,
+   "intro": "",
+   "stem": "What information does a ribosome directly use to determine the amino acid sequence of a protein?",
+   "ch": [
+    "The nucleotide sequence of ribosomal RNA",
+    "The nucleotide sequence of mRNA",
+    "The DNA sequence directly, without an RNA intermediate",
+    "The order of phospholipids in rough ER membranes"
+   ],
+   "key": "B",
+   "why": "<p>The ribosome reads the mRNA nucleotide sequence to determine the sequence of amino acids in a polypeptide. DNA provides genetic information but is not the immediate template read by the translating ribosome.</p>"
+  },
+  {
+   "n": 5,
+   "intro": "",
+   "stem": "Which description best identifies the endomembrane system?",
+   "ch": [
+    "The organelles that perform aerobic respiration and photosynthesis",
+    "All cytoplasmic structures that lack membranes",
+    "An interacting group of membranes involved in processing and trafficking cellular materials",
+    "The internal cytoskeleton that moves organelles"
+   ],
+   "key": "C",
+   "why": "<p>The endomembrane system includes ER, Golgi complex, the nuclear envelope, lysosomes, vacuoles, transport vesicles, and the plasma membrane. Mitochondria and chloroplasts are not members of this trafficking system.</p>"
+  },
+  {
+   "n": 6,
+   "intro": "",
+   "stem": "In addition to its role in intracellular transport, the endoplasmic reticulum helps a cell by",
+   "ch": [
+    "generating most ATP by aerobic respiration.",
+    "modifying secreted proteins in flattened Golgi sacs.",
+    "providing structural support that contributes to cell shape.",
+    "storing water to maintain plant-cell turgor."
+   ],
+   "key": "C",
+   "why": "<p>The ER provides structural support and facilitates transport within cells. Major aerobic ATP production occurs in mitochondria; bulk protein modification and sorting are Golgi functions, and plant-cell turgor is supported by the central vacuole.</p>"
+  },
+  {
+   "n": 7,
+   "intro": "",
+   "stem": "What structural feature distinguishes rough endoplasmic reticulum from smooth endoplasmic reticulum?",
+   "ch": [
+    "The rough ER has ribosomes associated with its surface.",
+    "Only smooth ER has a membrane continuous with the nuclear envelope.",
+    "Rough ER encloses the cell’s digestive hydrolytic enzymes.",
+    "Smooth ER contains the ribosomes required for lipid synthesis."
+   ],
+   "key": "A",
+   "why": "<p>Membrane-associated ribosomes distinguish rough ER from smooth ER. Smooth ER lacks those attached ribosomes and instead contributes to lipid synthesis and detoxification.</p>"
+  },
+  {
+   "n": 8,
+   "intro": "",
+   "stem": "A newly synthesized protein will be released from a cell. Which structure is most directly associated with its initial synthesis for the secretory pathway?",
+   "ch": [
+    "Ribosomes associated with rough ER",
+    "Ribosomes free in the cytosol",
+    "Ribosomes in the mitochondrial matrix",
+    "Ribosomes within the Golgi lumen"
+   ],
+   "key": "A",
+   "why": "<p>Proteins destined for secretion are generally translated on ribosomes associated with the rough ER. Free ribosomes commonly produce cytosolic proteins; mitochondrial ribosomes serve organellar protein synthesis.</p>"
+  },
+  {
+   "n": 9,
+   "intro": "",
+   "stem": "Which cellular activity is most directly associated with smooth endoplasmic reticulum?",
+   "ch": [
+    "Modification of secreted proteins after translation",
+    "Synthesis of membrane-bound ribosomal subunits",
+    "Digestion of cellular cargo by hydrolytic enzymes",
+    "Synthesis of cellular lipids"
+   ],
+   "key": "D",
+   "why": "<p>Smooth ER contributes to the synthesis of cellular lipids. Rough-ER-associated ribosomes participate in protein synthesis; Golgi is associated with protein processing and lysosomes with digestion.</p>"
+  },
+  {
+   "n": 10,
+   "intro": "",
+   "stem": "Cells that process potentially harmful chemical compounds frequently rely on which organelle for detoxification?",
+   "ch": [
+    "Rough endoplasmic reticulum",
+    "Golgi complex",
+    "Smooth endoplasmic reticulum",
+    "Lysosome"
+   ],
+   "key": "C",
+   "why": "<p>Smooth ER is associated with detoxification. Rough ER has membrane-associated ribosomes, Golgi modifies and packages proteins, and lysosomes digest cellular cargo.</p>"
+  },
+  {
+   "n": 11,
+   "intro": "",
+   "stem": "Which description most accurately identifies the structure of the Golgi complex?",
+   "ch": [
+    "A double-membrane organelle with folds that increase surface area",
+    "A network of membrane sacs with ribosomes on the surface",
+    "An interconnected network of smooth membrane tubules",
+    "A series of flattened membrane sacs"
+   ],
+   "key": "D",
+   "why": "<p>The Golgi complex consists of stacked flattened membrane sacs (cisternae). Rough ER carries attached ribosomes, smooth ER has tubular membrane regions, and mitochondria have double membranes with folded inner membranes.</p>"
+  },
+  {
+   "n": 12,
+   "intro": "",
+   "stem": "Which activity is directly associated with proteins passing through the Golgi complex?",
+   "ch": [
+    "Translation of mRNA into a polypeptide",
+    "Synthesis of ribosomal RNA",
+    "Aerobic ATP production in folded inner membranes",
+    "Chemical modification that can affect protein function"
+   ],
+   "key": "D",
+   "why": "<p>The Golgi modifies newly synthesized proteins, and such modifications can influence their function or targeting. Ribosomes translate mRNA, smooth ER synthesizes lipids, and mitochondria participate in aerobic ATP production.</p>"
+  },
+  {
+   "n": 13,
+   "intro": "",
+   "stem": "Transport vesicles most directly contribute to the endomembrane system by",
+   "ch": [
+    "generating ATP for trafficking reactions.",
+    "moving free ribosomes between the ER and Golgi.",
+    "carrying cellular products between membrane compartments.",
+    "degrading all newly synthesized secretory proteins."
+   ],
+   "key": "C",
+   "why": "<p>Transport vesicles move cargo between components of the endomembrane system. Ribosomes—not vesicles—synthesize proteins, and transport vesicles are not the main sites of ATP generation or wholesale degradation.</p>"
+  },
+  {
+   "n": 14,
+   "intro": "",
+   "stem": "Which cellular structure is included in the endomembrane system?",
+   "ch": [
+    "Nuclear envelope",
+    "Inner mitochondrial membrane",
+    "Chloroplast envelope",
+    "Cytosolic ribosome"
+   ],
+   "key": "A",
+   "why": "<p>The nuclear envelope is a component of the endomembrane system. Mitochondrial and chloroplast membranes are separate from it, and cytosolic ribosomes lack a surrounding membrane.</p>"
+  },
+  {
+   "n": 15,
+   "intro": "",
+   "stem": "Which feature is shared by mitochondria and chloroplasts?",
+   "ch": [
+    "Both contain enzymes for digestion of cellular cargo.",
+    "Both receive proteins directly from the Golgi for secretion.",
+    "They are surrounded by two membranes.",
+    "Both belong to the endomembrane system."
+   ],
+   "key": "C",
+   "why": "<p>Both mitochondria and chloroplasts possess outer and inner membranes. They perform distinct energy-related functions and are not classified as members of the endomembrane system.</p>"
+  },
+  {
+   "n": 16,
+   "intro": "<p><img alt=\"Figure 2. Mitochondrion showing the smooth outer membrane and the folded inner membrane.\" src=\"assets/img/t21/1262f5c419.png\"/></p><p>Figure 2. Mitochondrion showing the smooth outer membrane and the folded inner membrane.</p>",
+   "stem": "Refer to Figure 2. Which mitochondrial structure increases the inner-membrane surface available for ATP synthesis?",
+   "ch": [
+    "Folds of the inner membrane",
+    "The inner surface of the smooth outer membrane",
+    "The fluid-filled mitochondrial matrix",
+    "The space between the two mitochondrial membranes"
+   ],
+   "key": "A",
+   "why": "<p>Cristae are folds of the mitochondrial inner membrane. Their additional membrane area supports efficient ATP synthesis; the outer membrane and mitochondrial matrix are different structural regions.</p>"
+  },
+  {
+   "n": 17,
+   "intro": "",
+   "stem": "Which cellular process is most directly associated with mitochondria?",
+   "ch": [
+    "Modification of secreted proteins",
+    "Digestion of ingested macromolecules",
+    "Aerobic cellular respiration",
+    "Synthesis of lipids for the endomembrane system"
+   ],
+   "key": "C",
+   "why": "<p>Mitochondria provide compartments used in aerobic cellular respiration, which is linked to ATP production. The other processes are performed mainly by Golgi, vacuoles, and lysosomes.</p>"
+  },
+  {
+   "n": 18,
+   "intro": "",
+   "stem": "Which organelle contains hydrolytic enzymes that digest cellular material?",
+   "ch": [
+    "Golgi complex",
+    "Smooth endoplasmic reticulum",
+    "Central vacuole",
+    "Lysosome"
+   ],
+   "key": "D",
+   "why": "<p>Lysosomes are membrane-enclosed sacs that contain hydrolytic enzymes used in intracellular digestion.</p>"
+  },
+  {
+   "n": 19,
+   "intro": "",
+   "stem": "In addition to intracellular digestion, lysosomes can contribute to",
+   "ch": [
+    "programmed cell death (apoptosis).",
+    "assembly of ribosomes for the rough ER.",
+    "synthesis of secreted membrane proteins.",
+    "aerobic ATP synthesis across a folded inner membrane."
+   ],
+   "key": "A",
+   "why": "<p>Lysosomes contain hydrolytic enzymes that digest intracellular material and may contribute to programmed cell death. Protein synthesis is carried out by ribosomes, not lysosomes.</p>"
+  },
+  {
+   "n": 20,
+   "intro": "<p><img alt=\"Figure 3. Simplified mature plant cell with a large central vacuole.\" src=\"assets/img/t21/6097f858a5.png\"/></p><p>Figure 3. Simplified mature plant cell with a large central vacuole.</p>",
+   "stem": "Refer to Figure 3. What is the most direct contribution of the large central vacuole to a plant cell?",
+   "ch": [
+    "Processing newly synthesized secretory proteins",
+    "Maintaining turgor pressure through storage of water and dissolved materials",
+    "Degrading most intracellular cargo by hydrolysis",
+    "Synthesizing proteins from mRNA templates"
+   ],
+   "key": "B",
+   "why": "<p>The large central vacuole stores water and dissolved substances and helps maintain the internal pressure supporting plant cells. The other functions belong primarily to Golgi, mitochondria, and ribosomes.</p>"
+  },
+  {
+   "n": 21,
+   "intro": "<p><img alt=\"Figure 1. Schematic pathway for a secretory protein. Labels A–E identify cellular structures.\" src=\"assets/img/t21/2546f36e40.png\"/></p><p>Figure 1. Schematic pathway for a secretory protein. Labels A–E identify cellular structures.</p>",
+   "stem": "In the model in Figure 1, which label identifies the non-membrane-bound structure involved in translation?",
+   "ch": [
+    "C",
+    "D",
+    "A",
+    "B"
+   ],
+   "key": "C",
+   "why": "<p>Label A points to a ribosome associated with the rough ER. Ribosomes carry out translation and lack a surrounding membrane; B is the ER, C a transport vesicle, and D the Golgi complex.</p>"
+  },
+  {
+   "n": 22,
+   "intro": "",
+   "stem": "In Figure 1, which label identifies the compartment associated with membrane-bound ribosomes and the early processing of secreted proteins?",
+   "ch": [
+    "E",
+    "D",
+    "C",
+    "B"
+   ],
+   "key": "D",
+   "why": "<p>Label B identifies rough ER. It is associated with ribosomes and supplies a membrane compartment for newly synthesized secretory proteins.</p>"
+  },
+  {
+   "n": 23,
+   "intro": "",
+   "stem": "Which label in Figure 1 identifies the membrane-bound carrier shown moving products from ER toward Golgi?",
+   "ch": [
+    "D",
+    "C",
+    "E",
+    "A"
+   ],
+   "key": "B",
+   "why": "<p>Label C identifies a transport vesicle between rough ER and Golgi. Vesicles move cargo between the major components of the endomembrane system.</p>"
+  },
+  {
+   "n": 24,
+   "intro": "",
+   "stem": "Which label in Figure 1 identifies the flattened membrane sacs that modify and package proteins?",
+   "ch": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "key": "D",
+   "why": "<p>Label D is the Golgi complex, recognizable from its stack of flattened sacs. Its functions include modifying proteins and packaging them for transport.</p>"
+  },
+  {
+   "n": 25,
+   "intro": "",
+   "stem": "Which labeled structure in Figure 1 forms the boundary across which proteins can be released outside the cell?",
+   "ch": [
+    "B",
+    "E",
+    "A",
+    "D"
+   ],
+   "key": "B",
+   "why": "<p>Label E identifies the plasma membrane, the boundary of the cell and a component of the endomembrane system. Secretory vesicles can deliver cargo to this boundary for release.</p>"
+  },
+  {
+   "n": 26,
+   "intro": "",
+   "stem": "How do vacuoles in typical animal cells compare with the large central vacuole in a mature plant cell?",
+   "ch": [
+    "Animal-cell vacuoles are generally smaller and more numerous.",
+    "Animal-cell vacuoles are normally continuous with the nuclear envelope.",
+    "Animal cells generally have one vacuole occupying most of the cell.",
+    "Animal cells lack membrane-bound compartments for storage."
+   ],
+   "key": "A",
+   "why": "<p>Animal cells can have multiple relatively small vacuoles for storage, whereas a mature plant cell typically has one prominent central vacuole that also supports turgor.</p>"
+  },
+  {
+   "n": 27,
+   "intro": "",
+   "stem": "Which type of organism typically contains chloroplasts?",
+   "ch": [
+    "Most fungi that store sugars",
+    "Plants and photosynthetic algae",
+    "Animals that consume plants",
+    "Bacteria capable of photosynthesis"
+   ],
+   "key": "B",
+   "why": "<p>Chloroplasts are characteristic of plants and photosynthetic algae and are the sites of photosynthesis in those organisms.</p>"
+  },
+  {
+   "n": 28,
+   "intro": "<p><img alt=\"Figure 4. Simplified chloroplast showing its double-membrane envelope and internal membranes.\" src=\"assets/img/t21/e67590e20a.png\"/></p><p>Figure 4. Simplified chloroplast showing its double-membrane envelope and internal membranes.</p>",
+   "stem": "Which statement correctly describes the chloroplast envelope shown in Figure 4?",
+   "ch": [
+    "It is a single protein layer without membranes.",
+    "It consists only of a cell wall.",
+    "It contains an outer membrane and an inner membrane.",
+    "It lacks a boundary separating organelle and cytosol."
+   ],
+   "key": "C",
+   "why": "<p>Chloroplasts possess a double-membrane envelope. This structural feature distinguishes the organelle from several single-membrane endomembrane components.</p>"
+  },
+  {
+   "n": 29,
+   "intro": "",
+   "stem": "What is the major cellular process that occurs in chloroplasts?",
+   "ch": [
+    "Intracellular digestion by hydrolytic enzymes",
+    "Photosynthesis",
+    "Detoxification of cellular compounds",
+    "Processing proteins for secretion"
+   ],
+   "key": "B",
+   "why": "<p>Photosynthesis occurs in chloroplasts of plants and photosynthetic algae. Lysosomes carry out hydrolytic digestion, smooth ER detoxifies, and the Golgi processes secretory proteins.</p>"
+  },
+  {
+   "n": 30,
+   "intro": "",
+   "stem": "A cell is observed to contain an organelle with a smooth outer membrane and a highly folded inner membrane. Which organelle best fits this description?",
+   "ch": [
+    "Mitochondrion",
+    "Golgi complex",
+    "Lysosome",
+    "Central vacuole"
+   ],
+   "key": "A",
+   "why": "<p>Mitochondria possess a smooth outer membrane and a highly folded inner membrane. The inner folds support efficient ATP generation.</p>"
+  },
+  {
+   "n": 31,
+   "intro": "",
+   "stem": "A student observes a network of membranes without associated ribosomes in an animal cell. Which function is most consistent with the structure observed?",
+   "ch": [
+    "Modification of secretory proteins",
+    "Lipid synthesis and detoxification",
+    "Translation of mRNA on surface-bound ribosomes",
+    "Hydrolysis of cargo inside enclosed sacs"
+   ],
+   "key": "B",
+   "why": "<p>A membrane network without bound ribosomes is consistent with smooth ER. Lipid synthesis and detoxification are functions of this ER region; translation depends on ribosomes associated with rough ER or free in the cytosol.</p>"
+  },
+  {
+   "n": 32,
+   "intro": "",
+   "stem": "Which statement accurately contrasts lysosomes and vacuoles?",
+   "ch": [
+    "Lysosomes specialize in digestion, whereas vacuoles often store materials.",
+    "Lysosomes lack surrounding membranes, whereas vacuoles have them.",
+    "Vacuoles primarily synthesize hydrolytic enzymes, whereas lysosomes store lipids.",
+    "Both are always surrounded by inner and outer membranes."
+   ],
+   "key": "A",
+   "why": "<p>Lysosomes contain digestive enzymes; vacuoles are membrane-bound sacs with storage functions and, in plants, a role in turgor. Both can occur in eukaryotic cells.</p>"
+  },
+  {
+   "n": 33,
+   "intro": "",
+   "stem": "A protein has been synthesized by a rough-ER-associated ribosome. Which organelle is most directly associated with chemically modifying and packaging the protein before delivery to another destination?",
+   "ch": [
+    "Mitochondrion",
+    "Smooth endoplasmic reticulum",
+    "Golgi complex",
+    "Lysosome"
+   ],
+   "key": "C",
+   "why": "<p>The Golgi complex modifies and packages proteins that have entered the secretory pathway. Smooth ER is associated with lipid synthesis and detoxification, while lysosomes digest material.</p>"
+  },
+  {
+   "n": 34,
+   "intro": "",
+   "stem": "Which pair of organelles is NOT classified as part of the endomembrane system?",
+   "ch": [
+    "Nuclear envelope and rough ER",
+    "Mitochondria and chloroplasts",
+    "Golgi complex and transport vesicles",
+    "Lysosomes and vacuoles"
+   ],
+   "key": "B",
+   "why": "<p>Mitochondria and chloroplasts are double-membrane energy-processing organelles that are not part of the endomembrane system. The other pairs are endomembrane components.</p>"
+  },
+  {
+   "n": 35,
+   "intro": "",
+   "stem": "Which statement best describes a role of the plasma membrane within the endomembrane system?",
+   "ch": [
+    "It directly catalyzes translation for exported proteins.",
+    "It houses the hydrolytic enzymes used to digest vesicle cargo.",
+    "It is the site of most aerobic ATP synthesis for vesicle delivery.",
+    "It serves as a destination for vesicle-delivered materials."
+   ],
+   "key": "D",
+   "why": "<p>The plasma membrane can receive materials delivered by vesicles, contributing to exchange and trafficking between cellular compartments and the cell exterior.</p>"
+  },
+  {
+   "n": 36,
+   "intro": "<p>Evaluate evidence, interpret cellular models, test hypotheses, and predict outcomes by applying Topic 2.1 structure–function relationships.</p><p>Stimulus Set 1 | Tracking a Newly Synthesized Secreted Protein</p><p>Researchers briefly label a newly synthesized secreted reporter protein in cultured mammalian cells. They then follow the labeled reporter at three time points. The table shows the percentage of recovered labeled reporter associated with each location. The final column combines transport vesicles and extracellular medium. Percentages sum to 100% at each time point.</p><table>\n\n<thead>\n<tr>\n<th><strong>Time after labeling</strong></th>\n<th><strong>Rough ER</strong></th>\n<th><strong>Golgi</strong></th>\n<th><strong>Vesicles + extracellular medium</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>0 min</strong></td>\n<td>80%</td>\n<td>12%</td>\n<td>8%</td>\n</tr>\n<tr>\n<td><strong>10 min</strong></td>\n<td>35%</td>\n<td>45%</td>\n<td>20%</td>\n</tr>\n<tr>\n<td><strong>25 min</strong></td>\n<td>10%</td>\n<td>18%</td>\n<td>72%</td>\n</tr>\n</tbody>\n</table><p>Questions 36–40 • Use the shared stimulus above to answer each question.</p>",
+   "stem": "Which interpretation is best supported by the changes in labeled-protein distribution over time?",
+   "ch": [
+    "Reporter is delivered from Golgi to the ER as the final secretory step.",
+    "The ER fraction increases as the Golgi fraction decreases over time.",
+    "The reporter moves from rough ER through Golgi toward secretion.",
+    "The extracellular fraction is greatest immediately after labeling."
+   ],
+   "key": "C",
+   "why": "<p>The proportion of tagged secretory reporter declines in ER, peaks in Golgi at the intermediate time, and later increases in vesicles/extracellular medium. This sequential pattern supports traffic along the secretory endomembrane route; the other models conflict with the order of observations.</p>"
+  },
+  {
+   "n": 37,
+   "intro": "",
+   "stem": "Researchers repeat the experiment after selectively preventing transport vesicles from carrying reporter out of ER. Which result at 25 minutes is most likely?",
+   "ch": [
+    "Golgi and extracellular reporter fractions will increase compared with controls.",
+    "The amount of newly synthesized reporter will necessarily become zero.",
+    "Reporter will accumulate predominantly in chloroplasts instead of ER.",
+    "A higher percentage of reporter will remain in the ER than in untreated cultures."
+   ],
+   "key": "D",
+   "why": "<p>Blocking the exit of ER cargo predicts retention of the reporter in the ER and less subsequent appearance in Golgi and the extracellular fraction. The intervention does not imply changes to ribosome abundance or photosynthesis.</p>"
+  },
+  {
+   "n": 38,
+   "intro": "",
+   "stem": "A second treatment selectively prevents the Golgi from packaging the reporter for onward delivery. What outcome should the researchers predict?",
+   "ch": [
+    "Secreted reporter will increase because Golgi export is blocked.",
+    "ER-labeled reporter will be converted directly into lysosomal hydrolases.",
+    "The 25-minute Golgi-associated fraction will increase relative to control.",
+    "The rough ER fraction must reach zero by 25 minutes."
+   ],
+   "key": "C",
+   "why": "<p>When onward packaging is blocked while synthesis and ER-to-Golgi delivery continue, reporter cargo is expected to build up in the Golgi. This is a prediction about trafficking, not about the loss of mRNA.</p>"
+  },
+  {
+   "n": 39,
+   "intro": "",
+   "stem": "Researchers recorded percentages that were normalized to the total recovered tagged reporter at each time point. Which additional measurement would best help determine whether the decline in the ER percentage reflects movement rather than reporter degradation?",
+   "ch": [
+    "The number of Golgi stacks per cell",
+    "The total amount of tagged reporter recovered across all measured locations at each time point",
+    "The average size of transport vesicles in the culture",
+    "The fraction of cells containing detectable rough ER"
+   ],
+   "key": "B",
+   "why": "<p>Because each time-point distribution is normalized to 100% of the recovered signal, the percentages alone cannot reveal how much reporter is degraded. Quantifying the total amount of tagged reporter recovered across all locations enables a test of whether reporter abundance remains stable.</p>"
+  },
+  {
+   "n": 40,
+   "intro": "",
+   "stem": "In another trial, a compound is applied before the labeling pulse and specifically inhibits translation by ribosomes. Which outcome would most directly support the compound's stated action?",
+   "ch": [
+    "Reporter will accumulate outside cells before any ER labeling appears.",
+    "The fraction of existing labeled protein in Golgi must rise to 100%.",
+    "The nuclear envelope will become continuous with the outer mitochondrial membrane.",
+    "Markedly less newly synthesized labeled reporter will be detected throughout the pathway."
+   ],
+   "key": "D",
+   "why": "<p>If the drug inhibits ribosomal translation before the labeling pulse, fewer newly synthesized reporter molecules should be present throughout the secretory route. This does not require the disappearance of preexisting protein or a predicted 100% shift to Golgi.</p>"
+  },
+  {
+   "n": 41,
+   "intro": "<p>Stimulus Set 2 | Selective Disruptions of Organelle Function</p><p>Four matched eukaryotic cell cultures are tested after the same production period. The reporter is a protein normally synthesized at rough ER and released from the cell. Secretion and lipid-synthesis indices are relative to the untreated control (control = 100); reporter signals are separately measured fluorescence indices for each organelle. Higher intracellular signals indicate greater local reporter accumulation. All cell cultures remain viable during measurement.</p><table>\n\n<thead>\n<tr>\n<th><strong>Condition</strong></th>\n<th><strong>Secreted reporter</strong></th>\n<th><strong>Reporter in rough ER</strong></th>\n<th><strong>Reporter in Golgi</strong></th>\n<th><strong>Lipid synthesis</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Control</strong></td>\n<td>100</td>\n<td>20</td>\n<td>20</td>\n<td>100</td>\n</tr>\n<tr>\n<td><strong>X</strong></td>\n<td>28</td>\n<td>80</td>\n<td>12</td>\n<td>96</td>\n</tr>\n<tr>\n<td><strong>Y</strong></td>\n<td>35</td>\n<td>25</td>\n<td>85</td>\n<td>97</td>\n</tr>\n<tr>\n<td><strong>Z</strong></td>\n<td>95</td>\n<td>20</td>\n<td>22</td>\n<td>32</td>\n</tr>\n</tbody>\n</table><p>Questions 41–45 • Use the shared stimulus above to answer each question.</p>",
+   "stem": "Which condition most strongly supports a disruption in movement of newly synthesized reporter from rough ER toward Golgi?",
+   "ch": [
+    "Condition Z",
+    "Condition X",
+    "Condition Y",
+    "Untreated control"
+   ],
+   "key": "B",
+   "why": "<p>X shows high reporter accumulation in rough ER (80 units) but low reporter in Golgi (12 units), together with low secretion (28 units). This is most consistent with impaired traffic after ER synthesis and before Golgi arrival.</p>"
+  },
+  {
+   "n": 42,
+   "intro": "",
+   "stem": "Which condition most strongly supports a defect in packaging or onward trafficking of reporter from Golgi?",
+   "ch": [
+    "Condition Y",
+    "Untreated control",
+    "Condition Z",
+    "Condition X"
+   ],
+   "key": "A",
+   "why": "<p>Y has high reporter accumulation in the Golgi (85 units) and low secretion (35 units) while ER signal is near control. The pattern is consistent with a late Golgi/export trafficking defect.</p>"
+  },
+  {
+   "n": 43,
+   "intro": "",
+   "stem": "Which condition is most consistent with selectively impaired smooth-ER-associated lipid synthesis?",
+   "ch": [
+    "Condition X",
+    "Condition Z",
+    "Untreated control",
+    "Condition Y"
+   ],
+   "key": "B",
+   "why": "<p>Z strongly decreases the lipid-synthesis index (32 units) but leaves secretion and the reporter distribution close to untreated values. Smooth ER has a major function in lipid synthesis.</p>"
+  },
+  {
+   "n": 44,
+   "intro": "",
+   "stem": "A student claims that the reduced secretion in condition X is caused primarily by ribosomes failing to synthesize reporter. Which additional result would most directly challenge the claim?",
+   "ch": [
+    "The initial rate of reporter protein synthesis in X is similar to the untreated control.",
+    "The rough ER signal in X is lower than in untreated cells.",
+    "A decline in reporter synthesis precedes the observed ER accumulation.",
+    "The number of ribosomes in X is reduced relative to control."
+   ],
+   "key": "A",
+   "why": "<p>If reporter synthesis occurs at the same initial rate as in controls, failure to synthesize the reporter is an unlikely primary explanation for secretion defects in X. High ER-associated reporter together with reduced Golgi signal instead favors impaired transport.</p>"
+  },
+  {
+   "n": 45,
+   "intro": "",
+   "stem": "Which proposed experiment would best test whether the Golgi accumulation observed in condition Y causes the reduction in secretion?",
+   "ch": [
+    "Decrease Golgi abundance in an unrelated culture without Y treatment.",
+    "Measure secretion only before the Y treatment begins.",
+    "Restore Golgi onward trafficking in Y and determine whether secretion recovers.",
+    "Increase lipid synthesis while keeping the Y trafficking defect unchanged."
+   ],
+   "key": "C",
+   "why": "<p>Restoring the implicated trafficking step and observing recovery in secretion directly tests a causal link. Measurements unrelated to reporter trafficking do not isolate the proposed mechanism.</p>"
+  },
+  {
+   "n": 46,
+   "intro": "<p><img alt=\"Figure 2 (reproduced). Mitochondrial structure for Questions 46–50.\" src=\"assets/img/t21/1262f5c419.png\"/></p><p>Figure 2 (reproduced). Mitochondrial structure for Questions 46–50.</p><p>Stimulus Set 3 | Mitochondrial Inner-Membrane Structure and ATP</p><p>Researchers compare three matched groups of aerobic eukaryotic cells supplied with similar oxygen and metabolic substrates. The average number of inner-membrane folds is counted from comparable mitochondrial sections. ATP output is measured using a relative index normalized to the control (= 100). Variant M has a change affecting mitochondrial inner-membrane folding; a rescue treatment partially restores the structure. Refer also to Figure 2.</p><table>\n\n<thead>\n<tr>\n<th><strong>Cell group</strong></th>\n<th><strong>Mean inner-membrane folds per section</strong></th>\n<th><strong>Relative ATP-output index</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Control</strong></td>\n<td>20</td>\n<td>100</td>\n</tr>\n<tr>\n<td><strong>Variant M</strong></td>\n<td>9</td>\n<td>58</td>\n</tr>\n<tr>\n<td><strong>Rescued variant M</strong></td>\n<td>19</td>\n<td>94</td>\n</tr>\n</tbody>\n</table><p>Questions 46–50 • Use the shared stimulus above to answer each question.</p>",
+   "stem": "Which explanation best connects the structural differences in Figure 2 to the ATP-output results?",
+   "ch": [
+    "Cristae form compartments used primarily for storing secreted proteins.",
+    "The outer mitochondrial membrane is highly folded and is the primary ATP synthesis surface.",
+    "Matrix volume alone determines the ATP rate independent of membranes.",
+    "Fewer inner-membrane folds can reduce membrane area associated with efficient ATP synthesis."
+   ],
+   "key": "D",
+   "why": "<p>The folded mitochondrial inner membrane supplies surface area for processes involved in efficient aerobic ATP production. Fewer folds may reduce the available area. The mitochondrial outer membrane is smooth relative to the inner membrane.</p>"
+  },
+  {
+   "n": 47,
+   "intro": "",
+   "stem": "Compared with the control, what percentage decrease in relative ATP output is observed in mitochondrial variant M?",
+   "ch": [
+    "58%",
+    "42%",
+    "19%",
+    "94%"
+   ],
+   "key": "B",
+   "why": "<p>The control ATP-output index is 100, and M has an index of 58. The decrease is (100 - 58)/100 × 100 = 42%.</p>"
+  },
+  {
+   "n": 48,
+   "intro": "",
+   "stem": "Which finding most strongly supports the claim that the altered mitochondrial structure is linked to the lower ATP output in variant M?",
+   "ch": [
+    "The rescued variant has both fold number and ATP output close to control values.",
+    "Mitochondrial number is unchanged among the three groups.",
+    "The outer membrane remains smooth in each group.",
+    "Variant M produces more ATP despite having fewer folds."
+   ],
+   "key": "A",
+   "why": "<p>The rescue group restores the fold count from 9 to 19 and ATP index from 58 to 94. This co-recovery strengthens a structure-function hypothesis, though additional tests would help establish a specific mechanistic cause.</p>"
+  },
+  {
+   "n": 49,
+   "intro": "",
+   "stem": "Which variable is most important to keep comparable among the three groups to support a valid interpretation of their relative ATP outputs?",
+   "ch": [
+    "The presence of a large central vacuole in the animal cells",
+    "The oxygen and substrate supply during the ATP measurements",
+    "The color used to label mitochondria in the figure",
+    "The number of Golgi sacs photographed"
+   ],
+   "key": "B",
+   "why": "<p>Mitochondrial ATP production during aerobic respiration depends on relevant reactant availability. Comparable oxygen and substrate conditions reduce confounding when comparing the effects of inner-membrane structure.</p>"
+  },
+  {
+   "n": 50,
+   "intro": "",
+   "stem": "A researcher concludes that the fold count alone determines ATP output in every cell. Which response best evaluates the conclusion?",
+   "ch": [
+    "The conclusion is established if the three groups have identical plasma membranes.",
+    "The results prove that inner membrane folding is the only factor affecting all aerobic cells.",
+    "The results show mitochondria belong to the endomembrane system.",
+    "The data support an association but do not show that other factors never affect ATP output."
+   ],
+   "key": "D",
+   "why": "<p>The results support a relationship between cristae abundance and ATP output, not an exclusive cause in every cell. Mitochondrial composition, available substrates, membrane protein function, and other conditions can affect ATP production.</p>"
+  },
+  {
+   "n": 51,
+   "intro": "<p><img alt=\"Figure 5. Conceptual representation of digestion by enzymes in a lysosome.\" src=\"assets/img/t21/4041cd0e87.png\"/></p><p>Figure 5. Conceptual representation of digestion by enzymes in a lysosome.</p><p>Stimulus Set 4 | Lysosomal Digestion and Cell Death</p><p>Three groups of animal cells are given equal amounts of a labeled protein cargo to take up. Lysosome-associated hydrolytic activity is normal in the untreated group, selectively impaired in the treated group, and restored in the third group. The table reports digestion after 30 minutes, average lysosome number, and the fraction of cells undergoing apoptosis after the same standardized stress. For the digestion results, equal initial cellular uptake can be tested separately as a control.</p><table>\n\n<thead>\n<tr>\n<th><strong>Group</strong></th>\n<th><strong>Cargo digested in 30 min</strong></th>\n<th><strong>Lysosomes per cell</strong></th>\n<th><strong>Cells showing apoptosis</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Untreated control</strong></td>\n<td>84%</td>\n<td>20</td>\n<td>42%</td>\n</tr>\n<tr>\n<td><strong>Lysosomal enzyme impaired</strong></td>\n<td>23%</td>\n<td>21</td>\n<td>18%</td>\n</tr>\n<tr>\n<td><strong>Enzyme activity restored</strong></td>\n<td>79%</td>\n<td>20</td>\n<td>39%</td>\n</tr>\n</tbody>\n</table><p>Questions 51–55 • Use the shared stimulus above to answer each question.</p>",
+   "stem": "Which conclusion about digestion is best supported by the differences among the three experimental groups?",
+   "ch": [
+    "Digestion is determined primarily by lysosome number rather than enzyme activity.",
+    "Lysosomal enzymes are not needed for breakdown of internalized proteins.",
+    "Restoring enzyme activity should further decrease cargo digestion.",
+    "Hydrolytic enzyme activity in lysosomes contributes to intracellular digestion."
+   ],
+   "key": "D",
+   "why": "<p>Loss of lysosomal hydrolytic enzyme activity reduces digestion (84% to 23%) and restoration increases it (to 79%), even though lysosome numbers remain similar. This supports a functional role of hydrolytic enzymes.</p>"
+  },
+  {
+   "n": 52,
+   "intro": "",
+   "stem": "Which observation best weakens the alternative explanation that treated cells digest less cargo simply because they contain fewer lysosomes?",
+   "ch": [
+    "Digestion decreases most strongly in the group with the fewest lysosomes.",
+    "Untreated cells contain the highest number of lysosomes.",
+    "Lysosome counts are approximately equal across experimental conditions.",
+    "The treated group contains no functional lysosomes at all."
+   ],
+   "key": "C",
+   "why": "<p>The counts (20, 21, and 20 lysosomes per cell) remain similar across groups. Thus reduced abundance does not account for the large differences in digestion, although other causal explanations may still require controls.</p>"
+  },
+  {
+   "n": 53,
+   "intro": "",
+   "stem": "Which control would best establish that the measured decrease in digestion reflects intracellular breakdown rather than unequal amounts of cargo entering cells?",
+   "ch": [
+    "Compare only the number of Golgi stacks in each treatment.",
+    "Compare cells of different species exposed to different cargo doses.",
+    "Measure the final lysosome count without measuring cargo entry.",
+    "Verify that an equivalent amount of labeled cargo enters cells in each group."
+   ],
+   "key": "D",
+   "why": "<p>Equivalent initial uptake controls for differences in how much substrate reaches cells. Without that control, lower digestion values could partly reflect differences in cargo availability rather than lysosomal enzyme function.</p>"
+  },
+  {
+   "n": 54,
+   "intro": "",
+   "stem": "After equal amounts of labeled material have entered cells, which group should contain the greatest amount of undigested material 30 minutes later?",
+   "ch": [
+    "All three groups should retain the same amount of undigested material.",
+    "Untreated control cells",
+    "Cells with restored enzyme activity",
+    "Cells with impaired lysosomal enzymes"
+   ],
+   "key": "D",
+   "why": "<p>Only 23% of internalized cargo is digested when lysosomal enzymes are impaired, compared with 84% and 79% in the other groups. Consequently, the impaired group should retain the most undigested cargo.</p>"
+  },
+  {
+   "n": 55,
+   "intro": "",
+   "stem": "Which interpretation of the programmed-cell-death results is most consistent with the experimental data?",
+   "ch": [
+    "The experiment establishes lysosomal digestion as the sole cause of all apoptosis.",
+    "Lysosomal enzyme impairment increases apoptosis in the treated group.",
+    "The changes support a contribution of lysosomal activity to apoptosis in this experiment.",
+    "The apoptotic response is independent of the restoration treatment."
+   ],
+   "key": "C",
+   "why": "<p>In these stressed cells, reduced lysosomal enzyme activity is associated with lower apoptosis (42% to 18%) and restoration with an increase (39%). The data support a contribution in this model without establishing a universal apoptotic mechanism.</p>"
+  },
+  {
+   "n": 56,
+   "intro": "<p><img alt=\"Figure 4 (reproduced). Chloroplast structure for Questions 56–60.\" src=\"assets/img/t21/e67590e20a.png\"/></p><p>Figure 4 (reproduced). Chloroplast structure for Questions 56–60.</p><p>Stimulus Set 5 | Chloroplast Integrity and Photosynthetic Output</p><p>Matched samples of a photosynthetic alga are incubated for the same period. A selective treatment disrupts chloroplast structure but does not immediately stop other cell functions. A photosynthesis index is recorded using the same measurement method under light or dark conditions. Higher values indicate greater photosynthetic activity. Refer also to Figure 4.</p><table>\n\n<thead>\n<tr>\n<th><strong>Algal sample</strong></th>\n<th><strong>Light condition</strong></th>\n<th><strong>Photosynthesis index</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Intact chloroplasts</strong></td>\n<td>Light</td>\n<td>100</td>\n</tr>\n<tr>\n<td><strong>Intact chloroplasts</strong></td>\n<td>Darkness</td>\n<td>8</td>\n</tr>\n<tr>\n<td><strong>Damaged chloroplasts</strong></td>\n<td>Light</td>\n<td>15</td>\n</tr>\n<tr>\n<td><strong>Damaged chloroplasts</strong></td>\n<td>Darkness</td>\n<td>7</td>\n</tr>\n</tbody>\n</table><p>Questions 56–60 • Use the shared stimulus above to answer each question.</p>",
+   "stem": "Which inference is most strongly supported by comparing intact algal cells in light with chloroplast-damaged algal cells in light?",
+   "ch": [
+    "Chloroplast disruption enhances photosynthesis when light is present.",
+    "Chloroplast integrity contributes to a high photosynthetic output in illuminated algae.",
+    "Photosynthesis is independent of chloroplast structure.",
+    "Chloroplasts primarily package and secrete photosynthetic enzymes."
+   ],
+   "key": "B",
+   "why": "<p>At the same light condition, disrupting chloroplasts decreases the photosynthesis index from 100 to 15. This is consistent with chloroplasts being the location of photosynthesis.</p>"
+  },
+  {
+   "n": 57,
+   "intro": "",
+   "stem": "Which comparison most directly isolates the effect of light availability on photosynthetic output in algae with intact chloroplasts?",
+   "ch": [
+    "Compare intact cells in light with damaged cells in darkness.",
+    "Compare intact and damaged cells only under light.",
+    "Compare intact cells in light with intact cells in darkness.",
+    "Compare damaged cells in light with intact cells in darkness."
+   ],
+   "key": "C",
+   "why": "<p>The comparison between intact algal cells in light (100) and in darkness (8) changes illumination while holding chloroplast condition constant. This supports evaluating the light-dependence of measured photosynthetic output.</p>"
+  },
+  {
+   "n": 58,
+   "intro": "",
+   "stem": "A researcher claims that the lower photosynthesis index in chloroplast-damaged cells is caused only by the absence of light. Which observation most directly contradicts this claim?",
+   "ch": [
+    "Damage increases photosynthetic output when light is absent.",
+    "The double chloroplast envelope prevents light from reaching cells.",
+    "Damaged cells produce a low index even when they receive light.",
+    "Intact cells in darkness have a higher index than intact cells in light."
+   ],
+   "key": "C",
+   "why": "<p>Chloroplast-damaged algae under illumination have an index of 15, whereas intact algae in light have 100. Light was supplied to both groups, so an absence of light cannot solely explain the difference.</p>"
+  },
+  {
+   "n": 59,
+   "intro": "",
+   "stem": "Which result would provide the clearest additional evidence that the treatment specifically damaged chloroplast-related function rather than causing rapid, generalized cell death?",
+   "ch": [
+    "Treated and untreated cells have similar short-term viability while their photosynthetic indices differ.",
+    "Treated and untreated cells contain different amounts of chlorophyll.",
+    "Treated cells have a lower photosynthetic index and lower viability.",
+    "The treatment alters both chloroplast number and total cell count."
+   ],
+   "key": "A",
+   "why": "<p>Comparable short-term viability would help isolate the impact of chloroplast damage on photosynthetic output. If most treated cells died during measurement, general toxicity could contribute to the lower index.</p>"
+  },
+  {
+   "n": 60,
+   "intro": "",
+   "stem": "Which statement best uses the structural model in Figure 4 and the experimental data together?",
+   "ch": [
+    "The chloroplast envelope is a single membrane whose integrity supports cellular digestion.",
+    "Chloroplasts are double-membrane organelles whose integrity supports photosynthetic activity.",
+    "Chloroplasts are part of the Golgi system and package materials for secretion.",
+    "Chloroplasts consist solely of membrane-free ribosomes that capture light."
+   ],
+   "key": "B",
+   "why": "<p>The chloroplast has an outer and inner envelope membrane and houses photosynthesis in plants and algae. The experimental change in photosynthetic output connects functional chloroplast integrity with that process.</p>"
+  },
+  {
+   "n": 61,
+   "intro": "",
+   "stem": "A researcher isolates ribosomes from bacteria and from plant cells. Although the ribosomes differ in some molecular details, both carry out protein synthesis using mRNA. Which claim is best supported?",
+   "ch": [
+    "Ribosomes have a conserved basic function across different branches of life.",
+    "The plant and bacterial ribosomes must have exactly the same molecular sequences.",
+    "The occurrence of ribosomes demonstrates that all cells have rough ER.",
+    "Only plant ribosomes require an mRNA template to produce proteins."
+   ],
+   "key": "A",
+   "why": "<p>Both ribosome types use mRNA to direct protein synthesis, supporting functional conservation across life. Conservation does not imply that organisms share all organelles or that every ribosomal feature is identical.</p>"
+  },
+  {
+   "n": 62,
+   "intro": "",
+   "stem": "Cell type P secretes large quantities of peptide hormones, whereas cell type Q synthesizes abundant membrane lipids. Which difference is most consistent with these functions?",
+   "ch": [
+    "P has abundant smooth ER, whereas Q has abundant rough ER.",
+    "P has a large central vacuole, whereas Q has more lysosomes.",
+    "P has fewer membrane-bound ribosomes than Q but equal secretion.",
+    "P has extensive rough ER, whereas Q has extensive smooth ER."
+   ],
+   "key": "D",
+   "why": "<p>High secretory-protein production is associated with rough ER and membrane-bound ribosomes, while lipid production is associated with smooth ER. These predicted structural differences reflect cellular specialization.</p>"
+  },
+  {
+   "n": 63,
+   "intro": "",
+   "stem": "A mutant cell synthesizes a normal amount of a secreted protein and delivers it from rough ER to Golgi. The protein also reaches the cell surface, but its chemical modification differs from the control protein and its activity is reduced. Which defect is the strongest explanation?",
+   "ch": [
+    "Impaired modification of the protein in the Golgi complex",
+    "Failure of ribosome-mediated synthesis of the protein",
+    "Impaired export of newly synthesized protein from the rough ER",
+    "Reduced initial transcription of the gene encoding the protein"
+   ],
+   "key": "A",
+   "why": "<p>Synthesis, delivery to Golgi, and arrival at the surface are intact. Altered chemical processing of the protein is therefore most consistent with a Golgi modification defect; changes in translation or early ER export conflict with the scenario.</p>"
+  },
+  {
+   "n": 64,
+   "intro": "",
+   "stem": "A tagged secretory protein is found in vesicles that have budded from the rough ER, but relatively little tagged protein arrives at Golgi. Which hypothesis best fits the observations?",
+   "ch": [
+    "A failure of ribosome-mediated translation prevents protein production.",
+    "Golgi modification is defective even though delivery to Golgi is normal.",
+    "Proteins are released from the cell before reaching the Golgi.",
+    "Transport of vesicle cargo to Golgi is impaired after budding."
+   ],
+   "key": "D",
+   "why": "<p>ER-derived vesicles already contain labeled cargo, so synthesis and vesicle formation occurred. The low arrival at Golgi supports impaired transport or fusion of those vesicles downstream of budding.</p>"
+  },
+  {
+   "n": 65,
+   "intro": "",
+   "stem": "A chemical treatment causes the smooth ER to expand in cultured cells exposed to a compound requiring detoxification. Other measured aspects of cell viability are unchanged. Which prediction is most consistent with the known role of smooth ER?",
+   "ch": [
+    "Cells necessarily decrease lipid synthesis when the smooth ER expands.",
+    "Cells must reduce the number of ER membranes after treatment.",
+    "Cells must switch protein synthesis from rough ER to lysosomes.",
+    "Cells may have increased capacity for smooth-ER-associated detoxification."
+   ],
+   "key": "D",
+   "why": "<p>Smooth ER participates in cellular detoxification. More smooth-ER membrane after exposure is consistent with increased detoxification capacity, although the observed expansion alone does not prove that the capacity rose.</p>"
+  },
+  {
+   "n": 66,
+   "intro": "",
+   "stem": "A plant-cell mutant has a central vacuole that stores substantially less water than the vacuoles of normal cells. All other structures remain initially functional. Which immediate phenotype is most consistent with the defect?",
+   "ch": [
+    "Reduced structural support from vacuole-associated turgor",
+    "Increased turgor because the central vacuole has less water",
+    "Unchanged cell firmness despite a loss of water-storage capacity",
+    "Increased turgor resulting from greater lysosomal hydrolysis"
+   ],
+   "key": "A",
+   "why": "<p>Loss of vacuolar water-storage capacity is predicted to reduce the pressure that helps support plant tissues. Reduced turgor can decrease cell firmness, without implying loss of ribosomes or greater secretion.</p>"
+  },
+  {
+   "n": 67,
+   "intro": "",
+   "stem": "Two eukaryotic cells have comparable cytoplasmic volumes. Cell A has one large storage compartment that occupies much of the interior, and Cell B has numerous small storage compartments. Which interpretation is most reasonable?",
+   "ch": [
+    "Cell A is more consistent with an animal cell because of one large vacuole.",
+    "Cell B is necessarily a mature plant cell because of numerous small vacuoles.",
+    "Cell A is more consistent with a mature plant cell; Cell B is more consistent with an animal cell.",
+    "Both cells must be the same kind because their cytoplasmic volumes match."
+   ],
+   "key": "C",
+   "why": "<p>A large central vacuole is characteristic of many mature plant cells, while many animal cells contain multiple small storage compartments. These characteristics support a probabilistic identification, not an absolute diagnosis.</p>"
+  },
+  {
+   "n": 68,
+   "intro": "",
+   "stem": "A team proposes that lysosomal activity contributes to apoptosis after a particular stress. Which experimental result would most strongly support the proposal?",
+   "ch": [
+    "Comparable lysosome counts in cells with different apoptotic responses",
+    "Selective impairment of lysosomal function decreases the apoptotic response, and restoring function increases it.",
+    "The same stress raises apoptosis in every cell type independently of lysosomal function.",
+    "Lysosomal activity changes but apoptotic response remains identical."
+   ],
+   "key": "B",
+   "why": "<p>A selective, reversible lysosomal manipulation that changes the apoptotic response supports a functional contribution of lysosomes. Similar lysosome counts alone or unrelated phenomena would not establish causation.</p>"
+  },
+  {
+   "n": 69,
+   "intro": "",
+   "stem": "A cell line retains near-normal mitochondrial ATP output but accumulates newly synthesized protein in the Golgi, and secretion is greatly reduced. Which explanation is best supported?",
+   "ch": [
+    "Mitochondrial ATP output must drop to zero before secretory transport is possible.",
+    "A Golgi trafficking defect can interfere with secretion even when mitochondrial ATP output remains near normal.",
+    "Reduced ATP output explains the protein accumulation despite near-normal measured ATP.",
+    "Accumulation in Golgi establishes that rough-ER ribosomes have stopped translation."
+   ],
+   "key": "B",
+   "why": "<p>A cell can exhibit defective Golgi export despite near-normal mitochondrial ATP production. Golgi accumulation and reduced secretion therefore point toward a trafficking defect rather than complete loss of cellular energy production.</p>"
+  },
+  {
+   "n": 70,
+   "intro": "",
+   "stem": "Two cell cultures have similar numbers of ribosomes. Culture A produces a large amount of secreted protein and has abundant rough ER and Golgi membranes; culture B produces little secreted protein and has fewer of those membranes. Which conclusion best integrates the observations?",
+   "ch": [
+    "The organization of the endomembrane system can contribute to differences in protein secretion beyond ribosome number alone.",
+    "Ribosome number alone determines secretion regardless of ER or Golgi organization.",
+    "Secreted proteins normally bypass the ER and Golgi entirely.",
+    "A large central vacuole is the main determinant of secretory protein production."
+   ],
+   "key": "A",
+   "why": "<p>Comparable ribosome counts alone cannot explain the major secretion difference. Abundant rough ER and Golgi membranes are consistent with the higher ability of culture A to synthesize, process, and traffic secreted proteins.</p><p>Curriculum source and publication note</p><p>Alignment source: College Board, AP Biology Course and Exam Description (CED), effective Fall 2025, Unit 2: Cells, Topic 2.1 (printed pages 49–51). URL: https://apcentral.collegeboard.org/media/pdf/ap-biology-course-and-exam-description.pdf</p>"
+  }
+ ],
+ "frq": "<h3>7 original AP-style free-response questions</h3>\n<p>ASSESSMENT BLUEPRINT</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>Format</strong></th>\n<th><strong>Questions</strong></th>\n<th><strong>Points</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Long FRQ — experimental interpretation</td>\n<td>1</td>\n<td>9</td>\n</tr>\n<tr>\n<td>Long FRQ — graphing and evaluation</td>\n<td>2</td>\n<td>9</td>\n</tr>\n<tr>\n<td>Short FRQs — investigation, visual analysis, data</td>\n<td>3–7</td>\n<td>5 × 4 = 20</td>\n</tr>\n<tr>\n<td>TOTAL</td>\n<td>7</td>\n<td>38</td>\n</tr>\n</tbody>\n</table>\n<p>The official AP Biology exam has 2 long FRQs and 4 short FRQs; this independent topic-focused set adds a fifth short FRQ for extended practice.</p>\n<p>CURRICULUM ALIGNMENT</p>\n<p>Learning Objective 2.1.A: Explain how the structure and function of subcellular components and organelles contribute to the function of cells.</p>\n<p>Essential knowledge: 2.1.A.1–2.1.A.8 (ribosomes; endomembrane system; rough and smooth ER; Golgi; mitochondria; lysosomes; vacuoles; chloroplasts).</p>\n<p>TOPIC 2.1 QUESTION MAP</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>FRQ</strong></th>\n<th><strong>Focus (EK)</strong></th>\n<th><strong>FRQ</strong></th>\n<th><strong>Focus (EK)</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Secretory pathway (A.1–A.4)</td>\n<td>2</td>\n<td>Mitochondria (A.5)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Rough/smooth ER (A.3)</td>\n<td>4</td>\n<td>Lysosomes (A.6)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Central vacuoles (A.7)</td>\n<td>6</td>\n<td>Chloroplasts (A.8)</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Ribosomes (A.1)</td>\n<td>—</td>\n<td>—</td>\n</tr>\n</tbody>\n</table>\n<p>Scientific figures are original instructional schematics and are not drawn to scale. All numerical data are hypothetical and created for assessment practice.</p>\n<p>Directions: Answer each part separately using complete, scientifically precise statements. Show work for quantitative responses. A response may earn credit without repeating the question prompt.</p>\n<p>QUESTION 1 | LONG FRQ • EXPERIMENTAL RESULTS | 9 POINTS</p>\n<h3>Protein Secretion and the Endomembrane System</h3>\n<p>Investigators studying a gland cell use a brief pulse of labeled amino acids to mark proteins newly synthesized for secretion. They then replace the labeling medium with unlabeled medium. At four times after the pulse, the investigators measure the percentage of the recovered labeled protein in each compartment. Each row sums to 100%. The values in the final row come from a separate sample treated with Drug X, which is suspected to impair protein export from the Golgi complex. Drug X is present before and during the labeling pulse and throughout the subsequent chase interval.</p>\n<p><img alt=\"FIGURE 1. Simplified route for trafficking newly synthesized secretory proteins (direction shown by arrows).\" src=\"assets/img/t21/aecfe42295.png\"/></p>\n<p>FIGURE 1. Simplified route for trafficking newly synthesized secretory proteins (direction shown by arrows).</p>\n<p>TABLE 1. Distribution of recovered labeled secretory protein</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>Condition / time</strong></th>\n<th><strong>Rough ER (%)</strong></th>\n<th><strong>Golgi (%)</strong></th>\n<th><strong>Transport vesicles (%)</strong></th>\n<th><strong>Outside cell (%)</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Untreated, 0 min</td>\n<td>78</td>\n<td>15</td>\n<td>5</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Untreated, 10 min</td>\n<td>49</td>\n<td>32</td>\n<td>14</td>\n<td>5</td>\n</tr>\n<tr>\n<td>Untreated, 20 min</td>\n<td>21</td>\n<td>34</td>\n<td>26</td>\n<td>19</td>\n</tr>\n<tr>\n<td>Untreated, 30 min</td>\n<td>8</td>\n<td>15</td>\n<td>22</td>\n<td>55</td>\n</tr>\n<tr>\n<td>Drug X, 30 min</td>\n<td>9</td>\n<td>61</td>\n<td>17</td>\n<td>13</td>\n</tr>\n</tbody>\n</table>\n<p>(a) Describe how ribosomes synthesize the labeled secretory proteins by using information carried by mRNA. [1 point]</p>\n<p>(b) (i) Identify the time at which the highest percentage of labeled protein occurs in the Golgi of untreated cells. (ii) Calculate the increase, in percentage points, of labeled protein detected outside untreated cells between 10 and 30 minutes. (iii) Describe one measurement that could test whether Drug X reduces initial synthesis of the labeled protein. [3 points]</p>\n<p>(c) (i) Describe the changes from 0 to 30 minutes in the proportions of labeled protein found in rough ER and outside the untreated cells. (ii) Explain how the timing of Golgi labeling supports its role in secretion. (iii) Calculate the difference, in percentage points, between Drug X and untreated cells in the Golgi-associated fraction at 30 minutes. [3 points]</p>\n<p>(d) Investigators repeat the experiment with a stronger dose of Drug X that more effectively blocks export from Golgi, but does not affect initial translation or ER-to-Golgi transport. (i) Predict whether the Golgi-associated fraction at 30 minutes will be higher or lower than the 61% measured with the original Drug X treatment. (ii) Justify the prediction using the expected movement of labeled proteins through the secretory pathway. [2 points]</p>\n<p>QUESTION 2 | LONG FRQ • GRAPHING | 9 POINTS</p>\n<h3>Mitochondrial Structure and ATP Production</h3>\n<p>Four mitochondrial preparations isolated from cells of the same species differ in the relative amount of inner-membrane surface area. The investigators provide equal amounts of mitochondrial protein in each assay and maintain the same oxygen availability, temperature, and nutrient conditions. For each preparation, they measure ATP production rate in multiple independent trials. The mean values and standard errors (SE) are reported in Table 2. The researchers propose that more extensive folding of the inner mitochondrial membrane is associated with more efficient ATP production.</p>\n<p><img alt=\"FIGURE 2. Simplified mitochondrion showing the smooth outer membrane and folded inner membrane.\" src=\"assets/img/t21/f4c7c6aa69.png\"/></p>\n<p>FIGURE 2. Simplified mitochondrion showing the smooth outer membrane and folded inner membrane.</p>\n<p>TABLE 2. Inner-membrane area and ATP production under standardized assay conditions</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>Preparation</strong></th>\n<th><strong>Relative inner-membrane area (unitless)</strong></th>\n<th><strong>Mean ATP rate (nmol min⁻¹ mg⁻¹ protein)</strong></th>\n<th><strong>SE</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A</td>\n<td>1.0</td>\n<td>10</td>\n<td>1</td>\n</tr>\n<tr>\n<td>B</td>\n<td>1.4</td>\n<td>15</td>\n<td>1</td>\n</tr>\n<tr>\n<td>C</td>\n<td>1.8</td>\n<td>19</td>\n<td>2</td>\n</tr>\n<tr>\n<td>D</td>\n<td>2.2</td>\n<td>23</td>\n<td>2</td>\n</tr>\n</tbody>\n</table>\n<p>(a) Describe one structural difference between the outer and inner mitochondrial membranes shown in Figure 2. [1 point]</p>\n<p>(b) Using the graphing workspace in Figure 3: (i) label the horizontal axis with the correct quantity and units, (ii) label the vertical axis with the correct quantity and units, (iii) plot and connect the four mean ATP production rates against relative inner-membrane area, and (iv) add error bars representing ±1 SE for each mean. [4 points]</p>\n<p><img alt=\"FIGURE 3. Graphing workspace. Plot the values in Table 2 and include error bars equal to ±1 SE.\" src=\"assets/img/t21/d671678292.png\"/></p>\n<p>FIGURE 3. Graphing workspace. Plot the values in Table 2 and include error bars equal to ±1 SE.</p>\n<p>(c) (i) Explain how the trend in Table 2 is consistent with the structural contribution of mitochondrial inner-membrane folds to ATP synthesis. (ii) Calculate the percent increase in mean ATP production rate from preparation A to preparation D. Show your work. [2 points]</p>\n<p><strong>(d)</strong> (i) Evaluate whether the data alone establish that increasing inner-membrane area causes an increase in ATP production. (ii) Propose one additional measurement or experimental comparison that would help test the proposed causal relationship. <strong>[2 points]</strong></p>\n<p>QUESTION 3 | SHORT FRQ • VISUAL AND DATA ANALYSIS | 4 POINTS</p>\n<h3>Functional Specialization of the Endoplasmic Reticulum</h3>\n<p>A researcher studies two regions of the endoplasmic reticulum (ER) in a cell that synthesizes lipids and detoxifies an environmental chemical. Region A consists of flattened membrane sacs covered with small particles. Region B consists primarily of smooth, interconnected membrane tubules. After exposure to the chemical for five days, cells show the following changes relative to matched untreated cells.</p>\n<p><img alt=\"FIGURE 4. Two ER regions in one eukaryotic cell; dark dots represent membrane-associated ribosomes.\" src=\"assets/img/t21/55de0b4642.png\"/></p>\n<p>FIGURE 4. Two ER regions in one eukaryotic cell; dark dots represent membrane-associated ribosomes.</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>Measurement</strong></th>\n<th><strong>Untreated cells</strong></th>\n<th><strong>Exposed cells</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Relative area of Region B membranes</td>\n<td>1.0</td>\n<td>1.7</td>\n</tr>\n<tr>\n<td>Time to metabolize a fixed dose of chemical (min)</td>\n<td>48</td>\n<td>29</td>\n</tr>\n</tbody>\n</table>\n<p><strong>(a)</strong> Identify the type of ER represented by Region B. <strong>[1 point]</strong></p>\n<p><strong>(b)</strong> Describe one structural feature that distinguishes Region A from Region B. <strong>[1 point]</strong></p>\n<p><strong>(c)</strong> Use a specific result from the table to support the claim that Region B contributes to detoxification. <strong>[1 point]</strong></p>\n<p><strong>(d)</strong> Predict one other cellular activity, besides detoxification, that could be supported by an increase in Region B membranes. <strong>[1 point]</strong></p>\n<p>QUESTION 4 | SHORT FRQ • EXPERIMENTAL INTERPRETATION | 4 POINTS</p>\n<h3>Lysosomal Enzymes and Cellular Digestion</h3>\n<p>Researchers follow the breakdown of an introduced cellular protein in cultured animal cells. They measure the percentage of the introduced protein that has been digested at different times. Some cells are treated with an inhibitor of lysosomal hydrolytic enzymes; control cells receive the same solvent without the inhibitor. The investigator confirms that both groups contain the same initial quantity of the introduced protein.</p>\n<p><img alt=\"FIGURE 5. A membrane-bound compartment containing digestive enzymes acts on cellular material.\" src=\"assets/img/t21/3c34ee7828.png\"/></p>\n<p>FIGURE 5. A membrane-bound compartment containing digestive enzymes acts on cellular material.</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>Time (min)</strong></th>\n<th><strong>Control: protein digested (%)</strong></th>\n<th><strong>Enzyme inhibitor: protein digested (%)</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>0</td>\n<td>5</td>\n<td>5</td>\n</tr>\n<tr>\n<td>30</td>\n<td>50</td>\n<td>19</td>\n</tr>\n<tr>\n<td>60</td>\n<td>82</td>\n<td>24</td>\n</tr>\n</tbody>\n</table>\n<p><strong>(a)</strong> Identify the organelle whose activity is directly inhibited in the experiment. <strong>[1 point]</strong></p>\n<p><strong>(b)</strong> Explain how the structure and contents of this organelle support the digestion of cellular material. <strong>[1 point]</strong></p>\n<p><strong>(c)</strong> Calculate the difference, in percentage points, between the control and inhibitor-treated groups in the percentage of protein digested at 60 minutes. <strong>[1 point]</strong></p>\n<p>(d) Predict which experimental group will retain the larger percentage of undigested introduced protein at 60 minutes. [1 point]</p>\n<p>QUESTION 5 | SHORT FRQ • MODEL ANALYSIS | 4 POINTS</p>\n<h3>Central Vacuoles and Plant-Cell Support</h3>\n<p>A scientist compares cells from the same species of herbaceous plant under two water-availability conditions. The diagrams represent typical cells observed from the same tissue. Cell-wall size is approximately unchanged between conditions. Measurements of central-vacuole cross-sectional area and leaf firmness are shown below. Higher firmness scores indicate firmer leaves.</p>\n<p><img alt=\"FIGURE 6. Simplified plant cells under two water-availability conditions.\" src=\"assets/img/t21/e4e963985e.png\"/></p>\n<p>FIGURE 6. Simplified plant cells under two water-availability conditions.</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>Measurement</strong></th>\n<th><strong>Condition A</strong></th>\n<th><strong>Condition B</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Central vacuole: percent of cell area</td>\n<td>71%</td>\n<td>36%</td>\n</tr>\n<tr>\n<td>Leaf firmness score (0–10)</td>\n<td>8.4</td>\n<td>3.1</td>\n</tr>\n</tbody>\n</table>\n<p><strong>(a)</strong> Identify the membrane-bound organelle occupying most of the interior of the cell in Condition A. <strong>[1 point]</strong></p>\n<p><strong>(b)</strong> Explain how this organelle contributes to structural support in a plant cell. <strong>[1 point]</strong></p>\n<p><strong>(c)</strong> Use one numerical comparison from the table to describe the relationship between vacuole size and leaf firmness in these conditions. <strong>[1 point]</strong></p>\n<p><strong>(d)</strong> Predict how the firmness of cells in Condition A would change if their central vacuoles lost much of their stored water while other conditions remained constant. <strong>[1 point]</strong></p>\n<p>QUESTION 6 | SHORT FRQ • CLAIM AND EVIDENCE | 4 POINTS</p>\n<h3>Chloroplast Structure and Cellular Function</h3>\n<p>Two lines of the same plant species are grown at the same light intensity, temperature, and carbon-dioxide availability. In standardized samples containing the same number of leaf mesophyll cells, researchers compare chloroplast number and relative photosynthetic output. A mutant line has fewer chloroplasts per cell than the reference line. The mutant may also differ from the reference line in characteristics that were not measured.</p>\n<p><img alt=\"FIGURE 7. Simplified chloroplast with a double-membrane envelope and internal membranes.\" src=\"assets/img/t21/b8e85db8aa.png\"/></p>\n<p>FIGURE 7. Simplified chloroplast with a double-membrane envelope and internal membranes.</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>Measurement</strong></th>\n<th><strong>Reference line</strong></th>\n<th><strong>Mutant line</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Mean chloroplasts per mesophyll cell</td>\n<td>24</td>\n<td>12</td>\n</tr>\n<tr>\n<td>Relative photosynthetic output (reference = 100)</td>\n<td>100</td>\n<td>61</td>\n</tr>\n</tbody>\n</table>\n<p><strong>(a)</strong> Identify the organelle represented in Figure 7. <strong>[1 point]</strong></p>\n<p><strong>(b)</strong> Describe the organization of the membrane envelope surrounding this organelle. <strong>[1 point]</strong></p>\n<p><strong>(c)</strong> Support the claim that the organelle is involved in photosynthesis using the quantitative results. <strong>[1 point]</strong></p>\n<p><strong>(d)</strong> Explain why the results do not establish that chloroplast number is the only cause of the difference in photosynthetic output. <strong>[1 point]</strong></p>\n<p>QUESTION 7 | SHORT FRQ • COMPARATIVE EVIDENCE | 4 POINTS</p>\n<h3>Ribosomes and Common Features of Cells</h3>\n<p>Students compare the cellular structures of a bacterium, a yeast cell, and a photosynthetic alga. All three cell types contain ribosomes and produce proteins according to messenger RNA (mRNA) sequences. Only the yeast and alga have rough ER. Figure 8 is a simplified comparison of bacterial and eukaryotic cells; structures not relevant to the question are omitted.</p>\n<p><img alt=\"FIGURE 8. Dark dots represent ribosomes in a bacterium and a simplified eukaryotic cell.\" src=\"assets/img/t21/85fa67b8fe.png\"/></p>\n<p>FIGURE 8. Dark dots represent ribosomes in a bacterium and a simplified eukaryotic cell.</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>Cell type</strong></th>\n<th><strong>Ribosomes present?</strong></th>\n<th><strong>Rough ER present?</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Bacterium</td>\n<td>Yes</td>\n<td>No</td>\n</tr>\n<tr>\n<td>Yeast</td>\n<td>Yes</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Photosynthetic alga</td>\n<td>Yes</td>\n<td>Yes</td>\n</tr>\n</tbody>\n</table>\n<p><strong>(a)</strong> Describe the molecular components of a ribosome. <strong>[1 point]</strong></p>\n<p><strong>(b)</strong> Explain how the bacterium can synthesize proteins despite lacking rough ER. <strong>[1 point]</strong></p>\n<p><strong>(c)</strong> Identify one similarity shared by all three cell types that is directly relevant to protein synthesis. <strong>[1 point]</strong></p>\n<p><strong>(d)</strong> Make a scientific claim about common ancestry that is supported by the presence of ribosomes in all three cell types. <strong>[1 point]</strong></p>",
+ "scoring": "<h3>7 original AP-style free-response questions</h3>\n<p>ASSESSMENT BLUEPRINT</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>Format</strong></th>\n<th><strong>Questions</strong></th>\n<th><strong>Points</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Long FRQ — experimental interpretation</td>\n<td>1</td>\n<td>9</td>\n</tr>\n<tr>\n<td>Long FRQ — graphing and evaluation</td>\n<td>2</td>\n<td>9</td>\n</tr>\n<tr>\n<td>Short FRQs — investigation, visual analysis, data</td>\n<td>3–7</td>\n<td>5 × 4 = 20</td>\n</tr>\n<tr>\n<td>TOTAL</td>\n<td>7</td>\n<td>38</td>\n</tr>\n</tbody>\n</table>\n<p>The official AP Biology exam has 2 long FRQs and 4 short FRQs; this independent topic-focused set adds a fifth short FRQ for extended practice.</p>\n<p>CURRICULUM ALIGNMENT</p>\n<p>Learning Objective 2.1.A: Explain how the structure and function of subcellular components and organelles contribute to the function of cells.</p>\n<p>Essential knowledge: 2.1.A.1–2.1.A.8 (ribosomes; endomembrane system; rough and smooth ER; Golgi; mitochondria; lysosomes; vacuoles; chloroplasts).</p>\n<p>TOPIC 2.1 QUESTION MAP</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>FRQ</strong></th>\n<th><strong>Focus (EK)</strong></th>\n<th><strong>FRQ</strong></th>\n<th><strong>Focus (EK)</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Secretory pathway (A.1–A.4)</td>\n<td>2</td>\n<td>Mitochondria (A.5)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Rough/smooth ER (A.3)</td>\n<td>4</td>\n<td>Lysosomes (A.6)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Central vacuoles (A.7)</td>\n<td>6</td>\n<td>Chloroplasts (A.8)</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Ribosomes (A.1)</td>\n<td>—</td>\n<td>—</td>\n</tr>\n</tbody>\n</table>\n<p>Scientific figures are original instructional schematics and are not drawn to scale. All numerical data are hypothetical and created for assessment practice.</p>\n<p>QUESTION 1 | 9-POINT SCORING GUIDE | 9 POINTS</p>\n<h3>Protein Secretion and the Endomembrane System</h3>\n<h3>Scoring criteria (9 points)</h3>\n<table>\n\n<thead>\n<tr>\n<th><strong>Part</strong></th>\n<th><strong>Point awarded for</strong></th>\n<th><strong>Pts</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>Ribosomes translate information encoded by mRNA to assemble amino acids into the newly synthesized secretory protein.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b(i)</td>\n<td>20 minutes (Golgi labeling peaks at 34% in untreated cells).</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b(ii)</td>\n<td>55 - 5 = 50 percentage points increase outside the untreated cells.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b(iii)</td>\n<td>Measure total newly synthesized labeled reporter immediately after equal-length labeling pulses in matched Drug X and control cells; equivalent labeling would challenge reduced initial synthesis.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c(i)</td>\n<td>In untreated cells, rough-ER label declines from 78% to 8%, whereas the extracellular fraction rises from 2% to 55%.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c(ii)</td>\n<td>Golgi labeling increases to an intermediate peak before extracellular labeling becomes highest, consistent with ER-to-Golgi-to-exterior transport.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c(iii)</td>\n<td>61 - 15 = 46 percentage points more Golgi-associated labeled reporter with Drug X at 30 min.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d(i)</td>\n<td>A stronger, more selective block of Golgi export would result in a Golgi-associated fraction higher than 61%, assuming trafficking into Golgi continues.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d(ii)</td>\n<td>With onward Golgi export reduced and continuing arrival of labeled cargo from ER, a greater fraction is retained in Golgi rather than reaching vesicles or the exterior.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<h3>Scientific explanation / examiner guidance</h3>\n<p>Secretory proteins are synthesized by ribosomes, often associated with rough ER. As these proteins move through the endomembrane system, transient labeling shifts toward Golgi compartments and eventually the extracellular fraction. Drug X leaves far more labeled protein in the Golgi and less outside the cell at 30 minutes, consistent with impaired Golgi export. The time course supports—but does not directly visualize—the suggested route.</p>\n<p>Exemplar reasoning: In untreated cells, labeled protein declines in the rough ER (78% to 8%) and rises outside the cell (2% to 55%). Golgi labeling peaks at 34% at 20 minutes. The Golgi-associated fraction is 46 percentage points higher with Drug X than in controls at 30 minutes (61% vs 15%). If a stronger dose selectively decreases onward Golgi export while synthesis and delivery remain unchanged, the Golgi fraction would be expected to exceed 61%. This is a testable prediction, not a directly measured result.</p>\n<p>Do not award: Confusing percentage points with percentage change; failing to distinguish the experimental 61% observation from the higher fraction predicted for a stronger treatment; describing Golgi as the site of ribosomal protein synthesis.</p>\n<p>Alignment: 2.1.A.1–2.1.A.4; interpretation of an experimental data set, calculation, causal inference and control design.</p>\n<p>QUESTION 2 | 9-POINT SCORING GUIDE | 9 POINTS</p>\n<h3>Mitochondrial Structure and ATP Production</h3>\n<h3>Scoring criteria (9 points)</h3>\n<table>\n\n<thead>\n<tr>\n<th><strong>Part</strong></th>\n<th><strong>Point awarded for</strong></th>\n<th><strong>Pts</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>The outer membrane is relatively smooth, whereas the inner membrane is extensively folded into cristae.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b(i)</td>\n<td>Horizontal axis labeled relative inner-membrane area (unitless).</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b(ii)</td>\n<td>Vertical axis labeled mean ATP production rate (nmol min⁻¹ mg⁻¹ mitochondrial protein).</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b(iii)</td>\n<td>All four means correctly located and connected: (1.0,10), (1.4,15), (1.8,19), (2.2,23).</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b(iv)</td>\n<td>Appropriate error bars at all four means, extending ±1, ±1, ±2, and ±2 rate units.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c(i)</td>\n<td>As inner-membrane area rises, ATP production increases; more cristae provide more inner-membrane area associated with efficient ATP synthesis.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c(ii)</td>\n<td>[(23 - 10) / 10] × 100 = 130% increase.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d(i)</td>\n<td>Association alone does not demonstrate causation: different membrane-associated proteins or other properties could contribute.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d(ii)</td>\n<td>Manipulate folding while holding oxygen, substrates, mitochondrial protein amount, and key other properties constant; or compare inner-membrane ATP-producing protein abundance.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<p><img alt=\"MODEL GRAPH. Mean rates plotted against relative inner-membrane area; error bars indicate ±1 SE.\" src=\"assets/img/t21/be023e27a2.png\"/></p>\n<p>MODEL GRAPH. Mean rates plotted against relative inner-membrane area; error bars indicate ±1 SE.</p>\n<h3>Scientific explanation / examiner guidance</h3>\n<p>Mitochondrial double membranes provide distinct cellular compartments. Extensive folding of the inner membrane increases the available membrane surface and can facilitate ATP production. The table shows a monotonic rise in ATP rate across preparations (10, 15, 19 and 23 units). However, preparations may also differ in composition or physiological state. Correlation by itself is not sufficient to establish that area is the sole cause.</p>\n<p>Graph rubric: Award 1 point each for (1) labeled x-axis, (2) labeled y-axis, (3) correctly plotted and connected means, and (4) four correct ±1 SE error bars. The relative area values are unitless. The mean ATP production increases from 10 to 23 nmol min⁻¹ mg⁻¹ mitochondrial protein, a [(23 - 10)/10] × 100 = 130% increase. The graph supports a positive relationship, not a uniquely established cause. All controls in the procedure improve comparability, but differences in membrane-associated proteins or preparation viability could remain.</p>\n<p><strong>Do not award:</strong> Assuming that overlapping or nonoverlapping SE bars alone establishes statistical significance. A formal inference would require an appropriate statistical test and study design.</p>\n<p>Alignment: 2.1.A.5; accurate graph construction, percent-change computation, evaluating evidence and proposing a test.</p>\n<p>QUESTION 3 | 4-POINT SCORING GUIDE | 4 POINTS</p>\n<h3>Functional Specialization of the Endoplasmic Reticulum</h3>\n<h3>Scoring criteria (4 points)</h3>\n<table>\n\n<thead>\n<tr>\n<th><strong>Part</strong></th>\n<th><strong>Point awarded for</strong></th>\n<th><strong>Pts</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>Region B is smooth endoplasmic reticulum (smooth ER).</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>Region A is studded with membrane-associated ribosomes whereas Region B lacks ribosomes / is made of smooth tubules.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>The exposed cells have 1.7 times as much Region B membrane area and a shorter chemical-metabolism time (29 versus 48 min), supporting an association with detoxification.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>Lipid synthesis can be supported by increased smooth ER membranes.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<h3>Scientific explanation / examiner guidance</h3>\n<p>Rough ER bears ribosomes and participates in protein synthesis. Smooth ER lacks attached ribosomes and has roles in detoxification and lipid synthesis. Because only observational comparisons are reported, the changed surface area and metabolism time support a relationship but need not demonstrate direct causation.</p>\n<p><strong>Do not award:</strong> Identifying smooth ER as the site of ribosome-mediated protein synthesis; using highly specialized smooth-ER functions not required by the AP Topic 2.1 framework.</p>\n<p>Alignment: 2.1.A.3; organelle identification, evidence selection and prediction.</p>\n<p>QUESTION 4 | 4-POINT SCORING GUIDE | 4 POINTS</p>\n<h3>Lysosomal Enzymes and Cellular Digestion</h3>\n<h3>Scoring criteria (4 points)</h3>\n<table>\n\n<thead>\n<tr>\n<th><strong>Part</strong></th>\n<th><strong>Point awarded for</strong></th>\n<th><strong>Pts</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>The lysosome.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>A membrane encloses hydrolytic enzymes that digest proteins or other cellular material.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>82 − 24 = 58 percentage points.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>The inhibitor-treated group retains more undigested protein at 60 minutes (76% versus 18% of starting protein in control cells).</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<h3>Scientific explanation / examiner guidance</h3>\n<p>Hydrolytic enzymes function inside lysosomes to digest cellular material. Inhibiting the enzymes reduces the fraction digested. Since the same quantity is initially introduced in both samples, 100% minus the fraction digested gives the proportion remaining: 18% in control versus 76% with inhibitor.</p>\n<p><strong>Do not award:</strong> Stating that the inhibitor increases lysosomal digestion or that lysosomes synthesize the newly introduced protein.</p>\n<p>Alignment: 2.1.A.6; lysosomal digestion and analysis of an inhibitor experiment.</p>\n<p>QUESTION 5 | 4-POINT SCORING GUIDE | 4 POINTS</p>\n<h3>Central Vacuoles and Plant-Cell Support</h3>\n<h3>Scoring criteria (4 points)</h3>\n<table>\n\n<thead>\n<tr>\n<th><strong>Part</strong></th>\n<th><strong>Point awarded for</strong></th>\n<th><strong>Pts</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>The large central vacuole.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>Storage of water in the large central vacuole helps maintain turgor pressure and structural firmness.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>Condition A has a larger relative vacuole area (71% vs 36%) and higher leaf firmness score (8.4 vs 3.1); larger vacuoles are associated with greater firmness in this comparison.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>Firmness/turgor would decrease, potentially causing the cells or leaf to become less rigid or wilt.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<h3>Scientific explanation / examiner guidance</h3>\n<p>The large central vacuole in plant cells is a membrane-bound reservoir that helps maintain turgor pressure through storage of water and solutes. This contributes to the stiffness of nonwoody plant tissues. A lower measured vacuole area and lower firmness are consistent with reduced turgor in Condition B, without requiring calculation of water potential.</p>\n<p><strong>Do not award:</strong> Stating that a central vacuole provides rigid structural support by replacing the cell wall; the turgor pressure depends on water stored within the cell against its wall.</p>\n<p>Alignment: 2.1.A.7; vacuole structure, water storage and turgor.</p>\n<p>QUESTION 6 | 4-POINT SCORING GUIDE | 4 POINTS</p>\n<h3>Chloroplast Structure and Cellular Function</h3>\n<h3>Scoring criteria (4 points)</h3>\n<table>\n\n<thead>\n<tr>\n<th><strong>Part</strong></th>\n<th><strong>Point awarded for</strong></th>\n<th><strong>Pts</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>Chloroplast.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>The organelle has an envelope consisting of an outer membrane and an inner membrane.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>The line with 24 chloroplasts per cell has photosynthetic output 100, while the line with 12 has output 61, consistent with chloroplasts contributing to photosynthesis.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>The mutant may also differ in unmeasured characteristics that affect photosynthesis; the two measured traits do not isolate chloroplast number as the only cause.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<h3>Scientific explanation / examiner guidance</h3>\n<p>Chloroplasts are double-membrane organelles found in plants and photosynthetic algae that are the locations for photosynthesis. A decline in chloroplast number accompanied by a lower photosynthetic output supports their functional role. The experiment does not establish whether chloroplast quantity or an unmeasured trait explains the entire difference.</p>\n<p><strong>Do not award:</strong> Claiming that the numerical results prove a proportional causal relationship: the chloroplast count decreases 50% while photosynthetic output decreases 39%.</p>\n<p>Alignment: 2.1.A.8; chloroplast structure, cellular function, claim evaluation.</p>\n<p>QUESTION 7 | 4-POINT SCORING GUIDE | 4 POINTS</p>\n<h3>Ribosomes and Common Features of Cells</h3>\n<h3>Scoring criteria (4 points)</h3>\n<table>\n\n<thead>\n<tr>\n<th><strong>Part</strong></th>\n<th><strong>Point awarded for</strong></th>\n<th><strong>Pts</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>a</td>\n<td>Ribosomes contain ribosomal RNA (rRNA) and proteins.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>b</td>\n<td>Bacteria have free ribosomes that translate mRNA into proteins; rough ER is not necessary for ribosome-based protein synthesis.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>c</td>\n<td>All three cell types contain ribosomes / all synthesize proteins according to mRNA sequences.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>d</td>\n<td>The widespread shared ribosome-based system supports common ancestry of known life.</td>\n<td>1</td>\n</tr>\n</tbody>\n</table>\n<h3>Scientific explanation / examiner guidance</h3>\n<p>Ribosomes are not membrane-bound and occur in all forms of known life. They synthesize proteins by translating mRNA. Their fundamental shared structure and role, even in organisms without ER, provide evidence for an evolutionarily conserved system and common ancestry.</p>\n<p><strong>Do not award:</strong> Claiming bacteria cannot make proteins without rough ER, or that ribosomes are membrane-bound organelles.</p>\n<p>Alignment: 2.1.A.1; universal ribosome occurrence, structure, protein synthesis and common ancestry.</p>\n<p>FINAL SCORING SUMMARY</p>\n<table>\n\n<thead>\n<tr>\n<th><strong>Question</strong></th>\n<th><strong>Maximum points</strong></th>\n<th><strong>Questions</strong></th>\n<th><strong>Maximum points</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>9</td>\n<td>5</td>\n<td>4</td>\n</tr>\n<tr>\n<td>2</td>\n<td>9</td>\n<td>6</td>\n<td>4</td>\n</tr>\n<tr>\n<td>3</td>\n<td>4</td>\n<td>7</td>\n<td>4</td>\n</tr>\n<tr>\n<td>4</td>\n<td>4</td>\n<td>TOTAL</td>\n<td>38</td>\n</tr>\n</tbody>\n</table>\n<p>SOURCE AND QUALITY NOTES</p>\n<p>Curriculum reference: College Board. AP Biology Course and Exam Description, effective Fall 2025, Unit 2, Topic 2.1, Learning Objective 2.1.A and Essential Knowledge 2.1.A.1–2.1.A.8 (course-framework pp. 49–51).</p>\n<p>Assessment format reference: College Board. AP Biology Exam (AP Central): two 9-point long FRQs and four 4-point short FRQs. This topic practice set adds one extra 4-point short question.</p>"
+}
