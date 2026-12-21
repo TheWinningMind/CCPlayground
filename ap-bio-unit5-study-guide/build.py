@@ -124,6 +124,8 @@ def punnett(spec):
 
 def assemble(toc):
     parts = sorted(p for p in SRC.glob("*.html") if p.name[0].isdigit())
+    if os.environ.get("PARTS"):  # quick preview: PARTS="15,92" renders only those files
+        parts = [p for p in parts if p.name.split("-")[0] in os.environ["PARTS"].split(",")]
     body = "\n".join(p.read_text() for p in parts)
     body = body.replace("{{AUTHOR}}", html.escape(AUTHOR))
     body = re.sub(r"\{\{PUN:([^}]*(?:\}[^}]*)*?)\}\}", lambda m: punnett(m.group(1)), body)
@@ -139,7 +141,8 @@ def assemble(toc):
 def find_pages(pdf_path, keys):
     with pdfplumber.open(pdf_path) as pdf:
         texts = [(pg.extract_text() or "").replace("\ue092", ":") for pg in pdf.pages]
-    found, start = {}, 3
+    found = {}
+    start = next((i for i, t in enumerate(texts) if "This guide covers" in t), 3)
     for key in keys:
         pat = r"(^|\n)\s*(\d+\.\s*)?" + r"[\s\S]{0,160}?".join(map(re.escape, key.split()))
         for i in range(start, len(texts)):
@@ -149,6 +152,10 @@ def find_pages(pdf_path, keys):
 
 def main():
     subprocess.run(["python3", str(ROOT / "tools" / "gen_practice.py")], check=True)
+    subprocess.run(["python3", str(ROOT / "tools" / "gen_review.py")], check=True)
+    if os.environ.get("PARTS"):
+        BUILD.mkdir(exist_ok=True); p = BUILD / "preview.html"; p.write_text(assemble(None))
+        render(p, OUT / "preview.pdf"); print("preview written"); return
     BUILD.mkdir(exist_ok=True); OUT.mkdir(exist_ok=True)
     keys = [html.unescape(k) for k in re.findall(r'data-toc="([^"]+)"', (SRC / "00-front.html").read_text())]
     p1 = BUILD / "pass1.html"; p1.write_text(assemble(None)); render(p1, BUILD / "pass1.pdf")
