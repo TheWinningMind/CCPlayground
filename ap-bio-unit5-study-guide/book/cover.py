@@ -49,7 +49,7 @@ def helix_motif(cls="motif", scale=1.0):
     s.append("</svg>")
     return "".join(s)
 
-def dna_render():
+def dna_render(cls="dna"):
     """A shaded, depth-sorted 3D double helix: glossy backbone beads plus colour-coded base pairs
     (A-T amber/coral, G-C cyan/blue), with a soft glow and floating particles."""
     import math, random
@@ -83,7 +83,7 @@ def dna_render():
     for b, (c1, c2) in col.items():
         defs.append(f'<linearGradient id="g{b}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient>')
     defs.append('</defs>')
-    out = [f'<svg class="dna" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', "".join(defs)]
+    out = [f'<svg class="{cls}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', "".join(defs)]
     for k in range(3):   # glow along the axis
         sv = (k + 0.5) / 3; cx, cy = x0 + (x1 - x0) * sv, y0 + (y1 - y0) * sv
         out.append(f'<ellipse cx="{cx:.0f}" cy="{cy:.0f}" rx="215" ry="250" fill="url(#glow)"/>')
@@ -168,40 +168,87 @@ def front(author, stats):
 <div class="ribbon">ALIGNED TO THE<br>LATEST AP&reg; CED</div>
 </section>"""
 
-def back(stats):
+def _img(name):
+    import base64, pathlib
+    data = (pathlib.Path(__file__).parent / "assets" / name).read_bytes()
+    return "data:image/jpeg;base64," + base64.b64encode(data).decode()
+
+# Author bio: only facts the books themselves establish. Edit freely to add credentials.
+AUTHOR_BIO = ("{name} writes and compiles the <b>AP&reg; Biology Study Guide</b> series, a unit-by-unit set of "
+              "complete study guides built strictly to the latest AP&reg; Course and Exam Description. Each book pairs "
+              "clear, exam-focused explanations with labelled diagrams, mind maps and hundreds of AP-style questions "
+              "with full answer explanations, so students learn each idea and then practise it the way the AP Exam asks.")
+
+def back(stats, author="DAVID SREERAMA"):
+    initials = "".join(w[0] for w in author.split()[:2])
     return f"""<section class="pg dark back">
 <style>
-.back {{ padding:.8in .7in .6in .7in; }}
-.back h2 {{ font:800 23pt/1.15 Inter; margin-bottom:.2in; max-width:6.6in; }}
+.back {{ padding:.6in .6in .5in .65in; }}
+.back .dna-b {{ position:absolute; right:-.35in; top:-.15in; width:2.75in; height:5.2in; overflow:visible; opacity:.95; }}
+.back .kick {{ font:800 13pt Inter; letter-spacing:.3em; color:var(--accent); }}
+.back h2 {{ font:900 27pt/1.08 Inter; letter-spacing:-.01em; margin-top:.1in; width:5.6in; }}
 .back h2 span {{ color:var(--accent); }}
-.back p {{ font:400 11.5pt/1.5 Inter; color:#e3eef0; margin-bottom:.14in; max-width:6.9in; }}
-.back ul {{ list-style:none; padding:0; margin:.06in 0 .18in; }}
-.back li {{ font:600 11pt/1.4 Inter; padding-left:.26in; position:relative; margin-bottom:.075in; }}
-.back li::before {{ content:""; position:absolute; left:0; top:.06in; width:.1in; height:.1in; background:var(--accent); }}
-.parts {{ display:grid; grid-template-columns:1fr 1fr; gap:.12in; margin:.1in 0 .22in; }}
-.parts div {{ border-left:4pt solid var(--accent); background:rgba(255,255,255,.06); padding:.08in .14in; font:500 10pt/1.35 Inter; color:#e3eef0; }}
-.parts b {{ display:block; font:800 9pt Inter; letter-spacing:.18em; color:var(--accent); margin-bottom:2pt; }}
-.back .fine {{ position:absolute; left:.7in; bottom:.6in; width:4.6in; font:400 7.5pt/1.4 Inter; color:var(--soft); }}
-.back .motif-sm {{ position:absolute; right:.45in; bottom:.4in; width:2.1in; opacity:.85; }}
+.back .lead {{ font:500 12pt/1.42 Inter; color:#e3eef0; margin-top:.13in; width:5.55in; }}
+.back .inside-h {{ font:800 10.5pt Inter; letter-spacing:.26em; color:var(--accent); margin:.17in 0 .07in; }}
+.back .feat div {{ font:600 12.2pt/1.3 Inter; padding:.07in 0 .07in .16in; border-left:5pt solid var(--accent); margin-bottom:.065in; background:rgba(255,255,255,.07); width:5.6in; }}
+.back .feat b {{ color:var(--accent); font-weight:900; }}
+.back .parts {{ display:grid; grid-template-columns:repeat(4,1fr); gap:.09in; margin-top:.13in; }}
+.back .parts div {{ border-top:4pt solid var(--accent); background:rgba(255,255,255,.06); padding:.08in .1in; font:600 10pt/1.28 Inter; color:#e3eef0; }}
+.back .parts b {{ display:block; font:900 9pt Inter; letter-spacing:.18em; color:var(--accent); margin-bottom:2pt; }}
+.back .low {{ display:flex; gap:.22in; margin-top:.2in; align-items:stretch; }}
+.back .series {{ flex:0 0 3.55in; }}
+.back .series .row {{ display:flex; gap:.13in; align-items:flex-start; }}
+.back .bk {{ text-align:center; font:700 8.6pt/1.25 Inter; color:var(--soft); }}
+.back .bk .c {{ width:1.12in; height:1.46in; border-radius:2pt; overflow:hidden; box-shadow:0 5pt 10pt rgba(0,0,0,.55), 0 0 0 .6pt rgba(255,255,255,.25); margin-bottom:5pt; position:relative; }}
+.back .bk .c img {{ width:100%; height:100%; object-fit:cover; display:block; }}
+.back .bk.here .c {{ box-shadow:0 5pt 10pt rgba(0,0,0,.55), 0 0 0 2pt var(--accent); }}
+.back .bk.here {{ color:var(--accent); }}
+.back .u2 {{ background:#fcecf7 url({_img("unit2_cell.jpg")}) center 105%/100% no-repeat; padding:.08in .07in; text-align:left; color:#3a1640; }}
+.back .u2 .a {{ font:900 4.3pt Inter; letter-spacing:.2em; color:#9b2c8f; }}
+.back .u2 .n {{ font:900 15pt/1 Inter; margin-top:2pt; }}
+.back .u2 .t {{ font:800 6.2pt/1.1 Inter; margin-top:1pt; width:.8in; }}
+.back .author-box {{ flex:1; background:rgba(255,255,255,.07); border-left:5pt solid var(--accent); padding:.13in .16in; }}
+.back .author-box .top {{ display:flex; align-items:center; gap:.12in; margin-bottom:.08in; }}
+.back .mono {{ width:.58in; height:.58in; border-radius:50%; background:radial-gradient(circle at 35% 30%, #ffe29a, #f2b33d 55%, #c98a14); color:var(--bg); font:900 17pt/.58in Inter; text-align:center; letter-spacing:.02em; flex:none; }}
+.back .author-box .lbl {{ font:800 8.5pt Inter; letter-spacing:.24em; color:var(--accent); }}
+.back .author-box .nm {{ font:900 15pt Inter; letter-spacing:.08em; color:#fff; text-shadow:0 0 6pt rgba(255,255,255,.35); }}
+.back .author-box p {{ font:500 9.4pt/1.4 Inter; color:#e3eef0; }}
+.back .author-box p b {{ color:#fff; }}
+.back .series-h {{ font:800 10.5pt Inter; letter-spacing:.26em; color:var(--accent); margin-bottom:.1in; }}
+.back .foot {{ position:absolute; left:.65in; right:.6in; bottom:.45in; display:flex; align-items:flex-end; gap:.25in; }}
+.back .fine {{ flex:1; font:400 7.4pt/1.4 Inter; color:var(--soft); }}
+.back .ribbon2 {{ font:900 9pt Inter; letter-spacing:.18em; color:var(--bg); background:var(--accent); padding:6pt 11pt; border-radius:2pt; text-align:center; line-height:1.3; white-space:nowrap; }}
+.back .seal {{ position:absolute; right:.5in; top:4.1in; width:1.45in; transform:rotate(-10deg); filter:drop-shadow(0 4pt 6pt rgba(0,0,0,.45)); }}
 </style>
+{dna_render("dna-b")}
+{seal()}
+<div class="kick">AP&reg; BIOLOGY &nbsp;&bull;&nbsp; UNIT 5</div>
 <h2>Understand how traits pass from one generation to the next, and <span>score the points</span> the AP Exam rewards.</h2>
-<p>Unit 5 explains why you resemble your family yet are genetically unique. It covers how meiosis shuffles chromosomes, how Mendel's laws predict the results of crosses, why many traits break those rules, how the environment shapes phenotype, and what happens when chromosomes are inherited incorrectly. This book teaches each idea clearly, then trains you to apply it on exam-style questions.</p>
-<ul>
-  <li>Five lessons covering Topics 5.1&ndash;5.6, with labelled diagrams, real micrographs, mnemonics and misconception alerts</li>
-  <li>Solved monohybrid, dihybrid and test crosses, pedigree analysis and the chi-square test, step by step</li>
-  <li>A Review Toolkit after every lesson: one-page cheat sheet, compare-and-contrast tables, visual review and a graded problem set</li>
-  <li>{stats['mcq']} multiple-choice questions, {stats['frq']} free-response questions and {stats['problems']} graded problems, all with full solutions and scoring guidelines</li>
-  <li>Mind maps, flowcharts, {stats['misc']} misconceptions and {stats['dyk']} &ldquo;Do You Know?&rdquo; facts; {stats['whoami']} &ldquo;Who Am I?&rdquo; clues; {stats['cards']} print-and-cut flash cards</li>
-</ul>
-<div class="parts">
-  <div><b>PART I</b>Study Guide: lessons, review toolkits, practice and answers</div>
-  <div><b>PART II</b>Mind Maps, Flowcharts, Misconceptions &amp; Do You Know?</div>
-  <div><b>PART III</b>&ldquo;Who Am I?&rdquo; Identity Challenge with answer key</div>
-  <div><b>PART IV</b>Flash Cards: duplex, colour-coded by lesson</div>
+<div class="lead">Why do you resemble your family yet stay genetically unique? From meiosis and Mendel's laws to non-Mendelian traits, environmental effects and chromosomal errors, this book teaches each idea clearly, then trains you to apply it on exam-style questions.</div>
+<div class="inside-h">WHAT YOU GET</div>
+<div class="feat">
+  <div>Five lessons on 5.1&ndash;5.6: diagrams, micrographs, mnemonics</div>
+  <div>Solved crosses, pedigrees and chi-square, step by step</div>
+  <div>A <b>Review Toolkit</b> after every lesson: cheat sheet and more</div>
+  <div><b>{stats['mcq']}</b> MCQs, <b>{stats['frq']}</b> FRQs, <b>{stats['problems']}</b> problems: all fully solved</div>
+  <div><b>{stats['misc']}</b> misconceptions, <b>{stats['whoami']}</b> clues, <b>{stats['cards']}</b> flash cards</div>
 </div>
-<p>Ideal for students taking AP Biology, for summer preparation, and for review before unit tests and the AP Exam.</p>
-{helix_motif("motif-sm")}
-<div class="fine">AP&reg; and Advanced Placement&reg; are registered trademarks of the College Board, which is not affiliated with, and does not endorse, this product. Images credited in the Image Credits section are used under their stated open licences.</div>
+<div class="parts">
+  <div><b>PART I</b>Study Guide, review toolkits, practice &amp; answers</div>
+  <div><b>PART II</b>Mind maps, flowcharts, misconceptions &amp; DYK</div>
+  <div><b>PART III</b>&ldquo;Who Am I?&rdquo; challenge with answer key</div>
+  <div><b>PART IV</b>Duplex flash cards, colour-coded by lesson</div>
+</div>
+<div class="low">
+  <div class="series"><div class="series-h">ALSO IN THIS SERIES</div><div class="row">
+    <div class="bk"><div class="c"><img src="{_img("unit1_cover.jpg")}"></div>Unit 1<br>Chemistry of Life</div>
+    <div class="bk"><div class="c u2"><div class="a">AP&reg; BIOLOGY</div><div class="n">Unit 2</div><div class="t">Cell Structure and Function</div></div>Unit 2<br>Cell Structure &amp; Function</div>
+    <div class="bk here"><div class="c"><img src="{_img("unit5_cover.jpg")}"></div>Unit 5 &bull; THIS BOOK<br>Heredity</div>
+  </div></div>
+  <div class="author-box"><div class="top"><div class="mono">{initials}</div><div><div class="lbl">ABOUT THE AUTHOR</div><div class="nm">{author}</div></div></div>
+    <p>{AUTHOR_BIO.format(name="<b>" + author.title() + "</b>")}</p></div>
+</div>
+<div class="foot"><div class="fine">AP&reg; and Advanced Placement&reg; are registered trademarks of the College Board, which is not affiliated with, and does not endorse, this product. Images credited in the Image Credits section are used under their stated open licences.</div><div class="ribbon2">ALIGNED TO THE LATEST AP&reg; CED</div></div>
 </section>"""
 
 def divider(num, title, blurb, items, start_note):

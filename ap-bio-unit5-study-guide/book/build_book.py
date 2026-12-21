@@ -114,7 +114,7 @@ def main():
         elif kind == "notes":
             idx[("notes", first)] = len(pieces); pieces.append(cover.notes())
         elif kind == "back":
-            idx["back"] = len(pieces); pieces.append(cover.back(st))
+            idx["back"] = len(pieces); pieces.append(cover.back(st, AUTHOR))
     extras = render(cover.page("".join(pieces)), "book_extras")
 
     w = PdfWriter()
