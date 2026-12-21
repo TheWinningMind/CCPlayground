@@ -143,7 +143,7 @@ def front(author, stats):
 .badges {{ position:absolute; left:.65in; bottom:1.18in; width:4.55in; }}
 .badges div {{ font:700 13.5pt/1.25 Inter; padding:.075in 0 .075in .2in; border-left:5pt solid var(--accent); margin-bottom:.075in; background:rgba(255,255,255,.07); }}
 .badges b {{ color:var(--accent); font-weight:900; }}
-.author {{ position:absolute; left:.65in; bottom:.55in; font:800 19pt Inter; letter-spacing:.1em; color:#ffffff; }}
+.author {{ position:absolute; left:.65in; bottom:.55in; font:900 22.5pt Inter; letter-spacing:.1em; color:#ffffff; text-shadow:0 0 10pt rgba(255,255,255,.55), 0 0 2pt rgba(255,255,255,.9), 0 1pt 3pt rgba(0,0,0,.5); }}
 .author::before {{ content:""; display:block; width:.6in; height:3pt; background:var(--accent); margin-bottom:6pt; }}
 .ribbon {{ position:absolute; right:.6in; bottom:.58in; font:900 9.5pt Inter; letter-spacing:.18em; color:var(--bg); background:var(--accent); padding:7pt 12pt; border-radius:2pt; text-align:center; line-height:1.3; }}
 </style>
