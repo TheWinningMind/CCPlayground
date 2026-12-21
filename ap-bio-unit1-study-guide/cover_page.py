@@ -76,10 +76,6 @@ body { position:relative; overflow:hidden; font-family:Inter, sans-serif; color:
 .back .bk .c img { width:100%; height:100%; object-fit:cover; display:block; }
 .back .bk.here .c { box-shadow:0 5pt 10pt rgba(0,0,0,.55), 0 0 0 2pt var(--accent); }
 .back .bk.here { color:var(--accent); }
-.back .u2 { background:#fcecf7 url({U2}) center 105%/100% no-repeat; padding:.08in .07in; text-align:left; color:#3a1640; }
-.back .u2 .a { font:900 4.3pt Inter; letter-spacing:.2em; color:#9b2c8f; }
-.back .u2 .n { font:900 15pt/1 Inter; margin-top:2pt; }
-.back .u2 .t { font:800 6.2pt/1.1 Inter; margin-top:1pt; width:.8in; }
 .back .author-box { flex:1; background:rgba(255,255,255,.07); border-left:5pt solid var(--accent); padding:.13in .16in; }
 .back .author-box .top { display:flex; align-items:center; gap:.12in; margin-bottom:.08in; }
 .back .mono { width:.58in; height:.58in; border-radius:50%; background:radial-gradient(circle at 35% 30%, #ffe29a, #f2b33d 55%, #c98a14); color:var(--bg); font:900 17pt/.58in Inter; text-align:center; flex:none; }
@@ -95,7 +91,7 @@ def page(pages, spine, author, bleed=0.125, trim_w=8.5, trim_h=11.0):
     W = 2 * trim_w + spine + 2 * bleed; H = trim_h + 2 * bleed
     css = (CSS.replace("{W}", f"{W:.4f}").replace("{H}", f"{H:.4f}").replace("{B}", f"{bleed}")
               .replace("{SL}", f"{bleed + trim_w:.4f}").replace("{S}", f"{spine:.4f}")
-              .replace("{FL}", f"{bleed + trim_w + spine:.4f}").replace("{U2}", _img("unit2_cell.jpg")))
+              .replace("{FL}", f"{bleed + trim_w + spine:.4f}"))
     a = html.escape(author); initials = "".join(w[0] for w in author.split()[:2])
     front = f"""<section class="trim front">
 {water_cluster("hero", atom=1.22)}
@@ -135,7 +131,7 @@ def page(pages, spine, author, bleed=0.125, trim_w=8.5, trim_h=11.0):
 <div class="low">
   <div class="series"><div class="series-h">ALSO IN THIS SERIES</div><div class="row">
     <div class="bk here"><div class="c"><img src="{_img("unit1_front.jpg")}"></div>Unit 1 &bull; THIS BOOK<br>Chemistry of Life</div>
-    <div class="bk"><div class="c u2"><div class="a">AP&reg; BIOLOGY</div><div class="n">Unit 2</div><div class="t">Cell Structure and Function</div></div>Unit 2<br>Cell Structure &amp; Function</div>
+    <div class="bk"><div class="c"><img src="{_img("unit2_cover.jpg")}"></div>Unit 2<br>Cell Structure &amp; Function</div>
     <div class="bk"><div class="c"><img src="{_img("unit5_cover.jpg")}"></div>Unit 5<br>Heredity</div>
   </div></div>
   <div class="author-box"><div class="top"><div class="mono">{initials}</div><div><div class="lbl">ABOUT THE AUTHOR</div><div class="nm">{a}</div></div></div>
