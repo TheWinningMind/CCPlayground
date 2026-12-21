@@ -104,17 +104,23 @@ def build_interior() -> int:
 
 
 def build_cover(pages: int) -> None:
+    """Full-wrap cover (cover_page.py). Rendered twice: the first pass makes the front-cover
+    thumbnail that the back cover's "Also in this series" row shows for this book."""
+    import pypdfium2
+    from cover_page import page as cover_html
     spine = pages * SPINE_PER_PAGE_IN
     width = BLEED + TRIM_W + spine + TRIM_W + BLEED
     height = BLEED + TRIM_H + BLEED
-    tpl = (SRC / "cover.html").read_text()
-    out = (tpl.replace("{{W}}", f"{width:.4f}").replace("{{H}}", f"{height:.4f}")
-              .replace("{{SPINE}}", f"{spine:.4f}").replace("{{BLEED}}", f"{BLEED}")
-              .replace("{{TRIM_W}}", f"{TRIM_W}").replace("{{AUTHOR}}", html.escape(AUTHOR))
-              .replace("{{SPINE_TEXT}}", "" if pages < 100 else "block"))
+    out_pdf = OUT / "AP-Biology-Unit-1-Study-Guide-Cover.pdf"
     p = BUILD / "cover.html"
-    p.write_text(out)
-    render(p, OUT / "AP-Biology-Unit-1-Study-Guide-Cover.pdf")
+    for _ in range(2):
+        p.write_text(cover_html(pages, spine, AUTHOR, BLEED, TRIM_W, TRIM_H))
+        render(p, out_pdf)
+        pg = pypdfium2.PdfDocument(out_pdf)[0]
+        img = pg.render(scale=800 / (height * 72)).to_pil().convert("RGB")
+        px = img.width / width; left = (BLEED + TRIM_W + spine) * px
+        img = img.crop((round(left), round(BLEED * px), round(left + TRIM_W * px), round((BLEED + TRIM_H) * px)))
+        img.thumbnail((620, 800)); img.save(ROOT / "assets" / "unit1_front.jpg", quality=88)
     print(f"Cover: {width:.3f} x {height:.3f} in, spine {spine:.3f} in for {pages} pages")
 
 

@@ -6,7 +6,8 @@
 |---|---|
 | `output/AP-Biology-Unit-1-Study-Guide-Interior.pdf` | Upload as the **manuscript** (paperback interior). 73 pages, 8.5" x 11", no bleed, black & white, fonts embedded. |
 | `output/AP-Biology-Unit-1-Study-Guide-Cover.pdf` | Upload as the **cover** ("Upload a cover you already have"). Full wrap with 0.125" bleed. The spine is sized for 73 pages on white paper. |
-| `src/` | Editable source (HTML/CSS) for every chapter and the cover. |
+| `src/` | Editable source (HTML/CSS) for every chapter. |
+| `cover_page.py`, `cover_art.py`, `assets/` | The cover, in the same design as the Unit 5 cover: the 3D water-molecule art, the "Aim for a 5" seal, the series row and the author box. `build.py` renders it. |
 | `extra-materials/` | Your original mind map and Who Am I? Word files. The book uses rewritten, corrected versions of them; these originals are kept for reference only. |
 | `output/AP-Biology-Unit-1-Study-Guide-Kindle.epub` | Upload as the **Kindle eBook manuscript**. Reflowable EPUB 3, validated with EPUBCheck (0 errors, 0 warnings). |
 | `output/AP-Biology-Unit-1-Study-Guide-Kindle-Cover.jpg` | Upload as the **Kindle eBook cover** (1979 x 2561 px JPG). |
@@ -21,7 +22,7 @@
 - Ink and paper: **Black & white interior with white paper**
 - Trim size: **8.5 x 11 in**
 - Bleed: **No bleed** (interior)
-- Cover finish: **Matte** (glossy is also fine)
+- Cover finish: **Glossy** (matches Unit 5 so the series looks the same on the shelf, and keeps the dark cover vivid)
 - ISBN: use KDP's **free ISBN** (KDP prints it with the barcode, so you don't add anything to the files). The barcode goes in the empty lower-right area of the back cover.
 
 **Age and grade range:** Grade 9 to Grade 12.
