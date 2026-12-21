@@ -140,7 +140,9 @@ def assemble(toc):
 
 def find_pages(pdf_path, keys):
     with pdfplumber.open(pdf_path) as pdf:
-        texts = [(pg.extract_text() or "").replace("\ue092", ":") for pg in pdf.pages]
+        texts = []
+        for pg in pdf.pages:  # close each page so pdfplumber does not keep every parsed page in memory
+            texts.append((pg.extract_text() or "").replace("\ue092", ":")); pg.close()
     found = {}
     start = next((i for i, t in enumerate(texts) if "This guide covers" in t), 3)
     for key in keys:
@@ -159,15 +161,22 @@ def main():
     BUILD.mkdir(exist_ok=True); OUT.mkdir(exist_ok=True)
     keys = [html.unescape(k) for k in re.findall(r'data-toc="([^"]+)"', (SRC / "00-front.html").read_text())]
     p1 = BUILD / "pass1.html"; p1.write_text(assemble(None)); render(p1, BUILD / "pass1.pdf")
-    toc = find_pages(BUILD / "pass1.pdf", keys)
+    extra_keys = [k for k in keys if k.startswith("Part ")]
+    toc = find_pages(BUILD / "pass1.pdf", [k for k in keys if k not in extra_keys])
+    if extra_keys:  # Parts II-IV of the complete book come after the guide; see book/layout.py
+        import sys; sys.path.insert(0, str(ROOT / "book"))
+        from layout import layout
+        from pypdf import PdfReader
+        toc.update(layout(len(PdfReader(str(BUILD / "pass1.pdf")).pages))[1])
     missing = [k for k in keys if k not in toc]
     if missing:
         print("WARNING: TOC entries not found:", missing)
     final = BUILD / "final.html"; final.write_text(assemble(toc))
     pdf = OUT / PDF_NAME; render(final, pdf)
-    with pdfplumber.open(pdf) as p:
-        print("Pages:", len(p.pages))
+    from pypdf import PdfReader
+    print("Pages:", len(PdfReader(str(pdf)).pages))
     print("TOC:", json.dumps(toc))
+    (BUILD / "toc.json").write_text(json.dumps(toc))
 
 if __name__ == "__main__":
     main()

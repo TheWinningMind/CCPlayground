@@ -50,7 +50,7 @@ def main():
     pages = [f"""<section class="cover"><div class="band"><div class="k">AP&reg; Biology &bull; Unit 5 Companion</div><h1>Heredity<br>Flash Cards</h1>
 <div class="s">{total} print-and-cut cards for Topics 5.1&ndash;5.6</div></div>
 <h3>Colour code</h3><div class="legend">{legend}</div>
-<h3>How to print</h3><ol><li>Print pages 2&ndash;{1 + 2 * ((total + 7) // 8)} <b>double-sided</b>, <b>flip on long edge</b>, at <b>100% / actual size</b> (no &ldquo;fit to page&rdquo;).</li>
+<h3>How to print</h3><ol><li>Print the {2 * ((total + 7) // 8)} card pages that follow this page <b>double-sided</b>, <b>flip on long edge</b>, at <b>100% / actual size</b> (no &ldquo;fit to page&rdquo;).</li>
 <li>Card stock (110 lb / 200 gsm) gives the most durable cards.</li><li>Cut along the dashed lines. Each answer is printed directly behind its question.</li></ol>
 <h3>How to study: the Leitner box</h3><div class="leitner"><div><b>Box 1: every day</b>New cards and any card you got wrong.</div><div><b>Box 2: every 3 days</b>Cards you answered correctly once.</div><div><b>Box 3: weekly</b>Cards you answered correctly twice. Wrong? Back to Box 1.</div></div>
 <p>Say the answer <b>aloud</b> before you flip: retrieving it, rather than rereading it, is what builds memory. Shuffle across lessons in the final week, because the AP Exam mixes topics.</p>
