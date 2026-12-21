@@ -32,7 +32,15 @@
 
 **Subtitle:** The Comprehensive Study Guide with Lessons, Mind Maps, 230+ Practice Questions, Free-Response Practice, and Full Answer Explanations
 
-**Author:** (match the name on the cover)
+**Series** (recommended. It links your unit books on one Amazon series page.)
+- Series name: `AP Biology Study Guide Series` (use exactly the same name for every unit)
+- Series number: `1` (Unit 2 = 2, Unit 5 = 5)
+
+**Edition number:** `1`
+
+**Author:** First name `David`, Last name `Sreerama` (must match the cover)
+
+**Reading age:** minimum 14, maximum 18
 
 **Description:**
 
@@ -80,7 +88,7 @@
 
 ## Kindle eBook setup (KDP > Create > Kindle eBook)
 
-Use the **same title, subtitle, author, description, keywords, and categories** as the paperback. KDP then links the two formats on one product page.
+Use the **same title, subtitle, author, series (name and number 1), description, keywords, and categories** as the paperback. KDP then links the two formats on one product page.
 
 - **Manuscript:** upload `AP-Biology-Unit-1-Study-Guide-Kindle.epub`.
 - **Cover:** "Upload a cover you already have" and choose `AP-Biology-Unit-1-Study-Guide-Kindle-Cover.jpg`.
