@@ -121,7 +121,7 @@ def build_cover(pages: int) -> None:
         img = pg.render(scale=800 / (height * 72)).to_pil().convert("RGB")
         px = img.width / width; left = (BLEED + TRIM_W + spine) * px
         img = img.crop((round(left), round(BLEED * px), round(left + TRIM_W * px), round((BLEED + TRIM_H) * px)))
-        img.thumbnail((620, 800)); img.save(ROOT / "assets" / "unit1_front.jpg", quality=88)
+        img.thumbnail((620, 800)); img.save(ROOT / "assets" / "unit2_front.jpg", quality=88)
     print(f"Cover: {width:.3f} x {height:.3f} in, spine {spine:.3f} in for {pages} pages")
 
 

@@ -155,9 +155,7 @@ def key_grid(d):
 
 
 def answers():
-    out = ['<section class="opener part-open answers"><div class="eyebrow">Part 5</div><h1>Answers and Scoring Guidelines</h1>'
-           '<p>Each set starts with a quick key, followed by an explanation for every question. For free-response questions, award a point only when the '
-           'response meets the stated criterion; scientifically equivalent wording earns the point.</p></section>']
+    out = []
     for sid in TOPIC_SETS + UNIT_SETS:
         d = load(sid)
         if sid in TOPIC_TITLES:
@@ -178,10 +176,18 @@ def answers():
     return "\n".join(out)
 
 
+def tidy(html):
+    """Collapse the nested paragraphs that list items with inner <p> produce."""
+    html = re.sub(r"<p>\s*<p>", "<p>", html)
+    html = re.sub(r"</p>\s*</p>", "</p>", html)
+    html = re.sub(r"<p>\s*(<blockquote>)", r"\1", html)
+    return re.sub(r"(</blockquote>)\s*</p>", r"\1", html)
+
+
 def main():
-    (SRC / "20-topic-practice.html").write_text(topic_practice())
-    (SRC / "30-unit-practice.html").write_text(unit_practice())
-    (SRC / "50-answers.html").write_text(answers())
+    (SRC / "20-topic-practice.html").write_text(tidy(topic_practice()))
+    (SRC / "30-unit-practice.html").write_text(tidy(unit_practice()))
+    (SRC / "50-answers.html").write_text(tidy(answers()))
     n = sum(len(load(s)["mcq"]) for s in TOPIC_SETS + UNIT_SETS)
     print(f"practice chapters written: {n} MCQs")
 

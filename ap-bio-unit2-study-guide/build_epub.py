@@ -17,23 +17,17 @@ from bs4 import BeautifulSoup, NavigableString
 
 from build import AUTHOR, BLEED, BUILD, OUT, ROOT, SPINE_PER_PAGE_IN, SRC, TRIM_H, TRIM_W, YEAR
 
-TITLE = "AP Biology Unit 1: Chemistry of Life"
-SUBTITLE = "The Comprehensive Study Guide"
+TITLE = "AP Biology Unit 2: Cell Structure and Function"
+SUBTITLE = "The Complete Study Guide"
 LANG = "en"
-EPUB = OUT / "AP-Biology-Unit-1-Study-Guide-Kindle.epub"
-COVER_JPG = OUT / "AP-Biology-Unit-1-Study-Guide-Kindle-Cover.jpg"
+EPUB = OUT / "AP-Biology-Unit-2-Study-Guide-Kindle.epub"
+COVER_JPG = OUT / "AP-Biology-Unit-2-Study-Guide-Kindle-Cover.jpg"
 WORK = BUILD / "epub"
 
 # Print-only wording that needs to change in a reflowable eBook.
 REWORDS = [
-    ("Write your answers in complete sentences on the lines provided or on separate paper.",
-     "Write your answers in complete sentences on separate paper."),
-    ("Construct</strong> an appropriately labeled graph of the data, including error bars.",
-     "Construct</strong> an appropriately labeled graph of the data, including error bars, on graph paper."),
     ("Record each attempt. Redo any set",
      "Copy this table into a notebook and record each attempt. Redo any set"),
-    ("Fill in each box from memory, then check your work against the lessons on water and the elements of life.",
-     "Draw it on paper with six branches&mdash;Polarity, Hydrogen Bonds, Cohesion &amp; Adhesion, Heat Properties, Water as a Solvent, and CHNOPS&mdash;then check your work against the lessons."),
     ("Check each statement only when you can do it without notes.",
      "Check off each statement (in a notebook) only when you can do it without notes."),
 ]
@@ -150,9 +144,11 @@ def convert_quizzes(soup):
         for n, q in enumerate(quiz.select(".q"), 1):
             stem = q.select_one(".stem")
             num = soup.new_tag("span", attrs={"class": "qn"})
-            num.string = f"{n}. "
+            num.string = f"{q.get('data-n') or str(n) + '.'} "
             stem.insert(0, num)
             ol = q.select_one("ol.ch")
+            if ol is None:
+                continue
             for k, li in enumerate(ol.find_all("li", recursive=False)):
                 p = soup.new_tag("p", attrs={"class": "ch"})
                 letter = soup.new_tag("b")
@@ -189,18 +185,48 @@ def strip_print_only(soup):
 
 def link_quizzes_to_answers(soup):
     for h in soup.select("h2"):
-        m = re.match(r"Check Your Understanding (1\.\d)", h.get_text(strip=True))
-        if m:
-            quiz = h.find_next_sibling("div", class_="quiz")
-            p = soup.new_tag("p", attrs={"class": "ansref"})
-            a = soup.new_tag("a", href=f"answers-cyu.xhtml#ans-{m.group(1).replace('.', '-')}")
-            a.string = f"Go to answers for Topic {m.group(1)}"
-            p.append(a)
-            quiz.insert_after(p)
+        if h.get_text(strip=True) != "Check Your Understanding":
+            continue
+        label = h.find_previous(string=re.compile(r"TOPIC 2\.\d+"))
+        m = re.search(r"2\.\d+", label) if label else None
+        quiz = h.find_next_sibling("div", class_="quiz")
+        if not (m and quiz):
+            continue
+        p = soup.new_tag("p", attrs={"class": "ansref"})
+        a = soup.new_tag("a", href=f"answers-cyu.xhtml#ans-{m.group(0).replace('.', '-')}")
+        a.string = f"Go to answers for Topic {m.group(0)}"
+        p.append(a)
+        quiz.insert_after(p)
     for h in soup.select("h2"):
-        m = re.fullmatch(r"Topic (1\.\d)", h.get_text(strip=True))
+        m = re.fullmatch(r"Topic (2\.\d+)", h.get_text(strip=True))
         if m:
             h["id"] = f"ans-{m.group(1).replace('.', '-')}"
+
+
+def copy_photos(soup) -> list[str]:
+    """Copy raster figures from assets/ into the book (JPEG or PNG, at most 1600 px)."""
+    from PIL import Image
+    img_dir = WORK / "OEBPS" / "images"
+    img_dir.mkdir(parents=True, exist_ok=True)
+    done = {}
+    for img in soup.find_all("img"):
+        src = img.get("src", "")
+        if not src.startswith("assets/"):
+            continue
+        if src not in done:
+            im = Image.open(ROOT / src)
+            im.thumbnail((1600, 1600))
+            ext = "png" if im.mode in ("RGBA", "LA", "P") else "jpg"
+            name = "p" + re.sub(r"[^A-Za-z0-9]+", "-", src[7:].rsplit(".", 1)[0]) + "." + ext
+            if ext == "jpg":
+                im.convert("RGB").save(img_dir / name, quality=85)
+            else:
+                im.save(img_dir / name)
+            done[src] = name
+        img["src"] = f"images/{done[src]}"
+        if not img.get("alt"):
+            img["alt"] = "Figure"
+    return sorted(set(done.values()))
 
 
 def section_title(sec) -> str:
@@ -218,24 +244,25 @@ def build():
     soup, sections = load_sections()
     strip_print_only(soup)
     images = rasterize_figures(soup)
+    photos = copy_photos(soup)
     convert_quizzes(soup)
     link_quizzes_to_answers(soup)
 
     # Title page as text (Kindle shows the cover image separately).
-    title_body = (f'<section class="title-block" epub:type="titlepage"><p class="eyebrow">AP&#174; Biology &#183; Unit 1</p>'
-                  f'<p class="big">Chemistry of Life</p><p class="sub">{SUBTITLE}<br/>Water, Elements, and the Four '
-                  f'Biological Macromolecules</p><p class="author">{html.escape(AUTHOR)}</p></section>')
+    title_body = (f'<section class="title-block" epub:type="titlepage"><p class="eyebrow">AP&#174; Biology &#183; Unit 2</p>'
+                  f'<p class="big">Cell Structure and Function</p><p class="sub">{SUBTITLE}<br/>Organelles, Membranes, '
+                  f'Transport and Compartmentalization</p><p class="author">{html.escape(AUTHOR)}</p></section>')
 
     chapters = [("title.xhtml", TITLE, title_body, None)]
     slug_for = {
         "Answers: Check Your Understanding": "answers-cyu",
-        "Answers: Practice Test": "answers-test",
     }
     part_of = {
-        "Structure of Water and Hydrogen Bonding": "Part 1: The Lessons",
-        "Science Practices and Free-Response Strategy": "Part 2: Skills and Review",
-        "Section I: Multiple Choice": "Part 3: Practice",
-        "Answers: Check Your Understanding": "Part 4: Answers and Reference",
+        "The Lessons": "Part 1: The Lessons",
+        "Topic Practice": "Part 2: Topic Practice",
+        "Unit 2 Practice": "Part 3: Unit 2 Practice",
+        "Review Toolkit": "Part 4: Review Toolkit",
+        "Answers and Scoring Guidelines": "Part 5: Answers and Scoring Guidelines",
     }
     n = 0
     for sec in sections:
@@ -293,7 +320,7 @@ def build():
     ncx_points = "".join(
         f'<navPoint id="np{i}" playOrder="{i}"><navLabel><text>{html.escape(t)}</text></navLabel>'
         f'<content src="{f}"/></navPoint>' for i, (f, t, _, _) in enumerate(toc_entries, 1))
-    book_id = f"urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, 'ap-bio-unit1-study-guide/' + AUTHOR)}"
+    book_id = f"urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, 'ap-bio-unit2-study-guide/' + AUTHOR)}"
     (oebps / "toc.ncx").write_text(
         f'<?xml version="1.0" encoding="utf-8"?><ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">'
         f'<head><meta name="dtb:uid" content="{book_id}"/></head><docTitle><text>{html.escape(TITLE)}</text></docTitle>'
@@ -314,6 +341,7 @@ def build():
     ]
     manifest += [f'<item id="{f[:-6]}" href="{f}" media-type="application/xhtml+xml"/>' for f, *_ in chapters]
     manifest += [f'<item id="img-{i[:-4]}" href="images/{i}" media-type="image/png"/>' for i in images]
+    manifest += [f'<item id="img-{i[:-4]}" href="images/{i}" media-type="image/{"png" if i.endswith("png") else "jpeg"}"/>' for i in photos]
     spine = ['<itemref idref="cover" linear="no"/>'] + [f'<itemref idref="{f[:-6]}"/>' for f, *_ in chapters]
     spine.insert(3, '<itemref idref="nav"/>')  # contents after title and copyright
     from datetime import datetime, timezone
@@ -347,12 +375,12 @@ def build():
         for p in sorted(WORK.rglob("*")):
             if p.is_file():
                 z.write(p, p.relative_to(WORK).as_posix(), compress_type=zipfile.ZIP_DEFLATED)
-    print(f"EPUB: {EPUB.relative_to(ROOT)} ({len(chapters)} chapters, {len(images)} figures)")
+    print(f"EPUB: {EPUB.relative_to(ROOT)} ({len(chapters)} chapters, {len(images)} diagrams, {len(photos)} pictures)")
 
 
 def make_cover_jpg():
     """KDP eBook cover: front panel of the print cover, 2560 px tall, RGB JPEG."""
-    pdf = pypdfium2.PdfDocument(OUT / "AP-Biology-Unit-1-Study-Guide-Cover.pdf")
+    pdf = pypdfium2.PdfDocument(OUT / "AP-Biology-Unit-2-Study-Guide-Cover.pdf")
     page = pdf[0]
     w_in = page.get_width() / 72
     spine = w_in - 2 * BLEED - 2 * TRIM_W
