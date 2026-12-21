@@ -69,15 +69,21 @@ def render(html_text, name):
     subprocess.run(["node", str(BUILD / "render.js"), str(src), str(out)], check=True)
     return PdfReader(str(out))
 
+# An embedded TrueType font: KDP rejects PDFs with non-embedded fonts (such as base-14 Helvetica).
+from reportlab.pdfbase import pdfmetrics  # noqa: E402
+from reportlab.pdfbase.ttfonts import TTFont  # noqa: E402
+STAMP_FONT = "DejaVuSans-Bold"
+pdfmetrics.registerFont(TTFont(STAMP_FONT, "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"))
+
 def stamp(page, num):
     """Book page number in the outer corner (right on odd pages, left on even)."""
     page.transfer_rotation_to_content()
     w, h = float(page.mediabox.width), float(page.mediabox.height)
-    buf = io.BytesIO(); c = canvas.Canvas(buf, pagesize=(w, h))
+    buf = io.BytesIO(); c = canvas.Canvas(buf, pagesize=(w, h), initialFontName=STAMP_FONT)
     label = f"UNIT 5  \u2022  {num}"
-    c.setFont("Helvetica-Bold", 7.5); tw = c.stringWidth(label, "Helvetica-Bold", 7.5)
-    bw, bh, y = tw + 14, 13, 16
-    x = w - 26 - bw if num % 2 else 26
+    c.setFont(STAMP_FONT, 7.5); tw = c.stringWidth(label, STAMP_FONT, 7.5)
+    bw, bh, y = tw + 14, 13, 24          # kept inside KDP's 0.375in safe zone
+    x = w - 32 - bw if num % 2 else 32
     c.setFillColorRGB(13 / 255, 43 / 255, 51 / 255); c.roundRect(x, y, bw, bh, 3, stroke=0, fill=1)
     c.setFillColorRGB(242 / 255, 179 / 255, 61 / 255); c.drawString(x + 7, y + 3.8, label)
     c.save(); buf.seek(0)
@@ -115,6 +121,8 @@ def main():
             idx[("notes", first)] = len(pieces); pieces.append(cover.notes())
         elif kind == "back":
             idx["back"] = len(pieces); pieces.append(cover.back(st, AUTHOR))
+    toc = json.loads((BUILD / "toc.json").read_text()); toc.update(toc_extra)
+    idx["notice"] = len(pieces); pieces.append(cover.notice(AUTHOR, toc.get("Image Credits", "")))
     extras = render(cover.page("".join(pieces)), "book_extras")
 
     w = PdfWriter()
@@ -128,8 +136,9 @@ def main():
             for i, p in enumerate(PdfReader(str(arg)).pages):
                 w.add_page(p); stamp(w.pages[-1], first + i)
     assert len(w.pages) == total, (len(w.pages), total)
-
-    toc = json.loads((BUILD / "toc.json").read_text()); toc.update(toc_extra)
+    # Copyright block on the last Contents page (book page 4), whose lower half is empty.
+    assert "PART IV" in w.pages[3].extract_text().upper(), "page 4 is no longer the last Contents page"
+    w.pages[3].merge_page(extras.pages[idx["notice"]])
     w.add_outline_item("Front Cover", 0); w.add_outline_item("Contents", 1)
     part1 = w.add_outline_item("Part I \u2022 Study Guide", (toc.get("How to Use This Guide") or 4) - 1)
     for label, entries in outline_tree(toc):

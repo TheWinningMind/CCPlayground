@@ -179,9 +179,11 @@ AUTHOR_BIO = ("{name} writes and compiles the <b>AP&reg; Biology Study Guide</b>
               "clear, exam-focused explanations with labelled diagrams, mind maps and hundreds of AP-style questions "
               "with full answer explanations, so students learn each idea and then practise it the way the AP Exam asks.")
 
-def back(stats, author="DAVID SREERAMA"):
+def back(stats, author="DAVID SREERAMA", kdp=False):
+    """kdp=True: the print-wrap version. The parts strip and ribbon are dropped so that KDP's
+    2 x 1.2 in barcode box (bottom-right, 0.25 in from the trim) lands on empty background."""
     initials = "".join(w[0] for w in author.split()[:2])
-    return f"""<section class="pg dark back">
+    return f"""<section class="pg dark back{' kdp' if kdp else ''}">
 <style>
 .back {{ padding:.6in .6in .5in .65in; }}
 .back .dna-b {{ position:absolute; right:-.35in; top:-.15in; width:2.75in; height:5.2in; overflow:visible; opacity:.95; }}
@@ -218,6 +220,9 @@ def back(stats, author="DAVID SREERAMA"):
 .back .foot {{ position:absolute; left:.65in; right:.6in; bottom:.45in; display:flex; align-items:flex-end; gap:.25in; }}
 .back .fine {{ flex:1; font:400 7.4pt/1.4 Inter; color:var(--soft); }}
 .back .ribbon2 {{ font:900 9pt Inter; letter-spacing:.18em; color:var(--bg); background:var(--accent); padding:6pt 11pt; border-radius:2pt; text-align:center; line-height:1.3; white-space:nowrap; }}
+.back.kdp .parts, .back.kdp .ribbon2 {{ display:none; }}
+.back.kdp .fine {{ flex:0 0 4.4in; }}
+.back.kdp .low {{ margin-top:.28in; }}
 .back .seal {{ position:absolute; right:.5in; top:4.1in; width:1.45in; transform:rotate(-10deg); filter:drop-shadow(0 4pt 6pt rgba(0,0,0,.45)); }}
 </style>
 {dna_render("dna-b")}
@@ -269,6 +274,19 @@ def divider(num, title, blurb, items, start_note):
 <h1>{title}</h1><div class="bl">{blurb}</div><ul>{lis}</ul>
 <div class="note">{start_note}</div>{helix_motif("motif-sm")}
 </section>"""
+
+def notice(author, credits_page, year=2026):
+    """Copyright and notices block, overlaid on the empty lower half of the last Contents page.
+    The section has no background, so only the block itself is merged onto that page."""
+    name = author.title()
+    return f"""<section class="pg" style="padding:0">
+<div style="position:absolute;left:.7in;right:.7in;bottom:1.05in;border-top:1.5pt solid #f2b33d;padding-top:.14in;font:400 8.6pt/1.5 Inter;color:#3c4a55">
+<div style="font:800 9pt Inter;letter-spacing:.22em;color:#0b5d6b;margin-bottom:.07in">COPYRIGHT &amp; NOTICES</div>
+<p><b style="color:#16202a">AP&reg; Biology Unit 5: Heredity &ndash; The Complete Study Guide.</b> First edition.</p>
+<p>Copyright &copy; {year} {name}. All rights reserved. No part of this book may be reproduced, stored or transmitted in any form or by any means without written permission from the author, except brief quotations in reviews. Purchasers may photocopy the flash cards, worksheets and Notes pages for their own personal study.</p>
+<p style="margin-top:.06in">AP&reg; and Advanced Placement&reg; are registered trademarks of the College Board, which is not affiliated with, and does not endorse, this product. All practice questions in this book are original and are not official AP Exam questions.</p>
+<p style="margin-top:.06in">Third-party images are used under the open licences listed in Image Credits (page {credits_page}). Every effort has been made to ensure accuracy; the author welcomes corrections.</p>
+</div></section>"""
 
 def notes():
     lines = "".join('<div style="border-bottom:.6pt solid #c9d1d6;height:.34in"></div>' for _ in range(24))
