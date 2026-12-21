@@ -49,37 +49,123 @@ def helix_motif(cls="motif", scale=1.0):
     s.append("</svg>")
     return "".join(s)
 
+def dna_render():
+    """A shaded, depth-sorted 3D double helix: glossy backbone beads plus colour-coded base pairs
+    (A-T amber/coral, G-C cyan/blue), with a soft glow and floating particles."""
+    import math, random
+    W, H = 400, 760
+    (x0, y0), (x1, y1) = (250, 18), (175, 742)
+    L = math.hypot(x1 - x0, y1 - y0); ux, uy = (x1 - x0) / L, (y1 - y0) / L; nx, ny = -uy, ux
+    R, turns, N = 112, 2.35, 150
+    ph2 = 0.78 * math.pi           # minor/major groove offset between the two strands
+    def pt(sv, ph):
+        th = 2 * math.pi * turns * sv + ph
+        ax, ay = x0 + (x1 - x0) * sv, y0 + (y1 - y0) * sv
+        return ax + R * math.cos(th) * nx, ay + R * math.cos(th) * ny, math.sin(th)
+    items = []
+    for i in range(N + 1):
+        sv = i / N
+        for k, ph in enumerate((0.0, ph2)):
+            x, y, z = pt(sv, ph)
+            items.append((z, "bead", (x, y, z, k)))
+    pairs = ["AT", "GC", "TA", "CG", "AT", "CG", "GC", "TA"]
+    col = {"A": ("#ffd36b", "#e39a12"), "T": ("#ff9b7a", "#e0533a"), "G": ("#7ff0ea", "#1aa6ad"), "C": ("#a9c4ff", "#4f78e0")}
+    for j in range(1, 44):
+        sv = j / 44
+        xa, ya, za = pt(sv, 0.0); xb, yb, zb = pt(sv, ph2)
+        items.append(((za + zb) / 2 - 0.05, "rung", (xa, ya, za, xb, yb, zb, pairs[j % len(pairs)])))
+    items.sort(key=lambda t: t[0])
+    defs = ['<defs>',
+            '<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2fb5c0" stop-opacity=".42"/><stop offset=".55" stop-color="#1a6f80" stop-opacity=".16"/><stop offset="1" stop-color="#0d2b33" stop-opacity="0"/></radialGradient>',
+            '<radialGradient id="b0" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#d9f2f5"/><stop offset="1" stop-color="#5f9aa6"/></radialGradient>',
+            '<radialGradient id="b1" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff4d6"/><stop offset=".35" stop-color="#f7c75a"/><stop offset="1" stop-color="#b9780f"/></radialGradient>',
+            '<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>']
+    for b, (c1, c2) in col.items():
+        defs.append(f'<linearGradient id="g{b}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient>')
+    defs.append('</defs>')
+    out = [f'<svg class="dna" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg">', "".join(defs)]
+    for k in range(3):   # glow along the axis
+        sv = (k + 0.5) / 3; cx, cy = x0 + (x1 - x0) * sv, y0 + (y1 - y0) * sv
+        out.append(f'<ellipse cx="{cx:.0f}" cy="{cy:.0f}" rx="215" ry="250" fill="url(#glow)"/>')
+    rnd = random.Random(5)
+    for _ in range(55):  # floating particles
+        x, y, r = rnd.uniform(10, W - 10), rnd.uniform(10, H - 10), rnd.choice([1.2, 1.6, 2.2, 3])
+        out.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r}" fill="#{rnd.choice(["b9d3d8", "f2b33d", "7ff0ea"])}" opacity="{rnd.uniform(.25, .7):.2f}"/>')
+    for z, kind, d in items:
+        f = 0.55 + 0.45 * (z + 1) / 2          # depth cue: far = dimmer and smaller
+        if kind == "bead":
+            x, y, zz, k = d; r = 9.5 + 4.5 * (zz + 1) / 2
+            out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="url(#b{k})" opacity="{f:.2f}"/>')
+        else:
+            xa, ya, za, xb, yb, zb, bp = d
+            mx, my = (xa + xb) / 2, (ya + yb) / 2; w = 6 + 4 * (z + 1) / 2
+            for (sx, sy), b in (((xa, ya), bp[0]), ((xb, yb), bp[1])):
+                out.append(f'<line x1="{sx:.1f}" y1="{sy:.1f}" x2="{mx:.1f}" y2="{my:.1f}" stroke="url(#g{b})" stroke-width="{w:.1f}" stroke-linecap="round" opacity="{f:.2f}"/>')
+            out.append(f'<line x1="{xa:.1f}" y1="{ya - w * .22:.1f}" x2="{xb:.1f}" y2="{yb - w * .22:.1f}" stroke="#fff" stroke-width="{w * .22:.1f}" stroke-linecap="round" opacity="{.25 * f:.2f}"/>')
+    out.append("</svg>")
+    return "".join(out)
+
+def seal():
+    """Gold starburst stamp: AIM FOR A 5 (the top AP score), five stars, ring text."""
+    import math
+    pts = []
+    for i in range(48):
+        r = 100 if i % 2 == 0 else 91
+        a = math.pi * 2 * i / 48
+        pts.append(f"{110 + r * math.cos(a):.1f},{110 + r * math.sin(a):.1f}")
+    star = lambda cx, cy, r: "M" + " L".join(f"{cx + (r if i % 2 == 0 else r * .45) * math.sin(math.pi * i / 5):.1f},{cy - (r if i % 2 == 0 else r * .45) * math.cos(math.pi * i / 5):.1f}" for i in range(10)) + "Z"
+    stars = "".join(f'<path d="{star(68 + 21 * i, 157, 8.5)}" fill="#0d2b33"/>' for i in range(5))
+    return f"""<svg class="seal" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+<defs><radialGradient id="sg" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#ffe29a"/><stop offset=".55" stop-color="#f2b33d"/><stop offset="1" stop-color="#c98a14"/></radialGradient>
+<path id="ring" d="M110,110 m-71,0 a71,71 0 1,1 142,0 a71,71 0 1,1 -142,0"/></defs>
+<polygon points="{' '.join(pts)}" fill="url(#sg)"/>
+<circle cx="110" cy="110" r="84" fill="none" stroke="#0d2b33" stroke-width="2"/>
+<text font-family="Inter" font-weight="800" font-size="11.5" letter-spacing="2.2" fill="#0d2b33"><textPath href="#ring" startOffset="0">AP&#174; EXAM READY &#8226; COMPLETE EDITION &#8226; UNIT 5 &#8226;</textPath></text>
+<text x="110" y="83" text-anchor="middle" font-family="Inter" font-weight="900" font-size="13" letter-spacing="2" fill="#0d2b33">AIM FOR A</text>
+<text x="110" y="138" text-anchor="middle" font-family="Inter" font-weight="900" font-size="62" fill="#0d2b33">5</text>
+{stars}</svg>"""
+
 def front(author, stats):
     return f"""<section class="pg dark front">
 <style>
-.front {{ padding:.85in .6in .6in .65in; }}
-.front .motif {{ position:absolute; right:-.45in; top:4.3in; width:5.15in; }}
-.kicker {{ font:800 15pt Inter; letter-spacing:.32em; color:var(--accent); }}
-.unit {{ font:900 108pt/.9 Inter; letter-spacing:-.03em; margin-top:.15in; }}
-.title {{ font:800 46pt/1.02 Inter; letter-spacing:-.01em; margin-top:.1in; }}
-.topics {{ font:700 12.5pt Inter; color:var(--accent); letter-spacing:.04em; margin-top:.12in; }}
-.sub {{ font:600 16pt/1.32 Inter; color:var(--soft); margin-top:.2in; max-width:5.3in; }}
-.badges {{ position:absolute; left:.65in; bottom:1.3in; width:4.45in; }}
-.badges div {{ font:700 11.5pt/1.25 Inter; padding:.085in 0 .085in .2in; border-left:4pt solid var(--accent); margin-bottom:.09in; background:rgba(255,255,255,.06); }}
-.badges b {{ color:var(--accent); font-weight:800; }}
-.author {{ position:absolute; left:.65in; bottom:.6in; font:700 13pt Inter; letter-spacing:.08em; color:var(--soft); }}
-.edition {{ position:absolute; right:.6in; bottom:.6in; font:800 9pt Inter; letter-spacing:.22em; color:var(--bg); background:var(--accent); padding:5pt 10pt; border-radius:2pt; }}
+.front {{ padding:.7in .6in .55in .65in; }}
+.front .dna {{ position:absolute; right:-.12in; top:3.05in; width:3.9in; height:7.4in; overflow:visible; }}
+.front .seal {{ position:absolute; right:.38in; top:.42in; width:2.15in; transform:rotate(12deg); filter:drop-shadow(0 4pt 6pt rgba(0,0,0,.45)); }}
+.kicker {{ font:800 22pt Inter; letter-spacing:.3em; color:var(--accent); }}
+.unit {{ font:900 124pt/.88 Inter; letter-spacing:-.035em; margin-top:.12in; }}
+.title {{ font:800 56pt/1 Inter; letter-spacing:-.015em; margin-top:.06in; }}
+.topics {{ font:800 14pt Inter; color:var(--accent); letter-spacing:.03em; margin-top:.14in; }}
+.sub {{ font:600 15.5pt/1.32 Inter; color:var(--soft); margin-top:.12in; width:4.75in; }}
+.inside {{ margin-top:.2in; width:4.6in; }}
+.inside .h {{ font:800 10.5pt Inter; letter-spacing:.26em; color:var(--accent); margin-bottom:.06in; }}
+.inside div.t {{ display:flex; gap:9pt; align-items:baseline; font:600 13pt/1.25 Inter; color:#e8f3f5; padding:3.2pt 0; border-bottom:.6pt solid rgba(185,211,216,.18); }}
+.inside div.t b {{ font:900 12pt Inter; color:var(--accent); min-width:.36in; }}
+.badges {{ position:absolute; left:.65in; bottom:1.18in; width:4.55in; }}
+.badges div {{ font:700 13.5pt/1.25 Inter; padding:.075in 0 .075in .2in; border-left:5pt solid var(--accent); margin-bottom:.075in; background:rgba(255,255,255,.07); }}
+.badges b {{ color:var(--accent); font-weight:900; }}
+.author {{ position:absolute; left:.65in; bottom:.55in; font:800 19pt Inter; letter-spacing:.1em; color:#ffffff; }}
+.author::before {{ content:""; display:block; width:.6in; height:3pt; background:var(--accent); margin-bottom:6pt; }}
+.ribbon {{ position:absolute; right:.6in; bottom:.58in; font:900 9.5pt Inter; letter-spacing:.18em; color:var(--bg); background:var(--accent); padding:7pt 12pt; border-radius:2pt; text-align:center; line-height:1.3; }}
 </style>
-{helix_motif()}
+{dna_render()}
+{seal()}
 <div class="kicker">AP&reg; BIOLOGY</div>
 <div class="unit">Unit 5</div>
 <div class="title">Heredity</div>
 <div class="topics">Topics 5.1&ndash;5.6 &nbsp;&bull;&nbsp; 8&ndash;11% of the AP Exam</div>
-<div class="sub">The Complete Study Guide: lessons, diagrams, review toolkits, mind maps, practice questions, flash cards, and full answer explanations</div>
+<div class="sub">The Complete Study Guide: lessons, diagrams, review toolkits, mind maps, practice questions, flash cards and full answer explanations</div>
+<div class="inside"><div class="h">INSIDE THIS BOOK</div>
+  <div class="t"><b>5.1</b>Meiosis</div><div class="t"><b>5.2</b>Meiosis and Genetic Diversity</div>
+  <div class="t"><b>5.3</b>Mendelian Genetics</div><div class="t"><b>5.4</b>Non-Mendelian Genetics</div>
+  <div class="t"><b>5.5</b>Environmental Effects on Phenotype</div><div class="t"><b>5.6</b>Chromosomal Inheritance</div></div>
 <div class="badges">
-  <div>All 6 topics in 5 lessons + 5 review toolkits</div>
-  <div><b>{stats['questions']}+</b> AP-style questions and graded problems</div>
-  <div>Mind maps, flowcharts &amp; {stats['misc']} misconceptions</div>
+  <div><b>{stats['questions']}+</b> AP-style questions &amp; graded problems</div>
+  <div><b>{stats['frq']}</b> FRQs with point-by-point scoring guides</div>
+  <div>Mind maps, flowcharts &amp; <b>{stats['misc']}</b> misconceptions</div>
   <div><b>{stats['whoami']}</b> &ldquo;Who Am I?&rdquo; clues + <b>{stats['cards']}</b> flash cards</div>
-  <div>Free-response practice with scoring guides</div>
 </div>
 <div class="author">{author}</div>
-<div class="edition">COMPLETE EDITION</div>
+<div class="ribbon">ALIGNED TO THE<br>LATEST AP&reg; CED</div>
 </section>"""
 
 def back(stats):
