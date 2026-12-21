@@ -12,7 +12,8 @@ grey boxes is ready to copy and paste.
 | `AP-Biology-Unit-5-Heredity-KDP-Interior.pdf` | Paperback Content: **Manuscript** | 332 pages, 8.625 x 11.25 in (8.5 x 11 trim **with bleed**), full colour, all fonts embedded |
 | `AP-Biology-Unit-5-Heredity-KDP-Cover-Standard-Color.pdf` | Paperback Content: **Cover** ("Upload a cover you already have") if you choose **Standard color** | Full wrap 17.998 x 11.25 in, spine 0.748 in |
 | `AP-Biology-Unit-5-Heredity-KDP-Cover-Premium-Color.pdf` | Same, but only if you choose **Premium color** | Full wrap 18.029 x 11.25 in, spine 0.779 in |
-| `AP-Biology-Unit-5-Heredity-Kindle-Cover.jpg` | Kindle eBook cover, only if you publish an eBook later | 1979 x 2560 px |
+| `AP-Biology-Unit-5-Heredity-Kindle.epub` | Kindle eBook: **Manuscript** | Reflowable EPUB 3, 66 chapters, 7.1 MB, validated with EPUBCheck (0 errors, 0 warnings) |
+| `AP-Biology-Unit-5-Heredity-Kindle-Cover.jpg` | Kindle eBook: **Cover** | 1979 x 2560 px |
 
 **How the print interior differs from the complete PDF you read on screen:**
 
@@ -25,7 +26,7 @@ grey boxes is ready to copy and paste.
 - **Bleed on the dark pages.** The dark Part-divider pages continue into the bleed, so they print edge to edge with no white rim.
 - **Mind maps turned.** The six landscape mind maps are turned to portrait. Readers rotate the book to read them, as in most textbooks.
 
-> **Rebuild after any content change:** run `python3 book/build_book.py`, then `python3 book/build_kdp.py`.
+> **Rebuild after any content change:** run `python3 book/build_book.py`, then `python3 book/build_kdp.py`, then `python3 book/build_epub.py`.
 > The spine width depends on the page count, so always rebuild the cover after edits.
 
 ---
@@ -167,11 +168,36 @@ Don't use other publishers' brand names (for example Princeton Review, Barron's 
 
 ---
 
-## 6. Kindle eBook (optional, later)
+## 6. Kindle eBook (KDP > Create > Kindle eBook)
 
-No eBook file has been built for Unit 5 yet. A 332-page, colour-heavy book with write-in pages and cut-out flash cards does not convert well to reflowable Kindle text automatically. It needs its own adaptation, as was done for Unit 1. When you're ready:
+**eBook details:** use the **same title, subtitle, author, series (name and number 5), description, keywords and categories** as the paperback. Amazon then links the two formats on one product page.
 
-- Use the **same title, subtitle, author, series, description, keywords and categories** so that Amazon links the eBook and the paperback.
-- Cover: `AP-Biology-Unit-5-Heredity-Kindle-Cover.jpg`.
-- Price: the 70% royalty applies to US list prices from $2.99 to $9.99.
-- An ISBN is not required for the eBook.
+- **Manuscript:** upload `AP-Biology-Unit-5-Heredity-Kindle.epub`.
+- **Cover:** "Upload a cover you already have" and choose `AP-Biology-Unit-5-Heredity-Kindle-Cover.jpg`.
+- **ISBN:** not needed for a Kindle eBook. Leave it blank.
+- **DRM:** your choice.
+- **AI-generated content:** answer the same way as for the paperback.
+- **Kindle Previewer:** after uploading, check a phone and a tablet view. Look at:
+  - the Punnett squares;
+  - the diagrams (readers can zoom into them);
+  - the clickable Contents;
+  - the "Go to the answers" links.
+
+**How the eBook differs from the print book**
+
+| In print | In the eBook |
+|---|---|
+| Write-in lines and blank graph grids | Removed. The text says to answer on separate paper and to draw graphs on graph paper. |
+| "Answers at the back of the guide" | Every practice set, problem set and FRQ set ends with a link to its answers. |
+| Answer grid on the multiple-choice key | Removed. Each answer is listed with its explanation. |
+| Landscape mind maps (Part II) | Each map is shown as a zoomable image followed by the same map in text. |
+| "Who Am I?" (Part III) | Clues by topic, with a link to each topic's answer key and back again. |
+| Print-and-cut flash cards (Part IV) | 120 numbered cards; tap **Answer** to see the answer and **Back** to return. |
+| Can-do checklist boxes | Students check items off in a notebook. |
+
+**Price and royalty:**
+- The 70% royalty applies to US list prices from **$2.99 to $9.99**, and KDP subtracts a delivery fee for each megabyte. For this 7.1 MB file the fee is about $1 per sale; KDP shows the exact amount.
+- Full-length AP review eBooks often sell for **$7.99 to $9.99**.
+- If you price above $9.99, the royalty drops to 35% (and there is no delivery fee).
+
+**KDP Select (optional):** enrolling puts the eBook in Kindle Unlimited, but the eBook must then be sold only on Amazon. The paperback is not affected.
