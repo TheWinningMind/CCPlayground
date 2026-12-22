@@ -114,11 +114,12 @@ def normalize(path, width_in=None):
 
     The pypdf merge leaves a PDF 1.3 header on pages that use transparency, carries the source pages' link
     annotations along, and Chromium rounds page sizes to whole points. Ghostscript rewrites the file as a
-    clean PDF 1.6 with every font embedded and no annotations; the cover's width is then set to the exact
+    clean PDF 1.6 with no annotations and all text converted to vector outlines (Chromium embeds the
+    Inter OpenType-CFF fonts as Type 3 fonts, which KDP fails to process); the cover's width is then set to the exact
     KDP value (the difference is a sliver of bleed that is trimmed off)."""
     tmp = path.with_suffix(".gs.pdf")
     subprocess.run(["gs", "-q", "-dNOPAUSE", "-dBATCH", "-dSAFER", "-sDEVICE=pdfwrite", "-dCompatibilityLevel=1.6",
-                    "-dPDFSETTINGS=/prepress", "-dPreserveAnnots=false", "-dEmbedAllFonts=true", "-dSubsetFonts=true",
+                    "-dPDFSETTINGS=/prepress", "-dPreserveAnnots=false", "-dNoOutputFonts",
                     "-dAutoRotatePages=/None", "-dColorImageResolution=300", "-dGrayImageResolution=300",
                     f"-sOutputFile={tmp}", str(path)], check=True)
     if width_in:
