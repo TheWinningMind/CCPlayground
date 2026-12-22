@@ -109,6 +109,36 @@ def wrap_cover(st, author, spine):
 {cover.front(author, st)}<div class="bleed-r"></div></div>"""
     return cover.page(body)
 
+def normalize(path, width_in=None):
+    """Rewrite a PDF with Ghostscript so KDP's processor accepts it.
+
+    The pypdf merge leaves a PDF 1.3 header on pages that use transparency, carries the source pages' link
+    annotations along, and Chromium rounds page sizes to whole points. Ghostscript rewrites the file as a
+    clean PDF 1.6 with every font embedded and no annotations; the cover's width is then set to the exact
+    KDP value (the difference is a sliver of bleed that is trimmed off)."""
+    tmp = path.with_suffix(".gs.pdf")
+    subprocess.run(["gs", "-q", "-dNOPAUSE", "-dBATCH", "-dSAFER", "-sDEVICE=pdfwrite", "-dCompatibilityLevel=1.6",
+                    "-dPDFSETTINGS=/prepress", "-dPreserveAnnots=false", "-dEmbedAllFonts=true", "-dSubsetFonts=true",
+                    "-dAutoRotatePages=/None", "-dColorImageResolution=300", "-dGrayImageResolution=300",
+                    f"-sOutputFile={tmp}", str(path)], check=True)
+    if width_in:
+        r = PdfReader(str(tmp)); w = PdfWriter(); w.append(r)
+        for pg in w.pages:
+            from pypdf.generic import NameObject
+            for box in ("/MediaBox", "/CropBox", "/TrimBox", "/BleedBox", "/ArtBox"):
+                if box in pg:
+                    b = [float(x) for x in pg[box]]
+                    pg[NameObject(box)] = pypdf_array([b[0], b[1], b[0] + width_in * 72, b[3]])
+        w.pdf_header = "%PDF-1.6"
+        with open(tmp, "wb") as f: w.write(f)
+    tmp.replace(path)
+
+
+def pypdf_array(vals):
+    from pypdf.generic import ArrayObject, FloatObject
+    return ArrayObject([FloatObject(round(v, 3)) for v in vals])
+
+
 def main():
     KDP.mkdir(parents=True, exist_ok=True)
     author = html.escape(bb.AUTHOR)
@@ -124,6 +154,7 @@ def main():
     for pg in w.pages: pg.compress_content_streams()   # merged page contents come out uncompressed
     interior = KDP / "AP-Biology-Unit-5-Heredity-KDP-Interior.pdf"
     with open(interior, "wb") as f: w.write(f)
+    normalize(interior)
     pages = len(w.pages)
     print(f"Interior: {pages} pages -> {interior}")
 
@@ -134,6 +165,7 @@ def main():
         out = KDP / f"AP-Biology-Unit-5-Heredity-KDP-Cover-{paper}.pdf"
         with open(out, "wb") as f:
             cw = PdfWriter(); cw.add_page(pdf.pages[0]); cw.write(f)
+        normalize(out, 2 * TRIM_W + spine + 2 * BLEED)
         print(f"Cover ({paper}): spine {spine:.3f} in, {2 * TRIM_W + spine + 2 * BLEED:.3f} x {TRIM_H + 2 * BLEED} in -> {out}")
 
     subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-scale-to-y", "2560", "-scale-to-x", "-1", "-jpeg",
